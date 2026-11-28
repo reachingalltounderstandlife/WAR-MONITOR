@@ -1,7 +1,103 @@
 {
-  "updated": "2026-11-28T15:03:10Z",
-  "count": 34,
+  "updated": "2026-11-28T23:22:34Z",
+  "count": 37,
   "articles": [
+    {
+      "title": "US disables ship in Gulf of Oman under Iran blockade",
+      "url": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950",
+      "source": "DW (English)",
+      "publishedAt": "2026-11-27T23:17:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What’s really behind the post-midterm ‘neocon’ smear?",
+      "url": "https://nypost.com/2026/11/27/opinion/whats-really-behind-the-post-midterm-neocon-smear/",
+      "source": "New York Post",
+      "publishedAt": "2026-11-27T22:50:04Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Zelensky’s Libya attack, Merz freezes battle in Brussels, the USAID propaganda machine exposed: RT’s top stories of the week",
+      "url": "https://rt-english.com/news/649427-rt-top-stories-zelensky-eu-usaid/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-11-27T20:31:46Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Kim Jong-un: Nuclear Non-Proliferation 'Has Collapsed,' North Korea Boosting Nuke Capabilities",
+      "url": "https://www.breitbart.com/asia/2026/11/27/kim-jong-un-nuclear-non-proliferation-has-collapsed-north-korea-boosting-nuke-capabilities/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-11-27T20:05:19Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "West’s ‘wrong expectations’ prolonged the Ukraine conflict – leader of top German party",
+      "url": "https://rt-english.com/news/649440-germany-eu-ukraine-conflict-escalation/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-11-27T19:58:46Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "WATCH: US Forces Disable Commercial Vessel in the Gulf of Oman",
+      "url": "https://www.thegatewaypundit.com/2026/11/watch-us-forces-disable-commercial-vessel-gulf-oman/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-11-27T19:00:23Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel Eliminates Several October 7 Perpetrators as Hunt for Hamas Leadership Intensifies",
+      "url": "https://legalinsurrection.com/2026/11/israel-eliminates-several-october-7-perpetrators-as-hunt-for-hamas-leadership-intensifies/",
+      "source": "Legalinsurrection.com",
+      "publishedAt": "2026-11-27T19:00:08Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "US Military Says It Disabled Another Ship that Tried to Breach Naval Blockade on Iranian Ports",
+      "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+      "source": "Military.com",
+      "publishedAt": "2026-11-27T18:15:16Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
+      "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-11-27T17:23:16Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Ukraine rejects ‘unfavourable compromises’ as it frees more territory",
+      "url": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-11-27T17:13:46Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+      "url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
+      "source": "gcaptain.com",
+      "publishedAt": "2026-11-27T15:37:27Z",
+      "_cat": "taiwan",
+      "_label": "Taiwan"
+    },
+    {
+      "title": "WORLD WAR III WATCH: Britain Contacts 100,000 Military Veterans in Preparation for Possible Mobilization Against “Mass-Casualty” Event Across Europe",
+      "url": "https://www.thegatewaypundit.com/2026/11/world-war-iii-watch-britain-contacts-100000-military/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-11-27T15:15:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "North Korea's Kim Vows to Build More Nuclear Weapons After Ignoring Trump's Overture",
       "url": "https://www.military.com/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
@@ -67,14 +163,6 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Trump urges Putin to end ‘military aggression’ in Europe",
-      "url": "https://www.hurriyetdailynews.com/trump-urges-putin-to-end-military-aggression-in-europe-229914",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-11-27T11:10:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Chinese drones are transforming modern militaries in Asia",
       "url": "https://www.livemint.com/opinion/online-views/chinese-drones-are-transforming-modern-militaries-in-asia-11795773986813.html",
       "source": "Livemint",
@@ -91,14 +179,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Zelensky criticises Trump for calling Putin his 'friend': 'It's like saying you're friends with Hitler'",
-      "url": "https://www.dailymail.com/news/article-16326061/Zelensky-criticises-Trump-calling-Putin-friend-like-saying-youre-friends-Hitler.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-11-27T07:49:14Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "What to know about North Korean move to shut down Swiss diplomatic office",
       "url": "https://abcnews.com/International/wireStory/north-korean-move-shut-swiss-diplomatic-office-138475957",
       "source": "Abcnews.com",
@@ -107,66 +187,10 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-11-27T07:21:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Can the Mecca pact turn its collective defence promise into real support?",
       "url": "https://www.aljazeera.com/news-analysis/2026/11/27/can-the-mecca-pact-turn-its-collective-defence-promise-into-real-support",
       "source": "Al Jazeera English",
       "publishedAt": "2026-11-27T07:16:30Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump urges Putin to end 'military aggression' in Europe",
-      "url": "https://www.thejournal.ie/trump-putin-military-aggression-7239672-Nov2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-11-27T06:40:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US could hit Iran's Pickaxe Mountain nuclear site if strikes resume: Trump",
-      "url": "https://www.business-standard.com/world-news/us-could-hit-iran-s-pickaxe-mountain-nuclear-site-if-strikes-resume-trump-126112700363_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-11-27T06:12:17Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "How the Arab Gulf States are Searching for a Way Out of the Iran War",
-      "url": "https://www.juancole.com/2026/11/arab-states-searching.html",
-      "source": "Juancole.com",
-      "publishedAt": "2026-11-27T05:15:59Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran points finger at US and Israel over deadly Kuwait strike",
-      "url": "https://rt-english.com/news/649405-iran-denies-kuwait-attack/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-27T04:13:55Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump downplays Russia, China support for Iran during talks with US troops",
-      "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-27T03:49:08Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran issues chilling Thanksgiving warning targeting America's biggest tech giants... with Amazon, Microsoft and Elon Musk's SpaceX in the crosshairs",
-      "url": "https://www.dailymail.com/news/article-16325373/Iran-Thanksgiving-Amazon-Microsoft.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-11-27T03:42:51Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -263,8 +287,8 @@
       "url": "https://www.naturalnews.com/2026-11-26-kim-visits-nuclear-facilities-orders-accelerated-weapons.html",
       "source": "Naturalnews.com",
       "publishedAt": "2026-11-26T06:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
+      "_cat": "nuclear",
+      "_label": "Nuclear"
     },
     {
       "title": "Is Russia about to launch a nuclear weapon into Earth’s orbit? A space law expert explains the threat",

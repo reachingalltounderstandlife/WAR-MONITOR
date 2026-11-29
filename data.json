@@ -1,7 +1,79 @@
 {
-  "updated": "2026-11-29T05:42:00Z",
-  "count": 25,
+  "updated": "2026-11-29T15:04:32Z",
+  "count": 28,
   "articles": [
+    {
+      "title": "Kim Jong-un Says Denuclearization is Dead — Vows to Keep Expanding North Korea’s Nuclear Arsenal",
+      "url": "https://www.thegatewaypundit.com/2026/11/am-kim-jong-un-says-denuclearization-is-dead/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-11-28T13:45:45Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-11-28T13:42:53Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump Calling Putin 'My Friend' Is Like Cosying up to Hitler, Says Zelensky",
+      "url": "https://www.breitbart.com/europe/2026/11/28/trump-calling-putin-my-friend-is-like-cosying-up-to-hitler-says-zelensky/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-11-28T10:50:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+      "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-11-28T10:32:42Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
+      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-11-28T09:35:15Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Canada is spending billions on defence. But is it getting ready for war?",
+      "url": "https://www.cbc.ca/news/politics/defence-canada-nato-europe-war-russia-9.7439845",
+      "source": "CBC News",
+      "publishedAt": "2026-11-28T09:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Seoul monitoring signs of possible Kim Jong Un visit to China",
+      "url": "https://www.channelnewsasia.com/east-asia/seoul-north-korea-kim-jong-un-visit-china-6589236",
+      "source": "CNA",
+      "publishedAt": "2026-11-28T07:12:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Senate Misstep: Pro-War Senator Confuses North Korea with Iran in Nuclear Claims",
+      "url": "https://www.naturalnews.com/2026-11-28-pro-war-senator-confuses-north-korea-with-iran.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-11-28T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Latvia seeks extradition of ethnic Russian from Kildare for pro-Putin ‘glorification’ posts",
+      "url": "https://www.irishtimes.com/crime-law/courts/2026/11/28/latvia-seeks-extradition-of-ethnic-russian-from-kildare-for-pro-putin-glorification-posts/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-11-28T06:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Seoul monitoring signs of possible Kim Jong Un visit to China",
       "url": "https://m.economictimes.com/news/international/world-news/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china/articleshow/136237319.cms",
@@ -131,50 +203,10 @@
       "_label": "Ukraine"
     },
     {
-      "title": "NATO chief ‘surprised’ by Trump adding Ukraine to joint statement",
-      "url": "https://rt-english.com/news/649422-trump-ukraine-responsiblity-escalation/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-27T12:48:33Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Italians killed in Kuwait: Why is Iran denying responsibility?",
       "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility",
       "source": "Al Jazeera English",
       "publishedAt": "2026-11-27T11:51:26Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Russia’s hybrid war on Europe evolving, but failing: IISS",
-      "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-27T11:44:46Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Zelenskyy says Trump's relationship with Putin like being friends with Hitler",
-      "url": "https://www.abc.net.au/news/2026-11-27/zelenskyy-says-trump-putin-relationship-like-being-friend-hitler/107437062",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-11-27T11:41:15Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "NATO gave Kiev naval strike capability. Then the Ukrainians attacked Libya",
-      "url": "https://rt-english.com/news/649416-ukrainian-attack-libya-blowback/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-27T11:34:53Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Chinese drones are transforming modern militaries in Asia",
-      "url": "https://www.livemint.com/opinion/online-views/chinese-drones-are-transforming-modern-militaries-in-asia-11795773986813.html",
-      "source": "Livemint",
-      "publishedAt": "2026-11-27T10:24:28Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -193,14 +225,6 @@
       "publishedAt": "2026-11-27T07:23:27Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Can the Mecca pact turn its collective defence promise into real support?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/27/can-the-mecca-pact-turn-its-collective-defence-promise-into-real-support",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-27T07:16:30Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     }
   ]
 }

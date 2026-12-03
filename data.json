@@ -1,244 +1,284 @@
 {
-  "updated": "2026-12-02T01:15:08Z",
-  "count": 30,
+  "updated": "2026-12-03T06:16:02Z",
+  "count": 35,
   "articles": [
     {
-      "title": "The Astonishing Successes of the Ukraine Proxy War",
-      "url": "https://original.antiwar.com/andi_olluri/2026/11/30/the-astonishing-successes-of-the-ukraine-proxy-war/",
-      "source": "Antiwar.com",
-      "publishedAt": "2026-12-01T00:00:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Israel’s Coalition Gambit: Netanyahu, Eisenkot, and the Limits of Political Change",
-      "url": "https://original.antiwar.com/dan_steinbock/2026/11/30/israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change/",
-      "source": "Antiwar.com",
-      "publishedAt": "2026-12-01T00:00:12Z",
+      "title": "Trump Tells Israel to Hold Iran Strike Until New Prime Minister Is Chosen",
+      "url": "https://www.naturalnews.com/2026-12-02-trump-tells-israel-to-hold-iran-strike.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-02T06:00:00Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "Kim Jong Un arrives in Beijing on private train for 1st state visit to China",
-      "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-heads-china-235112715.html",
+      "title": "Kim 'butters up' Xi as Beijing stays 'silent' on nuclear program",
+      "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-02T05:44:28Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Saudi Arabia has spent Billions on Weapons but is still vulnerable to Houthi Attacks",
+      "url": "https://www.juancole.com/2026/12/billions-weapons-vulnerable.html",
+      "source": "Juancole.com",
+      "publishedAt": "2026-12-02T05:06:55Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Ukraine’s Libya Attack Exposes Dangers of Western Backing",
+      "url": "https://www.theamericanconservative.com/ukraines-libya-attack-exposes-dangers-of-western-backing/",
+      "source": "The American Conservative",
+      "publishedAt": "2026-12-02T05:03:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iranian drone that killed 6 soldiers in Kuwait evaded defenses, Army probe finds",
+      "url": "https://www.yahoo.com/news/us/articles/iranian-drone-killed-6-soldiers-043750373.html",
       "source": "Yahoo Entertainment",
-      "publishedAt": "2026-11-30T23:51:12Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
-      "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
-      "source": "Fox News",
-      "publishedAt": "2026-11-30T21:51:32Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Spain Lurches Right in Snap Elections",
-      "url": "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-11-30T21:46:20Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "North Korea’s Kim attends military air show with his family (VIDEO, PHOTOS)",
-      "url": "https://rt-english.com/news/649517-north-korea-kim-family-military/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-30T21:11:27Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Spain turns right: Who is Alberto Nunez Feijoo and what comes next?",
-      "url": "https://rt-english.com/news/649504-spain-election-feijoo-vox-coalition/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-30T21:10:52Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "North Korean leader Kim Jong Un reportedly meeting Xi in China",
-      "url": "https://www.yahoo.com/news/world/articles/north-korean-leader-kim-jong-022324353.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-11-30T20:25:58Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korean Copies of Storm Shadow and Brimstone Missiles Resurface in New Photo",
-      "url": "https://theaviationist.com/2026/11/30/north-korean-missile-copies-resurface/",
-      "source": "Theaviationist.com",
-      "publishedAt": "2026-11-30T20:19:54Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "America’s Most Dangerous Fake Diplomat",
-      "url": "https://slate.com/news-and-politics/2026/11/trump-news-jared-kushner-russia-putin-fake-diplomat.html",
-      "source": "Slate Magazine",
-      "publishedAt": "2026-11-30T20:17:20Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Zelenskyy Moves To Silence War Reporting As Press Freedom Concerns Mount",
-      "url": "https://dailycaller.com/2026/11/30/volodymyr-zelenskyy-ukraine-russia-media-coverage-press-freedom-democracy/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-11-30T20:09:46Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Netanyahu Backed Off From Striking Iran This Week After Failing To Get U.S. Support",
-      "url": "https://www.huffpost.com/entry/netanyahu-backed-off-iran-strike-failed-us-support_n_6b0dd314e4b06187a5439315",
-      "source": "HuffPost",
-      "publishedAt": "2026-11-30T19:55:38Z",
+      "publishedAt": "2026-12-02T04:37:50Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "Eisenkot Echoes Trump Remarks, Says No Strikes On Iran Until New Govt Forms",
-      "url": "https://legalinsurrection.com/2026/11/eisenkot-echoes-trump-remarks-says-no-strikes-on-iran-until-new-govt-forms/",
-      "source": "Legalinsurrection.com",
-      "publishedAt": "2026-11-30T18:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Estonia shuts border with Russia as Europe toughens response to Kremlin aggression",
-      "url": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
-      "source": "NBC News",
-      "publishedAt": "2026-11-30T17:46:27Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Ex-Trump official claims president is being misled by his own team and demands heads roll",
-      "url": "https://www.rawstory.com/joe-kent-2678573453/",
-      "source": "Raw Story",
-      "publishedAt": "2026-11-30T17:44:16Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Kim Jong-un to pay first state visit ever to China",
-      "url": "https://rt-english.com/news/649510-north-korea-kim-china/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-11-30T17:41:26Z",
+      "title": "North Korea's Kim Jong Un tells Chinese President Xi Jinping that ties with China are 'first strategic task'",
+      "url": "https://m.economictimes.com/news/international/world-news/north-koreas-kim-jong-un-tells-chinese-president-xi-jinping-that-ties-with-china-are-first-strategic-task/articleshow/136358346.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-02T04:36:20Z",
       "_cat": "korea",
       "_label": "N. Korea"
     },
     {
-      "title": "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow",
-      "url": "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-11-30T17:35:07Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "title": "Kim Jong Un meets Xi Jinping in Beijing as leaders push closer ties, trade",
+      "url": "https://m.economictimes.com/news/international/world-news/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-push-closer-ties-trade/articleshow/136358346.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-02T04:36:20Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
     },
     {
-      "title": "Trump-backed Gaza peacekeepers get a green light from Israel after delays",
-      "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
-      "source": "NBC News",
-      "publishedAt": "2026-11-30T17:25:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "North Korea's Kim to visit China as Trump meeting speculation grows",
-      "url": "https://www.business-standard.com/world-news/north-korea-s-kim-to-visit-china-as-trump-meeting-speculation-grows-126113001445_1.html",
+      "title": "US no longer seeking agreement with Iran, wants end to war: Trump",
+      "url": "https://www.business-standard.com/world-news/us-no-longer-seeking-agreement-with-iran-wants-end-to-war-trump-126120200044_1.html",
       "source": "Business Standard",
-      "publishedAt": "2026-11-30T16:53:22Z",
+      "publishedAt": "2026-12-02T04:18:58Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "China-North Korea trade tops $2.5 billion as border bridge traffic gathers pace",
+      "url": "https://m.economictimes.com/news/international/world-news/china-north-korea-trade-tops-2-5-billion-as-border-bridge-traffic-gathers-pace/articleshow/136357937.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-02T04:10:10Z",
       "_cat": "korea",
       "_label": "N. Korea"
     },
     {
-      "title": "How Saudi Arabia’s dreams came under attack",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/11/30/how-saudi-arabias-dreams-came-under-attack/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-11-30T16:45:00Z",
+      "title": "UN believes Israel may have committed crimes against humanity in Lebanon",
+      "url": "https://www.abc.net.au/news/2026-12-02/un-israel-lebanon-war-crimes-against-humanity/107451022",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-02T01:37:16Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
-      "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard",
-      "source": "Fox News",
-      "publishedAt": "2026-11-30T16:29:29Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Iran’s hardliner security boss reveals why he ignored Vance’s push to reignite talks",
-      "url": "https://nypost.com/2026/11/30/us-news/irans-hardliner-security-boss-reveals-why-he-ignored-vances-push-to-reignite-talks/",
-      "source": "New York Post",
-      "publishedAt": "2026-11-30T16:15:23Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Satellite images show new barricades at the Libyan port where Ukrainian drones sank a Russian warship",
-      "url": "https://www.businessinsider.com/new-barricade-at-port-where-ukrainian-drones-sank-russian-warship-2026-11",
-      "source": "Business Insider",
-      "publishedAt": "2026-11-30T16:01:12Z",
+      "title": "‘War of the Machines’: Ukraine’s Technology-Fueled Fight for Freedom Changing Rules of Warfare",
+      "url": "https://www.breitbart.com/politics/2026/12/01/war-of-the-machines-ukraines-technology-fueled-fight-for-freedom-changing-rules-of-warfare/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-02T00:45:49Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-      "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-30T15:22:27Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US risks ‘economic crisis of the century’ if Trump renews war – Tehran",
-      "url": "https://rt-english.com/news/649499-iran-us-warning-economic-crisis/",
+      "title": "Pro-Hezbollah unrest hits Lebanon (VIDEOS)",
+      "url": "https://rt-english.com/news/649575-hezbollah-unrest-beirut-court/",
       "source": "Rt-english.com",
-      "publishedAt": "2026-11-30T14:40:53Z",
+      "publishedAt": "2026-12-01T22:22:27Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "Creative Destruction: 9/11, Enron, and American Bitcoin",
-      "url": "https://activistpost.com/creative-destruction-9-11-enron-and-american-bitcoin/",
-      "source": "Activistpost.com",
-      "publishedAt": "2026-11-30T14:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "North Korea’s Kim to visit China for talks with Xi Jinping",
-      "url": "https://punchng.com/north-koreas-kim-to-visit-china-for-talks-with-xi-jinping/",
-      "source": "The Punch",
-      "publishedAt": "2026-11-30T12:08:52Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-30T10:15:12Z",
+      "title": "China Rolls Out the Red Carpet for Kim Jong Un",
+      "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-01T22:14:16Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
     },
     {
-      "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-      "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-chinas-xi-jinping-in-bid-to-strengthen-ties/a-80095243",
-      "source": "DW (English)",
-      "publishedAt": "2026-11-30T09:54:00Z",
+      "title": "Ukraine is finding workarounds for Starlink. Its NATO allies want their own",
+      "url": "https://www.defenseone.com/defense-systems/2026/12/ukraine-starlink-allies-workaround/417490/",
+      "source": "Defense One",
+      "publishedAt": "2026-12-01T21:14:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "North Korea won’t give up its nukes – the view from Beijing on Kim’s China visit (VIDEO)",
+      "url": "https://rt-english.com/news/649547-north-korea-wont-give-up-nukes-political-analyst-kim-china-visit/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-01T18:43:41Z",
       "_cat": "korea",
       "_label": "N. Korea"
     },
     {
-      "title": "Why is N Korea's Kim Jong Un going to China?",
-      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
       "source": "BBC News",
-      "publishedAt": "2026-11-30T09:12:54Z",
+      "publishedAt": "2026-12-01T17:47:29Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "UN Rights Chief Says Israel Must Be Held to Account for ‘Crimes Against Humanity’ in Lebanon",
+      "url": "https://www.commondreams.org/news/israeli-war-crimes-in-lebanon",
+      "source": "Common Dreams",
+      "publishedAt": "2026-12-01T17:36:58Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "'You Cannot Defeat Our Militaries': NATO Chief Issues Warning to Putin Amid Mounting Tensions",
+      "url": "https://time.com/article/2026/12/01/nato-chief-issues-warning-to-putin-russia-europe-aggression/",
+      "source": "Time",
+      "publishedAt": "2026-12-01T17:20:28Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump says he and Israeli opposition leader Eisenkot are on the 'same wavelength' on Iran",
+      "url": "https://m.economictimes.com/news/international/world-news/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-the-same-wavelength-on-iran/articleshow/136341921.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-01T17:13:59Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Official Says US Discussing Polish Proposal To Shoot Down Russian Missiles Over Ukraine",
+      "url": "https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-01T17:09:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin increases defence budget by a third and boosts missile production despite 'peace declaration' at Trump summit",
+      "url": "https://www.dailymail.com/news/article-16336349/Putin-increases-defence-budget-boosts-missile-production-despite-peace-declaration-Trump-summit.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-01T16:53:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Kim’s China visit offers opportunity to coordinate positions toward US ahead of G20, experts say",
+      "url": "https://www.voanews.com/a/korean-voanews-experts-kju/8229901.html",
+      "source": "VOA News",
+      "publishedAt": "2026-12-01T16:52:33Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Saudi Arabia has spent billions on weapons but is still vulnerable to Houthi attacks",
+      "url": "https://theconversation.com/saudi-arabia-has-spent-billions-on-weapons-but-is-still-vulnerable-to-houthi-attacks-296285",
+      "source": "The Conversation Africa",
+      "publishedAt": "2026-12-01T16:49:17Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Germany prepares to deploy almost 5,000 troops in Lithuania next year",
+      "url": "https://abcnews.com/International/wireStory/germany-prepares-deploy-5000-troops-lithuania-year-138567321",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-01T15:30:03Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond",
+      "url": "https://abcnews.com/International/wireStory/russian-missile-incident-poland-poses-new-challenge-nato-138567429",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-01T15:30:01Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump Holds First Call With Eisenkot, Israeli Leader Poised To Oust Netanyahu",
+      "url": "https://www.huffpost.com/entry/trump-holds-first-call-gadi-eisenkot-israeli-leader-poised-oust-netanyahu_n_6b0ee29ae4b075a289b578c2",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-01T15:18:13Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin's NATO demands 'impossible,' Estonian minister says as Tallinn shuts border",
+      "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-01T14:47:13Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Israel Committed War Crimes in Lebanon, U.N. Finds",
+      "url": "https://newrepublic.com/post/218448/israel-war-crimes-lebanon-united-nations",
+      "source": "The New Republic",
+      "publishedAt": "2026-12-01T14:07:18Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "UN Report: 'Grounds to Believe' Israel Committed War Crimes",
+      "url": "https://www.newser.com/story/400884/un-report-grounds-to-believe-israel-committed-war-crimes.html",
+      "source": "Newser",
+      "publishedAt": "2026-12-01T14:02:00Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "UN investigation says Israel committed war crimes of murder, forcible transfer in Lebanon",
+      "url": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964",
+      "source": "CBC News",
+      "publishedAt": "2026-12-01T13:24:50Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Kim Jong Un in Beijing for his first state visit to China: Xi’s aims and the message to Trump",
+      "url": "https://en.protothema.gr/2026/12/01/kim-jong-un-in-beijing-for-his-first-state-visit-to-china-xis-aims-and-the-message-to-trump/",
+      "source": "Protothema.gr",
+      "publishedAt": "2026-12-01T12:55:30Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Schumer seeks Senate leadership re-election and severe weather hits California: Morning Rundown",
+      "url": "https://www.nbcnews.com/news/us-news/schumer-senate-leadership-severe-weather-california-morning-rundown-rcna612142",
+      "source": "NBC News",
+      "publishedAt": "2026-12-01T12:08:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+      "url": "https://www.channelnewsasia.com/world/israel-lebanon-war-crimes-un-investigation-6595631",
+      "source": "CNA",
+      "publishedAt": "2026-12-01T11:55:30Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "UN believes Israel may have committed crimes against humanity in Lebanon",
+      "url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/",
+      "source": "POLITICO.eu",
+      "publishedAt": "2026-12-01T11:37:12Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+      "url": "https://m.economictimes.com/news/international/world-news/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit-to-china/articleshow/136328805.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-01T11:35:20Z",
       "_cat": "korea",
       "_label": "N. Korea"
     }

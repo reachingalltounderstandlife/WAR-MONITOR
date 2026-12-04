@@ -1,14 +1,166 @@
 {
-  "updated": "2026-12-04T07:31:09Z",
-  "count": 31,
+  "updated": "2026-12-04T20:19:15Z",
+  "count": 37,
   "articles": [
     {
-      "title": "At least 25 killed and opera house, Germany embassy damaged as Russia pounds Ukraine",
-      "url": "https://www.irishtimes.com/world/europe/2026/12/03/at-least-25-killed-and-opera-house-germany-embassy-damaged-as-russia-pounds-ukraine/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-03T07:11:33Z",
+      "title": "Rubio Entertains Deeper NATO Involvement In Ukraine War",
+      "url": "https://dailycaller.com/2026/12/03/rubio-entertains-deeper-nato-involvement-in-ukraine-war/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-03T20:05:57Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
+    },
+    {
+      "title": "US-backed peacekeeping force to deploy in Gaza with goal of disarming Hamas as part of Trumo’s Board of Peace plan",
+      "url": "https://nypost.com/2026/12/03/world-news/us-backed-peacekeeping-force-to-enter-gaza-and-disarm-hamas-within-60-days-commander-says/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-03T19:39:33Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Erdogan’s Self-Defeating Search for Authoritarian Sovereignty",
+      "url": "https://foreignpolicy.com/2026/12/03/erdogan-turkey-authoritarian-middle-power-national-sovereignty-europe/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-03T18:55:23Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Rubio's closed-door warnings expose 'clearest sign' of rift within Trump admin: report",
+      "url": "https://www.rawstory.com/trump-russia-2678610053/",
+      "source": "Raw Story",
+      "publishedAt": "2026-12-03T18:52:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Marco Rubio Throws Trump Under the Bus Over Russia-Ukraine Deal",
+      "url": "https://newrepublic.com/post/218582/marco-rubio-donald-trump-russia-ukraine-deal",
+      "source": "The New Republic",
+      "publishedAt": "2026-12-03T18:46:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran Has Shot Down Over $1 Billion Worth of US Drones Amid War, Report Finds",
+      "url": "https://truthout.org/articles/iran-has-shot-down-over-1-billion-worth-of-us-drones-amid-war-report-finds/",
+      "source": "Truthout",
+      "publishedAt": "2026-12-03T18:40:32Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Ballistics expert says rifle shots from one gunman likely responsible for killing of Irish soldier",
+      "url": "https://www.thejournal.ie/sean-rooney-inquest-ballistics-expert-7247041-Dec2026/",
+      "source": "TheJournal.ie",
+      "publishedAt": "2026-12-03T17:37:38Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "url": "https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-03T17:34:31Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Rational Security: The “Zero Out of Ten” Edition",
+      "url": "https://shows.acast.com/lawfare/episodes/rational-security-the-zero-out-of-ten-edition",
+      "source": "Acast.com",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Alleged Burnham-Macron Transcript Is Significant Even If It’s Fake",
+      "url": "https://korybko.substack.com/p/the-alleged-burnham-macron-transcript",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-03T16:03:37Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Le Pen would cut French aid to Ukraine if elected",
+      "url": "https://www.rte.ie/news/world/2026/1203/1601598-marine-le-pen-france/",
+      "source": "RTE",
+      "publishedAt": "2026-12-03T15:36:59Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "What is behind Iran chemical weapons warning?",
+      "url": "https://www.dw.com/en/what-is-behind-iran-chemical-weapons-warning/a-80130691",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-03T15:26:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What's behind Israel's warning about chemical weapons in Iran?",
+      "url": "https://www.dw.com/en/whats-behind-israels-warning-about-chemical-weapons-in-iran/a-80130691",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-03T15:26:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump denies planning to sack Pentagon chief Hegseth",
+      "url": "https://punchng.com/trump-denies-planning-to-sack-pentagon-chief-hegseth/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-03T15:10:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What did North Korea's Kim get out of China state visit with Xi?",
+      "url": "https://www.dw.com/en/what-did-north-koreas-kim-get-out-of-china-state-visit-with-xi/a-80129915",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-03T14:39:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Nothing Good Came from the Shenzhen Tripartite Summit",
+      "url": "https://www.fairobserver.com/world-news/china-news/nothing-good-came-from-the-shenzhen-tripartite-summit/",
+      "source": "Fair Observer",
+      "publishedAt": "2026-12-03T14:07:05Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "NATO Must Measure Up in Response to Newest Russian Threat",
+      "url": "https://www.fairobserver.com/politics/nato-must-measure-up-in-response-to-newest-russian-threat/",
+      "source": "Fair Observer",
+      "publishedAt": "2026-12-03T13:48:19Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The End of the Netanyahu Era?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-03T11:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Takeaways from North Korean leader Kim's second and third days in China",
+      "url": "https://m.economictimes.com/news/international/world-news/takeaways-from-north-korean-leader-kims-second-and-third-days-in-china/articleshow/136413093.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-03T10:19:36Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Kim Jong Un signals focus on economic development during China visit",
+      "url": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-03T09:20:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
     },
     {
       "title": "Beyond American hegemony",
@@ -19,36 +171,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "Navigating the geopolitical cauldron in the Arctic",
-      "url": "https://timesofindia.indiatimes.com/toi-blogs/beyond-borders/navigating-the-geopolitical-cauldron-in-the-arctic/articleshow/136404815.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-03T06:40:29Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump Draws the Line on Iran: Nuclear Weapons Must Be Stopped, but Regime Change Isn’t His Goal",
       "url": "https://www.naturalnews.com/2026-12-03-trump-draws-line-iran-no-nuclear-weapons.html",
       "source": "Naturalnews.com",
       "publishedAt": "2026-12-03T06:00:00Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Rubio Warns Ukraine War Could “Metastasize” Into NATO Territory as Ministers Meet in Brussels",
-      "url": "https://www.naturalnews.com/2026-12-03-rubio-warns-ukraine-war-metastasize-into-nato.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-03T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia brushes off British sanctions with new launch for its Starlink rival",
-      "url": "https://www.naturalnews.com/2026-12-03-russia-brushes-off-british-sanctions-new-launch.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-03T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Xi Hosts Kim Jong Un in Beijing State Ceremony as Great-Power Ties Shift",
@@ -83,14 +211,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "The week that was in international affairs: Spain takes a Right-turn, Nato debates downing Russian missiles",
-      "url": "https://timesofindia.indiatimes.com/toi-blogs/beyond-borders/the-week-that-was-in-international-affairs-spain-takes-a-right-turn-nato-debates-downing-russian-missiles/articleshow/136398911.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-03T03:23:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "North Korean leader Kim tours Tianjin before heading home from China state visit",
       "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
       "source": "CNA",
@@ -107,36 +227,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "Russian strikes on Ukraine kill 24, German embassy hit",
-      "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/",
-      "source": "RTE",
-      "publishedAt": "2026-12-03T01:28:01Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-03T00:55:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Americans' confidence in US military hits record low amid Iran war, survey finds",
-      "url": "https://www.foxnews.com/politics/americans-confidence-us-military-hits-record-low-amid-iran-war-survey-finds",
-      "source": "Fox News",
-      "publishedAt": "2026-12-03T00:13:23Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump’s Foreign Policy Of One",
       "url": "https://michaelmcfaul.substack.com/p/trumps-foreign-policy-of-one",
       "source": "Substack.com",
       "publishedAt": "2026-12-03T00:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "korea",
+      "_label": "N. Korea"
     },
     {
       "title": "Israel’s Unit 9900: Directly Aiding Saudi Targeting In Yemen While Committing Genocide In Gaza",
@@ -147,26 +243,10 @@
       "_label": "Iran War"
     },
     {
-      "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
-      "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
-      "source": "Fox News",
-      "publishedAt": "2026-12-02T22:14:10Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Report: Fighting intensifying in Hormuz as US weighs renewed Iran offensive",
       "url": "https://www.israelnationalnews.com/news/437715",
       "source": "Israelnationalnews.com",
       "publishedAt": "2026-12-02T22:09:53Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Inside Iran’s front line in the battle for the Strait of Hormuz | CNN",
-      "url": "https://www.cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl",
-      "source": "CNN",
-      "publishedAt": "2026-12-02T22:00:15Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -183,16 +263,8 @@
       "url": "https://www.huffpost.com/entry/pope-leo-xiv-calls-west-bank-church-attacks-racist_n_6b104216e4b0d2eeb434fcd9",
       "source": "HuffPost",
       "publishedAt": "2026-12-02T16:11:26Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Takeaways from Kim Jong Un's first state visit to China",
-      "url": "https://biztoc.com/x/0e0a918ac40f6e72",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-02T15:04:09Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "UN rights chief urges states to curb violations by Israel, Hezbollah",
@@ -203,36 +275,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-02T13:12:20Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "3 key takeaways from North Korean leader Kim's first state visit to China",
-      "url": "https://www.yahoo.com/news/world/articles/know-north-korean-leader-kims-130108253.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T13:01:08Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
       "title": "The Meaning of Nidal Hasan",
       "url": "https://www.thenation.com/article/society/nidal-hasan-fort-hood-pete-hegseth-execution/",
       "source": "Thenation.com",
       "publishedAt": "2026-12-02T10:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Democrats Can’t Get Outflanked on Iran",
-      "url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran/",
-      "source": "The American Prospect",
-      "publishedAt": "2026-12-02T10:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "US no longer seeking agreement with Iran, wants end to war: Trump",

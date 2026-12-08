@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-07T06:33:38Z",
-  "count": 22,
+  "updated": "2026-12-08T01:17:12Z",
+  "count": 18,
   "articles": [
+    {
+      "title": "Democrats Must Avoid the Foreign Policy Crusader Temptation",
+      "url": "https://original.antiwar.com/ted_galen_carpenter/2026/12/06/democrats-must-avoid-the-foreign-policy-crusader-temptation/",
+      "source": "Antiwar.com",
+      "publishedAt": "2026-12-07T00:00:59Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Avenue Q’s Schadenfreude",
+      "url": "https://chinaarticles.substack.com/p/avenue-qs-schadenfreude",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+      "url": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
+      "source": "Fox News",
+      "publishedAt": "2026-12-06T22:43:43Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+      "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+      "source": "Fox News",
+      "publishedAt": "2026-12-06T19:59:12Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "From trench warfare to underground warfare: Is the West ready?",
+      "url": "https://www.wnd.com/2026/12/trench-warfare-underground-warfare-is-west-ready/",
+      "source": "Wnd.com",
+      "publishedAt": "2026-12-06T19:41:13Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-06-2026/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-06T19:01:28Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin will be forced to negotiating table and strike peace deal with Ukraine after winter, says head of CIA",
+      "url": "https://www.dailymail.com/news/article-16349205/Putin-negotiating-table-peace-deal-Ukraine-CIA.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-06T18:16:18Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Lebanon’s Sovereignty Test: Who Holds the Weapons?",
+      "url": "https://www.fairobserver.com/region/middle_east_north_africa/lebanons-sovereignty-test-who-holds-the-weapons/",
+      "source": "Fair Observer",
+      "publishedAt": "2026-12-06T16:22:25Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-06T16:15:46Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Moscow Storage Wars: Sputnik-S and Nukes-in-Orbit",
+      "url": "https://www.armscontrolwonk.com/archive/1222600/moscow-storage-wars-sputnik-s-and-nukes-in-orbit/",
+      "source": "Armscontrolwonk.com",
+      "publishedAt": "2026-12-06T16:07:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Europe has 'no intention' of blockading Russia exclave: France FM",
+      "url": "https://www.thelocal.com/20261206/europe-has-no-intention-of-blockading-russia-exclave-france-fm",
+      "source": "Thelocal.com",
+      "publishedAt": "2026-12-06T15:30:08Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Zelensky visits UK for talks on Ukraine support",
+      "url": "https://www.rte.ie/news/world/2026/1206/1601876-zelensky-uk-support/",
+      "source": "RTE",
+      "publishedAt": "2026-12-06T14:46:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Unlikely Answer to Russia’s Jet-Powered Drones",
+      "url": "https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-06T13:30:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-06T10:25:33Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Vladimir Putin has \"promised\" Ukraine will fall this winter: CIA Director Ratcliffe",
+      "url": "https://m.economictimes.com/news/defence/vladimir-putin-has-promised-ukraine-will-fall-this-winter-cia-director-ratcliffe/articleshow/136496351.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-06T08:40:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "No Peace, No Deal: Iran Vows to Keep Strait Closed Until U.S. Meets Seven Conditions",
       "url": "https://www.naturalnews.com/2026-12-06-iran-keep-strait-closed-until-us-meets-conditions.html",
@@ -19,164 +139,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "CIA Chief Says Putin Unlikely To End Ukraine War This Winter, Sees Spring Opening For Talks",
-      "url": "https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-06T03:33:06Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia unlikely to consider Ukraine peace deal before spring: CIA chief John Ratcliffe",
-      "url": "https://timesofindia.indiatimes.com/defence/international/russia-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-john-ratcliffe/articleshow/136492275.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-06T02:55:19Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Deterring wars and why fighting doesn’t have to happen",
       "url": "https://www.wnd.com/2026/12/deterring-wars-why-fighting-doesnt-have-happen/",
       "source": "Wnd.com",
       "publishedAt": "2026-12-06T01:09:12Z",
       "_cat": "nuclear",
       "_label": "Nuclear"
-    },
-    {
-      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-05T21:46:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Spy chief warns ‘we could be in for some difficult times’ as wars around the world continue to spread, overlap and edge ‘ever closer to home’",
-      "url": "https://fortune.com/2026/12/05/spy-chief-mi6-difficult-times-world-wars-iran-russia-ukraine/",
-      "source": "Fortune",
-      "publishedAt": "2026-12-05T18:43:59Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Over 600,000 Russian Troops Killed in Ukraine, UK Spy Chief Claims",
-      "url": "https://www.breitbart.com/europe/2026/12/05/over-600000-russian-troops-killed-in-ukraine-uk-spy-chief-claims/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-05T17:08:46Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids",
-      "url": "https://www.rferl.org/a/33913991.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-05T17:05:52Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-      "url": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-05T16:15:03Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-05T15:20:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "WATCH RT crew caught in crossfire during pro-Hezbollah protests in Beirut",
-      "url": "https://rt-english.com/news/649714-rt-crew-attacked-beirut-protests/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-05T14:33:43Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
-      "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
-      "source": "The Conversation Africa",
-      "publishedAt": "2026-12-05T12:32:36Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-      "url": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-05T12:25:57Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
-      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "source": "Www.gov.uk",
-      "publishedAt": "2026-12-05T10:41:24Z",
-      "_cat": "nuclear",
-      "_label": "Nuclear"
-    },
-    {
-      "title": "Nuclear threat from underwater? Kim Jong Un's submarine project nears major milestone",
-      "url": "https://timesofindia.indiatimes.com/defence/international/nuclear-threat-from-underwater-kim-jong-uns-submarine-project-nears-major-milestone/articleshow/136477005.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-05T10:16:27Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "US F-16 pilot in good condition after fighter went down near Iran",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/us-f-16-pilot-in-good-condition-after-fighter-went-down-near-iran",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-05T07:53:44Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump says pilot rescued and in 'great shape' after US fighter jet lost near Iran",
-      "url": "https://www.thejournal.ie/pilot-rescued-near-iran-us-7248656-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-05T07:30:10Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump confirms rescue of pilot after loss of US fighter jet",
-      "url": "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-05T06:51:56Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Lara Marlowe: Trump’s sycophancy towards Putin has taken a more sinister turn",
-      "url": "https://www.irishtimes.com/opinion/2026/12/05/lara-marlowe-trumps-sycophancy-towards-putin-has-taken-a-more-sinister-turn/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-05T06:05:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Leaked Macron-Burnham Call Risks Global Conflict",
-      "url": "https://www.naturalnews.com/2026-12-05-leaked-macron-burnham-call-risks-global-conflict.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-05T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Defence Secretary Wes Streeting signals support for Nato to shoot down Russian missiles and drones - as five are killed in blast at nuclear weapons research base",
-      "url": "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-05T01:50:41Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     }
   ]
 }

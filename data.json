@@ -1,30 +1,182 @@
 {
-  "updated": "2026-12-09T03:14:42Z",
-  "count": 24,
+  "updated": "2026-12-09T19:58:38Z",
+  "count": 30,
   "articles": [
     {
-      "title": "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov’t Shutdown",
-      "url": "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-08T03:12:06Z",
+      "title": "Navy Says 14 Sailors on Carriers Have Died by Suicide Since US Launched Iran War",
+      "url": "https://truthout.org/articles/navy-says-14-sailors-on-carriers-have-died-by-suicide-since-us-launched-iran-war/",
+      "source": "Truthout",
+      "publishedAt": "2026-12-08T19:26:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Rubio plans year-end news conference as the Trump administration juggles crises",
+      "url": "https://abcnews.com/US/wireStory/rubio-plans-year-end-news-conference-trump-administration-138761160",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-08T19:11:12Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-      "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
-      "source": "NBC News",
-      "publishedAt": "2026-12-07T23:09:47Z",
+      "title": "Russia Is Threatening To Ban Wikipedia. It's Founder Jimmy Wales Is Unhappy.",
+      "url": "https://www.rferl.org/a/russia-wikipedia-jimmy-wales-undesirable-censorship/33915835.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-08T19:08:20Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+      "title": "Coffee Break: Haig Hovaness Memorial – Jill Stein 2024 Anti-War Campaign Speech",
+      "url": "https://www.nakedcapitalism.com/2026/12/coffee-break-haig-hovaness-memorial-jill-stein-2024-anti-war-campaign-speech.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-08T19:00:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Joe Scarborough Pleas With Trump To Fire Cabinet Official ‘Getting In Bed With Commies’",
+      "url": "https://www.huffpost.com/entry/joe-scarborough-pleas-with-trump-to-fire-pete-hegseth-ukraine-aid_n_6b183a19e4b0c02cc4ed1ff5",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-08T19:00:18Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Kushner, Witkoff Discussed Russia-Ukraine POWs Exchange With Ushakov",
+      "url": "https://sputnikglobe.com/20261208/kushner-witkoff-discussed-russia-ukraine-pows-exchange-with-ushakov-1125206918.html",
+      "source": "Sputnikglobe.com",
+      "publishedAt": "2026-12-08T18:03:11Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-08T16:41:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Zelensky makes veiled swipe at Trump's relationship with Putin and lashes out at NATO's fears conflict could escalate saying 'This is already full-scale war!'",
+      "url": "https://www.dailymail.com/news/article-16354361/zelensky-trump-relationship-putin-nato-fears-ukraine-war-escalation.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-08T16:32:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Crowdfunding warships? North Korea seeks public donations for Kim’s naval expansion",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/crowdfunding-warships-north-korea-seeks-public-donations-for-kims-naval-expansion/articleshow/136566493.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-08T15:41:08Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+      "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
       "source": "Al Jazeera English",
-      "publishedAt": "2026-12-07T22:59:50Z",
+      "publishedAt": "2026-12-08T14:33:38Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "US bases a ‘source of insecurity’ for host nations – Iranian FM",
+      "url": "https://rt-english.com/news/649811-iran-us-military-bases-middle-east-security/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-08T14:32:40Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "EU member blasts bloc’s war-hungry leaders",
+      "url": "https://rt-english.com/news/649812-fico-eu-ukraine-conflict/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-08T14:30:36Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
+    },
+    {
+      "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
+      "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+      "source": "Fox News",
+      "publishedAt": "2026-12-08T14:21:39Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump threatens troop withdrawal, Ukraine cuts if US govt shuts down",
+      "url": "https://punchng.com/trump-threatens-troop-withdrawal-ukraine-cuts-if-us-govt-shuts-down/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-08T13:53:31Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump snubs Netanyahu’s call – media",
+      "url": "https://rt-english.com/news/649805-trump-netanyahu-phone-call-iran/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-08T12:00:08Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
+      "url": "https://www.foxnews.com/opinion/north-koreas-nuclear-weapons-danger-to-the-usa",
+      "source": "Fox News",
+      "publishedAt": "2026-12-08T11:00:14Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Ending the War",
+      "url": "https://www.thenation.com/article/politics/democrats-iran-war-america-forever-wars/",
+      "source": "Thenation.com",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump says he will scrap aid for Ukraine and pull US troops from Europe if the Democrats trigger government shutdown in budget row",
+      "url": "https://www.dailymail.com/news/article-16353163/Trump-says-scrap-aid-Ukraine-pull-US-troops-Europe-Democrats-trigger-government-shutdown-budget-row.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-08T08:55:47Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "UNIFIL exit sparks fears of security vacuum in Lebanon",
+      "url": "https://www.rte.ie/news/2026/1208/1602078-unifil-security-lebanon/",
+      "source": "RTE",
+      "publishedAt": "2026-12-08T05:52:37Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "‘No nuclear fatwa’: Araghchi says Khamenei’s assassination left Iran without nuke ban",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/no-nuclear-fatwa-araghchi-says-khameneis-assassination-left-tehran-without-nuke-ban/articleshow/136548882.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-08T05:25:11Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel’s PM-in-waiting backs renewed strikes on Iran",
+      "url": "https://rt-english.com/news/649797-israel-pm-iran-war/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-08T04:59:41Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran rejects UNSC briefing on nuclear program, calls session \"blatant abuse\" of authority",
+      "url": "https://m.economictimes.com/news/defence/iran-rejects-unsc-briefing-on-nuclear-program-calls-session-blatant-abuse-of-authority/articleshow/136548178.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-08T04:52:46Z",
+      "_cat": "iran",
+      "_label": "Iran War"
     },
     {
       "title": "9 months into the Iran war, a top U.S. commander is trying to define victory",
@@ -35,22 +187,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
-      "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
-      "source": "Fox News",
-      "publishedAt": "2026-12-07T21:11:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "UK pledges more long-range missiles for Ukraine",
-      "url": "https://rt-english.com/news/649794-uk-cruise-missiles-supplies-ukraine/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-07T21:06:21Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Zelenskyy warns UK of Russian threat during London diplomatic push",
       "url": "https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668",
       "source": "ABC News (AU)",
@@ -59,60 +195,12 @@
       "_label": "Nuclear"
     },
     {
-      "title": "US, UK intelligence report more than 600,000 Russian fatalities in Ukraine; Moscow rejects data",
-      "url": "https://www.voanews.com/a/us-uk-intelligence-report-more-than-600-000-russian-fatalities-in-ukraine-moscow-rejects-data/8232151.html",
-      "source": "VOA News",
-      "publishedAt": "2026-12-07T19:55:17Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Israel is on the verge of a new government. What next?",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-07T19:41:02Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Zelenskyy Wants To Escalate The West’s Nuclear Tensions With Russia",
-      "url": "https://dailycaller.com/2026/12/07/zelenskyy-pushes-united-kingdom-extend-nuclear-umbrella/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-07T19:31:42Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump dangles troop threat as clock ticks on shutdown feud",
-      "url": "https://www.rawstory.com/trump-ukraine-2678650989/",
-      "source": "Raw Story",
-      "publishedAt": "2026-12-07T19:10:01Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-      "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
-      "source": "OilPrice.com",
-      "publishedAt": "2026-12-07T19:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
       "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
       "source": "Fox News",
       "publishedAt": "2026-12-07T18:00:11Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "European arms firms outpace US rivals as military spending surges – SIPRI",
-      "url": "https://rt-english.com/news/649790-eu-arms-firms-growth/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-07T17:57:38Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "12/7/26 National Security and Korean News and Commentary",
@@ -127,8 +215,8 @@
       "url": "https://dailycaller.com/2026/12/07/global-war-on-terror-ghost-iran-war/",
       "source": "The Daily Caller",
       "publishedAt": "2026-12-07T15:51:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "nuclear",
+      "_label": "Nuclear"
     },
     {
       "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
@@ -139,52 +227,12 @@
       "_label": "Nuclear"
     },
     {
-      "title": "US 'nuke sniffer' plane arrives in UK days after mystery explosion at Russian nuclear research centre",
-      "url": "https://www.dailymail.com/news/article-16350507/US-nuke-sniffer-plane-arrives-UK-Russian-nuclear-research-centre-explosion.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-07T13:58:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea turns to crowdfunding to finance warship construction",
       "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction",
       "source": "Al Jazeera English",
       "publishedAt": "2026-12-07T11:53:24Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Türkiye, seven other countries to hold Iran talks in Berlin",
-      "url": "https://www.hurriyetdailynews.com/turkiye-seven-other-countries-to-hold-iran-talks-in-berlin-230268",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-07T11:42:39Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Does the US have an exit strategy for the Iran war?",
-      "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-07T11:29:04Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Report: Iran Strikes Exposed Limits of U.S. Air Defenses, Prompting West Asia Missile Race",
-      "url": "https://www.naturalnews.com/2026-12-07-iran-strikes-showed-limits-us-air-defenses.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-07T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US Bombs Multiple Locations on Iran’s Qeshm Island as War Continues To Escalate",
-      "url": "https://activistpost.com/us-bombs-multiple-locations-on-irans-qeshm-island-as-war-continues-to-escalate/",
-      "source": "Activistpost.com",
-      "publishedAt": "2026-12-07T02:37:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "Avenue Q’s Schadenfreude",

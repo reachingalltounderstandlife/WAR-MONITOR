@@ -1,22 +1,126 @@
 {
-  "updated": "2026-12-08T17:40:49Z",
-  "count": 26,
+  "updated": "2026-12-09T03:14:42Z",
+  "count": 24,
   "articles": [
+    {
+      "title": "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov’t Shutdown",
+      "url": "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-08T03:12:06Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+      "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+      "source": "NBC News",
+      "publishedAt": "2026-12-07T23:09:47Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-07T22:59:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "9 months into the Iran war, a top U.S. commander is trying to define victory",
+      "url": "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+      "source": "CNN",
+      "publishedAt": "2026-12-07T21:14:22Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+      "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+      "source": "Fox News",
+      "publishedAt": "2026-12-07T21:11:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "UK pledges more long-range missiles for Ukraine",
+      "url": "https://rt-english.com/news/649794-uk-cruise-missiles-supplies-ukraine/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-07T21:06:21Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Zelenskyy warns UK of Russian threat during London diplomatic push",
+      "url": "https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-07T19:59:21Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "US, UK intelligence report more than 600,000 Russian fatalities in Ukraine; Moscow rejects data",
+      "url": "https://www.voanews.com/a/us-uk-intelligence-report-more-than-600-000-russian-fatalities-in-ukraine-moscow-rejects-data/8232151.html",
+      "source": "VOA News",
+      "publishedAt": "2026-12-07T19:55:17Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Israel is on the verge of a new government. What next?",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-07T19:41:02Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Zelenskyy Wants To Escalate The West’s Nuclear Tensions With Russia",
+      "url": "https://dailycaller.com/2026/12/07/zelenskyy-pushes-united-kingdom-extend-nuclear-umbrella/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-07T19:31:42Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump dangles troop threat as clock ticks on shutdown feud",
+      "url": "https://www.rawstory.com/trump-ukraine-2678650989/",
+      "source": "Raw Story",
+      "publishedAt": "2026-12-07T19:10:01Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
+      "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+      "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
+      "source": "Fox News",
+      "publishedAt": "2026-12-07T18:00:11Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "European arms firms outpace US rivals as military spending surges – SIPRI",
+      "url": "https://rt-english.com/news/649790-eu-arms-firms-growth/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-07T17:57:38Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "12/7/26 National Security and Korean News and Commentary",
       "url": "https://smallwarsjournal.com/2026/12/07/12-7-26-national-security-and-korean-news-and-commentary/",
       "source": "Smallwarsjournal.com",
       "publishedAt": "2026-12-07T17:38:52Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
-      "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-07T17:03:30Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "korea",
+      "_label": "N. Korea"
     },
     {
       "title": "Global War On Terror’s Ghosts Resurface With Iran",
@@ -25,38 +129,6 @@
       "publishedAt": "2026-12-07T15:51:36Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Germany to help Kiev target sites inside Russia – media",
-      "url": "https://rt-english.com/news/649787-germany-help-kiev-strike-russsia/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-07T15:21:23Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "CIA Warns Ukraine War Will Drag On Through Winter",
-      "url": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html",
-      "source": "OilPrice.com",
-      "publishedAt": "2026-12-07T15:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Military training exercise at CFB Edmonton has new fighting force defending Latvia",
-      "url": "https://www.cbc.ca/news/canada/edmonton/year-military-reorganization-9.7450680",
-      "source": "CBC News",
-      "publishedAt": "2026-12-07T14:57:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Down the Rabbit Hole: Is the 'Far Right' back in Europe?",
-      "url": "https://timesofindia.indiatimes.com/world/europe/down-the-rabbit-holeis-the-far-right-back-in-europe/articleshow/136531636.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-07T14:38:04Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
@@ -73,14 +145,6 @@
       "publishedAt": "2026-12-07T13:58:36Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "EU+ scrambling to make Ukraine peace talks proposal – Politico",
-      "url": "https://rt-english.com/news/649775-eu-ukraine-talks-framework/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-07T13:57:18Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "North Korea turns to crowdfunding to finance warship construction",
@@ -107,22 +171,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-      "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-07T11:02:46Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Atlanticist Political Establishment Dreams of Mass Casualty Events in Europe, Project Estonia, and Wider War",
-      "url": "https://www.nakedcapitalism.com/2026/12/atlanticist-political-establishment-dreams-of-mass-casualty-events-in-europe-project-estonia-and-wider-war.html",
-      "source": "Nakedcapitalism.com",
-      "publishedAt": "2026-12-07T11:00:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Report: Iran Strikes Exposed Limits of U.S. Air Defenses, Prompting West Asia Missile Race",
       "url": "https://www.naturalnews.com/2026-12-07-iran-strikes-showed-limits-us-air-defenses.html",
       "source": "Naturalnews.com",
@@ -145,70 +193,6 @@
       "publishedAt": "2026-12-07T00:00:00Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
-      "url": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
-      "source": "Fox News",
-      "publishedAt": "2026-12-06T22:43:43Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
-      "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
-      "source": "Fox News",
-      "publishedAt": "2026-12-06T19:59:12Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "From trench warfare to underground warfare: Is the West ready?",
-      "url": "https://www.wnd.com/2026/12/trench-warfare-underground-warfare-is-west-ready/",
-      "source": "Wnd.com",
-      "publishedAt": "2026-12-06T19:41:13Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Lebanon’s Sovereignty Test: Who Holds the Weapons?",
-      "url": "https://www.fairobserver.com/region/middle_east_north_africa/lebanons-sovereignty-test-who-holds-the-weapons/",
-      "source": "Fair Observer",
-      "publishedAt": "2026-12-06T16:22:25Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-06T10:25:33Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "No Peace, No Deal: Iran Vows to Keep Strait Closed Until U.S. Meets Seven Conditions",
-      "url": "https://www.naturalnews.com/2026-12-06-iran-keep-strait-closed-until-us-meets-conditions.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-06T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israel’s Plan for permanent Occupation of Lebanon: Bulldozers and the Yellow Line:",
-      "url": "https://www.juancole.com/2026/12/permanent-occupation-bulldozers.html",
-      "source": "Juancole.com",
-      "publishedAt": "2026-12-06T05:04:43Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Deterring wars and why fighting doesn’t have to happen",
-      "url": "https://www.wnd.com/2026/12/deterring-wars-why-fighting-doesnt-have-happen/",
-      "source": "Wnd.com",
-      "publishedAt": "2026-12-06T01:09:12Z",
-      "_cat": "nuclear",
-      "_label": "Nuclear"
     }
   ]
 }

@@ -1,54 +1,198 @@
 {
-  "updated": "2026-12-12T05:08:04Z",
-  "count": 34,
+  "updated": "2026-12-12T21:34:54Z",
+  "count": 39,
   "articles": [
     {
-      "title": "NATO Will Drag America Into War",
-      "url": "https://www.americanthinker.com/articles/2026/12/nato-will-drag-america-into-war/",
-      "source": "Americanthinker.com",
-      "publishedAt": "2026-12-11T05:00:00Z",
+      "title": "The 30 Best Documentaries of 2026",
+      "url": "https://www.esquire.com/entertainment/movies/a74680456/best-documentaries-to-watch-2026/",
+      "source": "esquire.com",
+      "publishedAt": "2026-12-11T21:15:09Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Pakistan, US discuss trade, security, regional issues in bilateral talks held after nearly a decade",
-      "url": "https://m.economictimes.com/news/international/world-news/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/articleshow/136642508.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-11T04:26:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
+      "url": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
+      "source": "Fox News",
+      "publishedAt": "2026-12-11T20:36:30Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
     },
     {
-      "title": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/articleshow/136641070.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-11T02:55:08Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-11T19:25:49Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
     },
     {
-      "title": "Celebrations in the streets of Tel Aviv as Eisenkot takes power as Israeli PM after ousting Netanyahu",
-      "url": "https://www.dailymail.com/news/article-16361471/Celebrations-streets-Tel-Aviv-Eisenkot-Israeli-PM-Netanyahu.html",
+      "title": "Trump Admin Ends TPS for Lebanon After UN Warns of Israeli War Crimes There",
+      "url": "https://truthout.org/articles/trump-admin-ends-tps-for-lebanon-after-un-warns-of-israeli-war-crimes-there/",
+      "source": "Truthout",
+      "publishedAt": "2026-12-11T18:11:53Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Russia's 'Doomsday Radio' broadcasts 23 mysterious messages with a weapon of war buried in the code",
+      "url": "https://www.dailymail.com/sciencetech/article-16362687/russia-doomsday-radio-secret-messages.html",
       "source": "Dailymail.com",
-      "publishedAt": "2026-12-11T01:39:04Z",
+      "publishedAt": "2026-12-11T17:59:40Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Is the Bibi era over?",
+      "url": "https://rt-english.com/news/650040-is-bibi-era-over/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-11T17:11:25Z",
       "_cat": "iran",
       "_label": "Iran War"
+    },
+    {
+      "title": "Netanyahu calls for protests against Israel’s new government hours after leaving office",
+      "url": "https://punchng.com/netanyahu-calls-for-protests-against-israels-new-government-hours-after-leaving-office/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-11T14:50:45Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Oil prices fall nearly 6% on hopes of Iran war de-escalation",
+      "url": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-11T14:28:06Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-11T14:27:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Pakistan, US hold bilateral talks after decade, focus on trade, security",
+      "url": "https://www.business-standard.com/world-news/pakistan-us-hold-bilateral-talks-after-decade-focus-on-trade-security-126121100188_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-11T13:58:11Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "How strong is Hamas in Gaza after years of war?",
+      "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-11T13:57:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Meloni draws ‘red line’ for Zelensky",
+      "url": "https://rt-english.com/news/650034-meloni-red-line-zelensky-libya/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-11T13:30:59Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Defense Policy Bill Would Block Hegseth’s ‘Department Of War’ Rebranding",
+      "url": "https://www.huffpost.com/entry/us-defense-policy-bill-things-to-know_n_6b1bf1aae4b09299d347a2e9",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-11T13:02:20Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "No, Jared Kushner, Diplomacy Isn’t Golf",
+      "url": "https://www.theatlantic.com/international/2026/12/jared-kushner-diplomacy-golf-ukraine-russia/689750/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-11T13:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Day 1,752 of WW3. To no one's surprise, Moscow has ties to European groups opposed to re-arming. Pooty-Poot waffles on a timeline for repairing the Kerch bridge, and the orcupied nuke plant loses power again. This is your Friday Ukraine War thread [News]",
+      "url": "https://www.fark.com/comments/14289342/Day-1752-of-WW3-To-no-ones-surprise-Moscow-has-ties-to-European-groups-opposed-to-re-arming-Pooty-Poot-waffles-on-a-timeline-for-repairing-Kerch-bridge-the-orcupied-nuke-plant-loses-power-again-This-is-your-Friday-Ukraine-War-thread",
+      "source": "Fark.com",
+      "publishedAt": "2026-12-11T13:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Friday: Hili dialogue",
+      "url": "https://whyevolutionistrue.com/2026/12/11/friday-hili-dialogue-607/",
+      "source": "Whyevolutionistrue.com",
+      "publishedAt": "2026-12-11T12:45:20Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+      "url": "https://www.business-standard.com/world-news/israel-s-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-126121100891_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-11T12:03:38Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Links 12/11/2026",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-11-2026.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-11T11:55:33Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "The Dangers of the Blurring Lines Between Terrorism and War",
+      "url": "https://www.nakedcapitalism.com/2026/12/the-dangers-of-the-blurring-lines-between-terrorism-and-war.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-11T11:54:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin Says He's Boosting His Military Presence in Central Europe, Talks Tactical Nukes, Blames NATO",
+      "url": "https://www.breitbart.com/europe/2026/12/11/putin-says-hes-boosting-his-military-presence-in-central-europe-talks-tactical-nukes-blames-nato/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-11T10:37:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
+      "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
+      "source": "War on the Rocks",
+      "publishedAt": "2026-12-11T08:30:45Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "U.S. and South Korea revive stalled nuclear submarine talks after six-month freeze",
+      "url": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Beyond Netanyahu: Changing the Government, Preserving the Regime",
+      "url": "https://www.juancole.com/2026/12/netanyahu-government-preserving.html",
+      "source": "Juancole.com",
+      "publishedAt": "2026-12-11T05:15:10Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
       "url": "https://m.economictimes.com/news/international/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/articleshow/136639421.cms",
       "source": "Economictimes.com",
       "publishedAt": "2026-12-11T00:32:54Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says",
-      "url": "https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/",
-      "source": "Defense One",
-      "publishedAt": "2026-12-11T00:19:12Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
@@ -63,24 +207,8 @@
       "url": "https://www.rte.ie/news/middle-east/2026/1210/1602534-explainer-eisenkot-new-government/",
       "source": "RTE",
       "publishedAt": "2026-12-10T22:19:30Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
-      "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
-      "source": "Vox",
-      "publishedAt": "2026-12-10T22:15:02Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Gaza Remains in Limbo as Eisenkot Takes Over",
-      "url": "https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-10T22:09:26Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Israel’s Knesset Votes in Favor of Eisenkot Government, Ousting Netanyahu",
@@ -91,76 +219,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "How Gadi Eisenkot will change Israel’s stance on Iran, the US and Gaza after Benjamin Netanyahu’s ouster",
-      "url": "https://nypost.com/2026/12/10/world-news/how-gadi-eisenkot-will-change-israels-stance-on-iran-the-us-and-gaza/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-10T20:38:53Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Netanyahu is OUSTED: Long-serving Israeli Prime Minister loses power to rival Eisenkot",
-      "url": "https://www.dailymail.com/news/article-16360729/Netanyahu-OUSTED-Long-serving-Israeli-Prime-Minister-Eisenkot.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-10T20:19:03Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Putin’s year-end news conference: What are the key takeaways?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-10T20:00:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US Army Missile Unit Once Focused on Europe Shifts to Support Asia in Latest Pivot From Europe",
-      "url": "https://www.military.com/us-army-missile-unit-once-focused-on-europe-shifts-to-support-asia-in-latest-pivot-from-europe",
-      "source": "Military.com",
-      "publishedAt": "2026-12-10T19:21:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-10T19:15:22Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US Army missile unit once focused on Europe shifts to support Asia in latest pivot from Europe",
-      "url": "https://abcnews.com/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-10T18:30:27Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin touts nuclear arsenal during marathon year-end press conference",
-      "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-10T17:25:25Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Looks Like a Double Whammy of Missiles Out of North Korea",
       "url": "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
       "source": "Newser",
       "publishedAt": "2026-12-10T17:17:00Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-10T15:43:29Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "The US and Israel Are Playing With Nuclear Fire in Their War Against Iran",
@@ -211,14 +275,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Former army chief on course to replace Netanyahu as Israel's PM today",
-      "url": "https://www.thejournal.ie/new-israeli-pm-gadi-eisenkot-7254059-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-10T10:41:54Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
       "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
       "source": "Abcnews.com",
@@ -243,14 +299,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "North Korea fires at least one unidentified projectile, says South Korean military",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/north-korea-fires-at-least-one-unidentified-projectile-says-south-korean-military",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-10T08:46:24Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
       "title": "Hurdles facing Gadi Eisenkot after defeating Netanyahu",
       "url": "https://www.rte.ie/news/world/2026/1210/1602409-eisenkot-israel-challenges/",
       "source": "RTE",
@@ -263,14 +311,6 @@
       "url": "https://abcnews.com/International/wireStory/israels-parliament-set-vote-new-government-replace-netanyahu-138809228",
       "source": "Abcnews.com",
       "publishedAt": "2026-12-10T07:13:07Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Eisenkot dislodges Netanyahu to become Israeli PM",
-      "url": "https://www.rte.ie/news/middle-east/2026/1210/1602396-israel-coalition/",
-      "source": "RTE",
-      "publishedAt": "2026-12-10T03:27:29Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
     }

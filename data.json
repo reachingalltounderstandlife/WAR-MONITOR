@@ -1,7 +1,239 @@
 {
-  "updated": "2026-12-11T08:53:46Z",
-  "count": 31,
+  "updated": "2026-12-12T05:08:04Z",
+  "count": 34,
   "articles": [
+    {
+      "title": "NATO Will Drag America Into War",
+      "url": "https://www.americanthinker.com/articles/2026/12/nato-will-drag-america-into-war/",
+      "source": "Americanthinker.com",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Pakistan, US discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+      "url": "https://m.economictimes.com/news/international/world-news/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/articleshow/136642508.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-11T04:26:42Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/articleshow/136641070.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-11T02:55:08Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Celebrations in the streets of Tel Aviv as Eisenkot takes power as Israeli PM after ousting Netanyahu",
+      "url": "https://www.dailymail.com/news/article-16361471/Celebrations-streets-Tel-Aviv-Eisenkot-Israeli-PM-Netanyahu.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-11T01:39:04Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
+      "url": "https://m.economictimes.com/news/international/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/articleshow/136639421.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-11T00:32:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says",
+      "url": "https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/",
+      "source": "Defense One",
+      "publishedAt": "2026-12-11T00:19:12Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
+      "source": "CNA",
+      "publishedAt": "2026-12-10T23:28:23Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "The challenges awaiting Israel's new PM",
+      "url": "https://www.rte.ie/news/middle-east/2026/1210/1602534-explainer-eisenkot-new-government/",
+      "source": "RTE",
+      "publishedAt": "2026-12-10T22:19:30Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
+      "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
+      "source": "Vox",
+      "publishedAt": "2026-12-10T22:15:02Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Gaza Remains in Limbo as Eisenkot Takes Over",
+      "url": "https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-10T22:09:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Israel’s Knesset Votes in Favor of Eisenkot Government, Ousting Netanyahu",
+      "url": "https://truthout.org/articles/israels-knesset-votes-in-favor-of-eisenkot-government-ousting-netanyahu/",
+      "source": "Truthout",
+      "publishedAt": "2026-12-10T20:46:43Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "How Gadi Eisenkot will change Israel’s stance on Iran, the US and Gaza after Benjamin Netanyahu’s ouster",
+      "url": "https://nypost.com/2026/12/10/world-news/how-gadi-eisenkot-will-change-israels-stance-on-iran-the-us-and-gaza/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-10T20:38:53Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Netanyahu is OUSTED: Long-serving Israeli Prime Minister loses power to rival Eisenkot",
+      "url": "https://www.dailymail.com/news/article-16360729/Netanyahu-OUSTED-Long-serving-Israeli-Prime-Minister-Eisenkot.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-10T20:19:03Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin’s year-end news conference: What are the key takeaways?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-10T20:00:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "US Army Missile Unit Once Focused on Europe Shifts to Support Asia in Latest Pivot From Europe",
+      "url": "https://www.military.com/us-army-missile-unit-once-focused-on-europe-shifts-to-support-asia-in-latest-pivot-from-europe",
+      "source": "Military.com",
+      "publishedAt": "2026-12-10T19:21:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-10T19:15:22Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "US Army missile unit once focused on Europe shifts to support Asia in latest pivot from Europe",
+      "url": "https://abcnews.com/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-10T18:30:27Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin touts nuclear arsenal during marathon year-end press conference",
+      "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-10T17:25:25Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Looks Like a Double Whammy of Missiles Out of North Korea",
+      "url": "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
+      "source": "Newser",
+      "publishedAt": "2026-12-10T17:17:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-10T15:43:29Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "The US and Israel Are Playing With Nuclear Fire in Their War Against Iran",
+      "url": "https://truthout.org/articles/the-us-and-israel-are-playing-with-nuclear-fire-in-their-war-against-iran/",
+      "source": "Truthout",
+      "publishedAt": "2026-12-10T15:32:37Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
+      "url": "https://www.foxnews.com/politics/china-beginning-erode-decisive-advantage-us-military-experts-say",
+      "source": "Fox News",
+      "publishedAt": "2026-12-10T14:43:14Z",
+      "_cat": "taiwan",
+      "_label": "Taiwan"
+    },
+    {
+      "title": "North Korea Fires Ballistic Missiles Into Sea for Second Straight Day",
+      "url": "https://www.military.com/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
+      "source": "Military.com",
+      "publishedAt": "2026-12-10T14:25:20Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Kim Jong-un’s visit to China reflects an improvement in relations between the two countries",
+      "url": "https://theconversation.com/kim-jong-uns-visit-to-china-reflects-an-improvement-in-relations-between-the-two-countries-298516",
+      "source": "The Conversation Africa",
+      "publishedAt": "2026-12-10T12:19:47Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "North Korea performs ballistic missile tests for second consecutive day",
+      "url": "https://nypost.com/2026/12/10/world-news/north-korea-performs-ballistic-missile-tests-for-second-consecutive-day/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-10T11:07:36Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
+      "url": "https://time.com/article/2026/12/10/north-korea-kim-jong-un-military-navy-warship-construction-app-donation/",
+      "source": "Time",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Former army chief on course to replace Netanyahu as Israel's PM today",
+      "url": "https://www.thejournal.ie/new-israeli-pm-gadi-eisenkot-7254059-Dec2026/",
+      "source": "TheJournal.ie",
+      "publishedAt": "2026-12-10T10:41:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+      "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-10T09:11:33Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "North Korea turns to crowdfunding for warship construction",
+      "url": "https://nypost.com/2026/12/10/world-news/north-korea-turns-to-crowdfunding-for-warship-construction/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-10T09:06:16Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
     {
       "title": "North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests",
       "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-launches-fresh-ballistic-missile-as-japan-sounds-alarm-over-second-straight-day-of-tests/articleshow/136616263.cms",
@@ -19,28 +251,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "The 2026 War on the Rocks Holiday Reading List",
-      "url": "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list/",
-      "source": "War on the Rocks",
-      "publishedAt": "2026-12-10T08:30:23Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
       "title": "Hurdles facing Gadi Eisenkot after defeating Netanyahu",
       "url": "https://www.rte.ie/news/world/2026/1210/1602409-eisenkot-israel-challenges/",
       "source": "RTE",
       "publishedAt": "2026-12-10T07:57:13Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Putin is set to hold his annual year-end news conference",
-      "url": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-10T07:13:13Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
@@ -51,204 +267,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "Israel’s Gadi Eisenkot, head of the Yashar party, has backed renewed U.S.-Israeli attacks on Iran",
-      "url": "https://www.naturalnews.com/2026-12-10-eisenkot-has-backed-renewed-attacks-on-iran.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Driverless buses, robot deliveries: Inside Estonia’s high-tech revolution",
-      "url": "https://www.irishtimes.com/world/europe/2026/12/10/driverless-buses-robot-deliveries-inside-estonias-high-tech-revolution/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Kim Jong Un fires missiles toward Japan two days in a row, defying U.S. and South Korea",
-      "url": "https://www.naturalnews.com/2026-12-10-kim-missiles-japan-south-korea.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-10T06:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
-      "url": "https://www.dw.com/en/how-russias-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-10T05:46:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
-      "url": "https://www.dw.com/en/how-russias-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-10T05:46:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Military top commander warned Trump of Iran war risks, urged more planning",
-      "url": "https://www.business-standard.com/world-news/military-top-commander-warned-trump-of-iran-war-risks-urged-more-planning-126121000302_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-10T05:44:10Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?",
-      "url": "https://www.juancole.com/2026/12/houthis-resilience-hegemons.html",
-      "source": "Juancole.com",
-      "publishedAt": "2026-12-10T05:06:38Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "'A new really bad Iran': 4 scenarios US military chief warned Trump aides about before war",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-new-really-bad-iran-4-scenarios-us-military-chief-warned-trump-aides-about-before-war/articleshow/136611077.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-10T05:04:17Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US, South Korea still have 'shared goal' of North's denuclearisation",
-      "url": "https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676",
-      "source": "CNA",
-      "publishedAt": "2026-12-10T04:03:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Hegseth Unveils NATO 3.0 as Washington Reviews Forces in Europe",
-      "url": "https://www.lewrockwell.com/2026/12/no_author/hegseth-unveils-nato-3-0-as-washington-reviews-forces-in-europe/",
-      "source": "Lewrockwell.com",
-      "publishedAt": "2026-12-10T04:01:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war",
-      "url": "https://m.economictimes.com/news/international/world-news/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/articleshow/136609985.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-10T03:32:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Eisenkot dislodges Netanyahu to become Israeli PM",
       "url": "https://www.rte.ie/news/middle-east/2026/1210/1602396-israel-coalition/",
       "source": "RTE",
       "publishedAt": "2026-12-10T03:27:29Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Rubio calls Zelenskyy 'ungrateful' over his claims on Trump's war stance",
-      "url": "https://www.business-standard.com/world-news/rubio-calls-zelenskyy-ungrateful-over-his-claims-on-trump-s-war-stance-126121000018_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-10T03:07:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Ukraine, US and Europe weigh peace talks with Russia",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-10T02:05:53Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Top US military commander urged more planning before Iran war: Report",
-      "url": "https://m.economictimes.com/news/defence/top-us-military-commander-urged-more-planning-before-iran-war-report/articleshow/136608253.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-10T01:31:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Top US commander urged more planning before Iran war, NYT reports",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/top-us-commander-urged-more-planning-before-iran-war-nyt-reports",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-10T01:17:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Louisiana runoffs begin to draw national attention: From the Politics Desk",
-      "url": "https://www.nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793",
-      "source": "NBC News",
-      "publishedAt": "2026-12-09T23:28:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US push for regime change in Iran has backfired – ex-UK diplomat (VIDEO)",
-      "url": "https://rt-english.com/news/649876-us-iran-regime-change-failure/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-09T22:08:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran-backed Houthis strike Saudi skyscraper; 13 injured",
-      "url": "https://m.economictimes.com/news/international/world-news/iran-backed-houthis-strike-saudi-skyscraper-13-injured/articleshow/136597771.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-09T15:23:29Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
-      "url": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-09T13:52:40Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea Turns to Crowdfunding for Warship Construction Program",
-      "url": "https://www.military.com/north-korea-turns-to-crowdfunding-for-warship-construction-program",
-      "source": "Military.com",
-      "publishedAt": "2026-12-09T12:51:53Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea turns to crowdfunding for warship construction program",
-      "url": "https://abcnews.com/International/wireStory/north-korea-turns-crowdfunding-warship-construction-program-138781361",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-09T12:48:18Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea resumes missile launches after Kim Jong Un's Beijing visit",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-resumes-missile-launches-after-kim-jong-uns-beijing-visit/articleshow/136591322.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-09T11:49:20Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea launches suspected missile days after Kim Jong Un’s historic state visit to China",
-      "url": "https://nypost.com/2026/12/09/world-news/north-korea-launches-suspected-missile-days-after-kim-jong-uns-state-visit-to-china/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-09T10:46:22Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "UN conference urges nuclear nations to ensure human control of all weapons, warning of AI manipulation",
-      "url": "https://www.naturalnews.com/2026-12-09-un-conference-urges-nuclear-nations-to-ensure-human-control-of-all-weapons.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-09T06:00:00Z",
-      "_cat": "nuclear",
-      "_label": "Nuclear"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     }
   ]
 }

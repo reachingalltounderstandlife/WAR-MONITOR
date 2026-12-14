@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-13T11:45:14Z",
-  "count": 26,
+  "updated": "2026-12-14T03:16:30Z",
+  "count": 16,
   "articles": [
+    {
+      "title": "Serbian government not ruling out sabotage after deadly explosion",
+      "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-13T03:11:10Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "IAN BIRRELL: Serbian plant blast bears the hallmarks of the Kremlin's gangster regime",
+      "url": "https://www.dailymail.com/debate/article-16365429/IAN-BIRRELL-Kremlins-gangster-regime.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-13T02:18:14Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Wall Street Journal analysis: Europe is on the brink of war with Russia, but no one wants to admit it – Putin is fighting dirty",
+      "url": "https://en.protothema.gr/2026/12/13/wall-street-journal-analysis-europe-is-on-the-brink-of-war-with-russia-but-no-one-wants-to-admit-it-putin-is-fighting-dirty/",
+      "source": "Protothema.gr",
+      "publishedAt": "2026-12-13T00:27:10Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Minimization of the Russian threat won’t work",
+      "url": "https://www.wnd.com/2026/12/minimization-russian-threat-wont-work/",
+      "source": "Wnd.com",
+      "publishedAt": "2026-12-12T22:32:11Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump-Praised Democrat John Fetterman Clashes With Reporter Over Netanyahu — 'Are You Pro-Hamas?'",
+      "url": "https://radaronline.com/p/trump-praised-democrat-john-fetterman-clashes-with-reporter-over-netanyahu-are-you-pro-hamas/",
+      "source": "Radaronline.com",
+      "publishedAt": "2026-12-12T18:12:23Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Rubio Previews Foreign Policy Priorities for 2027",
+      "url": "https://www.thegatewaypundit.com/2026/12/rubio-previews-foreign-policy-priorities-2027/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-12-12T17:00:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+      "url": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+      "source": "Fox News",
+      "publishedAt": "2026-12-12T15:00:33Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "At least 7 dead and 1,300 injured after explosions at Serbian defense facility",
+      "url": "https://www.yahoo.com/news/world/articles/powerful-explosions-rip-industrial-area-053838507.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-12T12:43:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Links 12/12/2026",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-12-2026.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-12T11:55:14Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "Trump got his Yalta moment in Shenzhen. Now he needs a Truman Doctrine for Putin",
       "url": "https://fortune.com/2026/12/12/truman-doctrine-yalta-shenzhen-putin-russia-ukraine-robert-hormats/",
@@ -43,22 +115,6 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Irish neutrality wars: From the triple lock to EU cooperation, where does Ireland stand now?",
-      "url": "https://www.irishtimes.com/life-style/people/2026/12/12/irish-neutrality-wars-from-the-triplelock-to-eu-cooperation-where-does-ireland-stand-now/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Zelenskyy says he's 'afraid' of presidential election in France. Here's why",
-      "url": "https://www.business-standard.com/world-news/zelenskyy-says-he-s-afraid-of-presidential-election-in-france-here-s-why-126121200191_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-12T04:40:19Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Memo to Trump: Iran Can Be More Than America’s Ally. It Can Be a Friend",
       "url": "https://www.lewrockwell.com/2026/12/mike-whitney/memo-to-trump-iran-can-be-more-than-americas-ally-it-can-be-a-friend/",
       "source": "Lewrockwell.com",
@@ -67,148 +123,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine",
-      "url": "https://timesofindia.indiatimes.com/defence/international/how-saudi-arabias-houthi-threat-is-creating-an-ammo-crisis-for-ukraine/articleshow/136671668.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-12T03:43:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Oil: Brent crude falls below $85 as prices post weekly losses of more than 6% amid Iran developments",
       "url": "https://en.protothema.gr/2026/12/12/oil-brent-crude-falls-below-85-as-prices-post-weekly-losses-of-more-than-6-amid-iran-developments/",
       "source": "Protothema.gr",
       "publishedAt": "2026-12-12T00:17:22Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "ROBERT HARDMAN reports from Estonia where our soldiers are now preparing vital defensive positions straight out of 1914",
-      "url": "https://www.dailymail.com/news/article-16363673/ROBERT-HARDMAN-reports-Estonia-soldiers-preparing-vital-defensive-positions-straight-1914.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-11T23:50:09Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump embraces Eisenkot after growing tired of Netanyahu",
-      "url": "https://www.cnn.com/2026/12/11/politics/trump-israel-eisenkot-netanyahu",
-      "source": "CNN",
-      "publishedAt": "2026-12-11T23:39:50Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Zelensky says military pensioner with ties to Russia was behind car bombing that killed Ukrainian general and is now in Belarus",
-      "url": "https://www.dailymail.com/news/article-16363867/Zelensky-military-pensioner-Russia-car-bombing-killed-general.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-11T23:30:59Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "The 30 Best Documentaries of 2026",
-      "url": "https://www.esquire.com/entertainment/movies/a74680456/best-documentaries-to-watch-2026/",
-      "source": "esquire.com",
-      "publishedAt": "2026-12-11T21:15:09Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump Admin Ends TPS for Lebanon After UN Warns of Israeli War Crimes There",
-      "url": "https://truthout.org/articles/trump-admin-ends-tps-for-lebanon-after-un-warns-of-israeli-war-crimes-there/",
-      "source": "Truthout",
-      "publishedAt": "2026-12-11T18:11:53Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Is the Bibi era over?",
-      "url": "https://rt-english.com/news/650040-is-bibi-era-over/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-11T17:11:25Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Netanyahu calls for protests against Israel’s new government hours after leaving office",
-      "url": "https://punchng.com/netanyahu-calls-for-protests-against-israels-new-government-hours-after-leaving-office/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-11T14:50:45Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Oil prices fall nearly 6% on hopes of Iran war de-escalation",
-      "url": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-11T14:28:06Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Pakistan, US hold bilateral talks after decade, focus on trade, security",
-      "url": "https://www.business-standard.com/world-news/pakistan-us-hold-bilateral-talks-after-decade-focus-on-trade-security-126121100188_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-11T13:58:11Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "How strong is Hamas in Gaza after years of war?",
-      "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-11T13:57:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Defense Policy Bill Would Block Hegseth’s ‘Department Of War’ Rebranding",
-      "url": "https://www.huffpost.com/entry/us-defense-policy-bill-things-to-know_n_6b1bf1aae4b09299d347a2e9",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-11T13:02:20Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
-      "url": "https://www.business-standard.com/world-news/israel-s-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-126121100891_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-11T12:03:38Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
-      "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
-      "source": "War on the Rocks",
-      "publishedAt": "2026-12-11T08:30:45Z",
-      "_cat": "nuclear",
-      "_label": "Nuclear"
-    },
-    {
-      "title": "U.S. and South Korea revive stalled nuclear submarine talks after six-month freeze",
-      "url": "https://www.naturalnews.com/2026-12-11-south-korea-nuclear-submarine-freeze.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-11T06:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Beyond Netanyahu: Changing the Government, Preserving the Regime",
-      "url": "https://www.juancole.com/2026/12/netanyahu-government-preserving.html",
-      "source": "Juancole.com",
-      "publishedAt": "2026-12-11T05:15:10Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
-      "url": "https://m.economictimes.com/news/international/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/articleshow/136639421.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-11T00:32:54Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
     }
   ]
 }

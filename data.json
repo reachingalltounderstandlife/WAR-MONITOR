@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-16T16:42:37Z",
-  "count": 32,
+  "updated": "2026-12-16T23:45:28Z",
+  "count": 31,
   "articles": [
+    {
+      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-15T22:23:41Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran War Drags On As American Forces Face Fresh Drone Attacks",
+      "url": "https://dailycaller.com/2026/12/15/iran-war-american-forces-drone-attacks-kuwaiti-air-base/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-15T20:21:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+      "url": "https://www.dw.com/en/israels-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-15T19:52:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Lavrov challenges Merz over Nazi denial (VIDEO)",
+      "url": "https://rt-english.com/news/650202-lavrov-ukraine-nazism-germany/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-15T19:46:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Britain's top-secret 'war book' setting out what the UK would do in a conflict with Russia nears completion",
+      "url": "https://www.dailymail.com/news/article-16371687/britain-war-book-plans-conflict-russia-complete.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-15T17:19:18Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
+      "url": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic",
+      "source": "Fox News",
+      "publishedAt": "2026-12-15T16:47:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Trump compares Eisenkot to Netanyahu, calls both Israeli leaders warriors",
       "url": "https://www.israelnationalnews.com/news/438737",
@@ -59,22 +107,6 @@
       "_label": "Ukraine"
     },
     {
-      "title": "UK Creating New 'War Plan' to Fight Russia, But Doesn't Seek Conflict With Moscow, Says Defence Chief",
-      "url": "https://www.breitbart.com/europe/2026/12/15/uk-creating-new-war-plan-to-fight-russia-but-doesnt-seek-conflict-with-moscow-says-defence-chief/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-15T11:41:09Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Michael Hudson: Hegemonic Enclosure at Imperial Scale",
-      "url": "https://www.nakedcapitalism.com/2026/12/michael-hudson-hegemonic-enclosure-at-imperial-scale.html",
-      "source": "Nakedcapitalism.com",
-      "publishedAt": "2026-12-15T11:40:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "North Korea says will bolster nuclear posture due to threats",
       "url": "https://punchng.com/north-korea-says-will-bolster-nuclear-posture-due-to-threats/",
       "source": "The Punch",
@@ -83,28 +115,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T11:06:26Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "North Korea vows to bolster nuclear forces",
       "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
       "source": "CBS News",
       "publishedAt": "2026-12-15T10:56:03Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
-      "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
-      "source": "Fox News",
-      "publishedAt": "2026-12-15T10:00:25Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Gadi Eisenkot’s Government Needs You to Believe Israel Has Been Transformed",
@@ -195,36 +211,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "Saudi airstrike kills seven at Yemeni hospital – Houthis (VIDEO)",
-      "url": "https://rt-english.com/news/650168-saudi-airstrike-kills-seven-houthi-hospital/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-14T21:05:10Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump Meets with Saudi Defense Chief as Houthi Attacks Continue",
-      "url": "https://www.breitbart.com/middle-east/2026/12/14/trump-meets-saudi-defense-chief-as-houthi-attacks-continue/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-14T20:24:45Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "CDS RUSI Lecture: Establishing reality and offering hope",
       "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
       "source": "Www.gov.uk",
       "publishedAt": "2026-12-14T19:45:43Z",
       "_cat": "nuclear",
       "_label": "Nuclear"
-    },
-    {
-      "title": "Mediaite’s Most Influential in News Media 2026",
-      "url": "https://www.mediaite.com/media/news/mediaites-most-influential-in-news-media-2026/",
-      "source": "Mediaite",
-      "publishedAt": "2026-12-14T16:56:18Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "The General Behind the Ayatollah",

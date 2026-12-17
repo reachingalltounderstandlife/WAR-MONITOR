@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-17T04:42:45Z",
-  "count": 26,
+  "updated": "2026-12-17T12:23:55Z",
+  "count": 30,
   "articles": [
+    {
+      "title": "EU military buildup hits ammunition ‘bottleneck’ – FT",
+      "url": "https://rt-english.com/news/650230-eu-ammunition-shortages-serbia-plant/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-16T11:35:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Best of 2026: All Our Number One Story Picks",
+      "url": "https://longreads.com/2026/12/16/best-of-2026-number-one-story-picks/",
+      "source": "Longreads.com",
+      "publishedAt": "2026-12-16T10:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea launches unidentified projectile toward sea, South Korea says",
+      "url": "https://nypost.com/2026/12/16/world-news/north-korea-launches-unidentified-projectile-toward-sea-south-korea-says/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-16T09:51:01Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "UK-led spy network wages hybrid war on Russia – media",
+      "url": "https://rt-english.com/news/650225-western-cyberwarfare-russia-legoland/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-16T09:35:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin aims to take Donbas by June and will then consider ending the war, it is claimed - after Trump accuses Zelensky of 'not wanting a deal' and 'offending' Russian president",
+      "url": "https://www.dailymail.com/news/article-16373237/Putin-aims-Donbas-June-consider-ending-war-claimed-Trump-accuses-Zelensky-not-wanting-deal-offending-Russian-president.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-16T09:24:06Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+      "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+      "source": "Fox News",
+      "publishedAt": "2026-12-16T09:00:23Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Reporting the Truth Is Getting More Dangerous",
+      "url": "https://theintercept.com/2026/12/16/journalists-reporters-jailed-arrested/",
+      "source": "The Intercept",
+      "publishedAt": "2026-12-16T09:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Strait Of Hormuz Latest: Four Ships Hit In One Day As Iran And US Clash Over Mine Claims In Vital Oil Route",
+      "url": "https://www.ibtimes.com.au/tanker-attacks-intensify-strait-hormuz-1880614",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-16T07:43:43Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-16T07:24:57Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "'We have Greenland'",
+      "url": "https://www.irishtimes.com/world/2026/12/16/greenland-still-part-of-denmark-or-forever-belonging-to-the-us/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-16T07:21:54Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Darragh O’Brien is going full North Korea on data centres",
+      "url": "https://www.irishtimes.com/business/2026/12/16/darragh-obrien-is-going-full-north-korea-on-data-centres/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-16T06:00:01Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
+      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "House Fails to Advance Annual Defense Policy Bill as GOP Defection Sinks Procedural Vote",
+      "url": "https://www.naturalnews.com/2026-12-16-house-fails-to-advance-annual-defense-policy-bill.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T05:56:55Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Boiling Over in Ukraine",
+      "url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+      "source": "The American Conservative",
+      "publishedAt": "2026-12-16T05:03:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Decline, Wars & Financial Coercion – Last Options as Great Power Hegemony Slips Into the Sunset",
       "url": "https://www.lewrockwell.com/2026/12/no_author/decline-wars-financial-coercion-last-options-as-great-power-hegemony-slips-into-the-sunset/",
@@ -19,44 +139,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "KEMI BADENOCH: PM projects weakness and encourages the Kremlin",
-      "url": "https://www.dailymail.com/opinion/uk/article-16372365/KEMI-BADENOCH-PM-projects-weakness-encourages-Kremlin.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-16T02:05:44Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
       "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
       "source": "Fox News",
       "publishedAt": "2026-12-16T01:58:26Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Technology is transforming warfare at a bewildering pace. We're doomed if we let Russia out-invent us: LOUIS MOSLEY",
-      "url": "https://www.dailymail.com/opinion/uk/article-16371871/Technology-transforming-warfare-bewildering-pace-doomed-let-Russia-invent-LOUIS-MOSLEY.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-16T01:53:13Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "UK workers in Christmas pay squeeze",
-      "url": "https://rt-english.com/business/650203-uk-workers-pay-squeeze/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-16T00:43:05Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-15T22:23:41Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran War Drags On As American Forces Face Fresh Drone Attacks",
@@ -75,50 +163,10 @@
       "_label": "Iran War"
     },
     {
-      "title": "Lavrov challenges Merz over Nazi denial (VIDEO)",
-      "url": "https://rt-english.com/news/650202-lavrov-ukraine-nazism-germany/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-15T19:46:48Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Britain's top-secret 'war book' setting out what the UK would do in a conflict with Russia nears completion",
-      "url": "https://www.dailymail.com/news/article-16371687/britain-war-book-plans-conflict-russia-complete.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-15T17:19:18Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
-      "url": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic",
-      "source": "Fox News",
-      "publishedAt": "2026-12-15T16:47:58Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump compares Eisenkot to Netanyahu, calls both Israeli leaders warriors",
       "url": "https://www.israelnationalnews.com/news/438737",
       "source": "Israelnationalnews.com",
       "publishedAt": "2026-12-15T16:13:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Russia And Ukraine Say Major Prisoner Swap Is Underway",
-      "url": "https://www.huffpost.com/entry/russia-ukraine-prisoner-exchange_n_6b215d05e4b0a3b641e9cff4",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-15T15:37:02Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Links 12/15/2026",
-      "url": "https://www.nakedcapitalism.com/2026/12/links-12-15-2026.html",
-      "source": "Nakedcapitalism.com",
-      "publishedAt": "2026-12-15T11:55:11Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -143,16 +191,8 @@
       "url": "https://theintercept.com/2026/12/15/eisenkot-netanyahu-israel-prime-minister/",
       "source": "The Intercept",
       "publishedAt": "2026-12-15T10:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran sets defense ties with African partners",
-      "url": "https://rt-english.com/africa/650187-iran-sets-defense-ties-sahel-alliance/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-15T09:42:31Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "North Korea says resetting nuclear defense posture",
@@ -171,14 +211,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "url": "https://thechronicle.com.gh/trump-to-host-new-israeli-pm-in-florida-next-week/",
-      "source": "Thechronicle.com.gh",
-      "publishedAt": "2026-12-15T06:20:34Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "Israel strikes Hezbollah missile production, storage sites in Lebanon",
       "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-strikes-hezbollah-missile-production-storage-sites-in-lebanon/articleshow/136746255.cms",
       "source": "The Times of India",
@@ -191,8 +223,8 @@
       "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
       "source": "Al Jazeera English",
       "publishedAt": "2026-12-15T02:22:15Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",

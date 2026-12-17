@@ -1,14 +1,110 @@
 {
-  "updated": "2026-12-17T12:23:55Z",
-  "count": 30,
+  "updated": "2026-12-17T21:47:18Z",
+  "count": 33,
   "articles": [
     {
-      "title": "EU military buildup hits ammunition ‘bottleneck’ – FT",
-      "url": "https://rt-english.com/news/650230-eu-ammunition-shortages-serbia-plant/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-16T11:35:58Z",
+      "title": "Trump praises Putin at G20 summit: Letters to the Editor — Dec. 17, 2026",
+      "url": "https://nypost.com/2026/12/16/opinion/trump-praises-putin-at-g20-summit-letters/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-16T20:58:30Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
+    },
+    {
+      "title": "Ігор Смешко: THE STATE PYRAMID OF DEMOCRACY AND THE MISTAKES MADE IN ITS CONSTRUCTION IN UKRAINE BETWEEN 1991 AND 2005 (Theses for the Strategy to Rebuild Ukraine) (Part 7.4)",
+      "url": "https://blogs.pravda.com.ua/authors/smeshko/6b23007d7b82f/",
+      "source": "Pravda.com.ua",
+      "publishedAt": "2026-12-16T20:19:57Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Hillary Clinton Trolls Trump Over His Approach to Russia at G20 Summit — as She Shares Christmas Cartoon Depicting Prez as Santa Claus Delivering Gifts to Vladimir Putin",
+      "url": "https://radaronline.com/p/hillary-clinton-trolls-trump-russia-g20-summit-putin-cartoon/",
+      "source": "Radaronline.com",
+      "publishedAt": "2026-12-16T18:10:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "IDF mistakenly shells UN facilities in Syria, killing two peacekeepers",
+      "url": "https://www.dailymail.com/news/article-16374805/IDF-mistakenly-shells-Syria-killing-two-peacekeepers.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-16T17:45:27Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Two UN peacekeepers killed following Israel Defence Forces shelling of their position in Syria",
+      "url": "https://www.thejournal.ie/un-peacekeepers-killed-syria-nepalese-nepal-undof-7261306-Dec2026/",
+      "source": "TheJournal.ie",
+      "publishedAt": "2026-12-16T17:21:05Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+      "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump Should Stop Helping Putin",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-16T16:41:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "'I'm the only outsider': Diplomat with decades-long Trump ties makes unlikely play to lead UN",
+      "url": "https://www.foxnews.com/politics/im-only-outsider-diplomat-decades-long-trump-ties-makes-unlikely-play-lead-un",
+      "source": "Fox News",
+      "publishedAt": "2026-12-16T15:44:19Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage",
+      "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-16T15:33:12Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Germany’s support for Ukraine rooted in fascist past – ex-lawmaker (VIDEO)",
+      "url": "https://rt-english.com/news/650223-germany-support-for-ukraine-rooted-in-fascist-past-ex-lawmaker/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-16T15:07:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Poland and Finland announce plans to build bomb shelters and drone defences over fears of Russian attack",
+      "url": "https://www.dailymail.com/news/article-16374025/poland-finland-bunkers-drone-defences-fear-russia-invasion.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-16T15:02:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "EXPLAINER: The challenges awaiting Gadi Eisenkot, Israel's new leader",
+      "url": "https://m.economictimes.com/news/international/world-news/explainer-the-challenges-awaiting-gadi-eisenkot-israels-new-leader/articleshow/136795222.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-16T14:54:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-16T13:09:47Z",
+      "_cat": "iran",
+      "_label": "Iran War"
     },
     {
       "title": "Best of 2026: All Our Number One Story Picks",
@@ -27,30 +123,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "UK-led spy network wages hybrid war on Russia – media",
-      "url": "https://rt-english.com/news/650225-western-cyberwarfare-russia-legoland/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-16T09:35:48Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin aims to take Donbas by June and will then consider ending the war, it is claimed - after Trump accuses Zelensky of 'not wanting a deal' and 'offending' Russian president",
-      "url": "https://www.dailymail.com/news/article-16373237/Putin-aims-Donbas-June-consider-ending-war-claimed-Trump-accuses-Zelensky-not-wanting-deal-offending-Russian-president.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-16T09:24:06Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
-      "url": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
-      "source": "Fox News",
-      "publishedAt": "2026-12-16T09:00:23Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Reporting the Truth Is Getting More Dangerous",
       "url": "https://theintercept.com/2026/12/16/journalists-reporters-jailed-arrested/",
       "source": "The Intercept",
@@ -67,22 +139,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-16T07:24:57Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "'We have Greenland'",
-      "url": "https://www.irishtimes.com/world/2026/12/16/greenland-still-part-of-denmark-or-forever-belonging-to-the-us/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-16T07:21:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Darragh O’Brien is going full North Korea on data centres",
       "url": "https://www.irishtimes.com/business/2026/12/16/darragh-obrien-is-going-full-north-korea-on-data-centres/",
       "source": "The Irish Times",
@@ -91,16 +147,16 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
-      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
+      "title": "House Fails to Advance Annual Defense Policy Bill as GOP Defection Sinks Procedural Vote",
+      "url": "https://www.naturalnews.com/2026-12-16-house-fails-to-advance-annual-defense-policy-bill.html",
       "source": "Naturalnews.com",
       "publishedAt": "2026-12-16T06:00:00Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "House Fails to Advance Annual Defense Policy Bill as GOP Defection Sinks Procedural Vote",
-      "url": "https://www.naturalnews.com/2026-12-16-house-fails-to-advance-annual-defense-policy-bill.html",
+      "title": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
+      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
       "source": "Naturalnews.com",
       "publishedAt": "2026-12-16T06:00:00Z",
       "_cat": "iran",
@@ -113,30 +169,6 @@
       "publishedAt": "2026-12-16T05:56:55Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Boiling Over in Ukraine",
-      "url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
-      "source": "The American Conservative",
-      "publishedAt": "2026-12-16T05:03:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Decline, Wars & Financial Coercion – Last Options as Great Power Hegemony Slips Into the Sunset",
-      "url": "https://www.lewrockwell.com/2026/12/no_author/decline-wars-financial-coercion-last-options-as-great-power-hegemony-slips-into-the-sunset/",
-      "source": "Lewrockwell.com",
-      "publishedAt": "2026-12-16T04:01:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "What’s next? After a 'tsunami' of explosions, Serbian village still feels vulnerable",
-      "url": "https://www.cbc.ca/news/world/serbia-munitions-explosion-baric-9.7463340",
-      "source": "CBC News",
-      "publishedAt": "2026-12-16T02:24:57Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
@@ -159,14 +191,6 @@
       "url": "https://www.dw.com/en/israels-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995",
       "source": "DW (English)",
       "publishedAt": "2026-12-15T19:52:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump compares Eisenkot to Netanyahu, calls both Israeli leaders warriors",
-      "url": "https://www.israelnationalnews.com/news/438737",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-15T16:13:00Z",
       "_cat": "iran",
       "_label": "Iran War"
     },

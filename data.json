@@ -1,7 +1,143 @@
 {
-  "updated": "2026-12-18T03:58:54Z",
-  "count": 23,
+  "updated": "2026-12-18T11:59:23Z",
+  "count": 27,
   "articles": [
+    {
+      "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why",
+      "url": "https://abcnews.com/International/wireStory/europe-speed-building-alternative-us-made-patriot-batteries-138999802",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-17T11:43:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+      "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-17T11:20:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "A New Chapter for Israel & the Middle East: Eisenkot Ousts Netanyahu as Prime Minister",
+      "url": "https://peoplesreview.com.np/2026/12/17/a-new-chapter-for-israel-the-middle-east-eisenkot-ousts-netanyahu-as-prime-minister/",
+      "source": "Peoplesreview.com.np",
+      "publishedAt": "2026-12-17T11:20:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Lukashenko says Belarus ‘ready’ to work towards ending Ukraine war",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/lukashenko-says-belarus-ready-to-work-towards-ending-ukraine-war",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-17T10:28:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
+      "url": "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce",
+      "source": "Www.gov.uk",
+      "publishedAt": "2026-12-17T10:07:15Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s Big Blustery Baku Gambit",
+      "url": "https://www.thenation.com/article/archive/trumps-big-blustery-baku-gambit/",
+      "source": "Thenation.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump’s Big Blustery Baku Gambit",
+      "url": "https://www.thenation.com/article/world/trumps-big-blustery-baku-gambit/",
+      "source": "Thenation.com",
+      "publishedAt": "2026-12-17T10:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
+      "url": "https://punchng.com/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-17T08:39:01Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
+      "url": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
+      "source": "War on the Rocks",
+      "publishedAt": "2026-12-17T08:30:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Has the oil industry cracked the Hormuz chokepoint?",
+      "url": "https://m.economictimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-17T08:08:01Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "\"We'll Be Reined In\": Spies Behind 'Legoland' Feared A Leak. It Just Happened...",
+      "url": "https://www.zerohedge.com/geopolitical/well-be-reined-spies-behind-legoland-feared-leak-it-just-happened",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-17T07:45:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran Vows Regional Energy Infrastructure Destruction as Strait of Hormuz Crisis Deepens",
+      "url": "https://www.naturalnews.com/2026-12-17-iran-regional-energy-infrastructure-destruction-hormuz-crisis.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Russia’s shadow war has a new twist: Europe is no longer afraid to name names",
+      "url": "https://www.irishtimes.com/world/europe/2026/12/17/russias-shadow-war-has-a-new-twist-europe-is-no-longer-afraid-to-name-names/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "North Korea’s Kim calls for expanding weapons production capacity",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/north-korea-s-kim-calls-for-expanding-weapons-production-capacity",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-17T05:31:55Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Missiles flying, weapons rolling out: Kim Jong Un's big military push",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-17T05:16:26Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Israel’s New Boss, Same as Old Boss: Genocide, Ethnic Cleansing & Invasions",
+      "url": "https://www.juancole.com/2026/12/genocide-cleansing-invasions.html",
+      "source": "Juancole.com",
+      "publishedAt": "2026-12-17T05:15:01Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Appeasement inflation",
+      "url": "https://www.americanthinker.com/blog/2026/12/appeasement-inflation/",
+      "source": "Americanthinker.com",
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Canada's Cyber Spies Warn That China, Russia Already Prepositioned Inside Western Systems For War",
       "url": "https://www.zerohedge.com/geopolitical/canadas-cyber-spies-warn-china-russia-already-prepositioned-inside-western-systems-war",
@@ -19,52 +155,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Former US Ambassador William Taylor: Pressuring Ukraine Won't Bring Peace",
-      "url": "https://www.rferl.org/a/us-russia-ukraine-taylor-trump-peace-talks/33922474.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-17T00:23:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T22:15:30Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Israeli shelling kills at least four UN peacekeepers in Syria",
       "url": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/",
       "source": "Rt-english.com",
       "publishedAt": "2026-12-16T21:47:35Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Trump praises Putin at G20 summit: Letters to the Editor — Dec. 17, 2026",
-      "url": "https://nypost.com/2026/12/16/opinion/trump-praises-putin-at-g20-summit-letters/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-16T20:58:30Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Ігор Смешко: THE STATE PYRAMID OF DEMOCRACY AND THE MISTAKES MADE IN ITS CONSTRUCTION IN UKRAINE BETWEEN 1991 AND 2005 (Theses for the Strategy to Rebuild Ukraine) (Part 7.4)",
-      "url": "https://blogs.pravda.com.ua/authors/smeshko/6b23007d7b82f/",
-      "source": "Pravda.com.ua",
-      "publishedAt": "2026-12-16T20:19:57Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Hillary Clinton Trolls Trump Over His Approach to Russia at G20 Summit — as She Shares Christmas Cartoon Depicting Prez as Santa Claus Delivering Gifts to Vladimir Putin",
-      "url": "https://radaronline.com/p/hillary-clinton-trolls-trump-russia-g20-summit-putin-cartoon/",
-      "source": "Radaronline.com",
-      "publishedAt": "2026-12-16T18:10:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "IDF mistakenly shells UN facilities in Syria, killing two peacekeepers",
@@ -83,22 +179,6 @@
       "_label": "Lebanon"
     },
     {
-      "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
-      "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
-      "source": "OilPrice.com",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump Should Stop Helping Putin",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
-      "source": "The Atlantic",
-      "publishedAt": "2026-12-16T16:41:48Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "EXPLAINER: The challenges awaiting Gadi Eisenkot, Israel's new leader",
       "url": "https://m.economictimes.com/news/international/world-news/explainer-the-challenges-awaiting-gadi-eisenkot-israels-new-leader/articleshow/136795222.cms",
       "source": "Economictimes.com",
@@ -115,36 +195,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "Best of 2026: All Our Number One Story Picks",
-      "url": "https://longreads.com/2026/12/16/best-of-2026-number-one-story-picks/",
-      "source": "Longreads.com",
-      "publishedAt": "2026-12-16T10:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea launches unidentified projectile toward sea, South Korea says",
       "url": "https://nypost.com/2026/12/16/world-news/north-korea-launches-unidentified-projectile-toward-sea-south-korea-says/",
       "source": "New York Post",
       "publishedAt": "2026-12-16T09:51:01Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Reporting the Truth Is Getting More Dangerous",
-      "url": "https://theintercept.com/2026/12/16/journalists-reporters-jailed-arrested/",
-      "source": "The Intercept",
-      "publishedAt": "2026-12-16T09:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Strait Of Hormuz Latest: Four Ships Hit In One Day As Iran And US Clash Over Mine Claims In Vital Oil Route",
-      "url": "https://www.ibtimes.com.au/tanker-attacks-intensify-strait-hormuz-1880614",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-16T07:43:43Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "Darragh O’Brien is going full North Korea on data centres",
@@ -155,36 +211,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "House Fails to Advance Annual Defense Policy Bill as GOP Defection Sinks Procedural Vote",
-      "url": "https://www.naturalnews.com/2026-12-16-house-fails-to-advance-annual-defense-policy-bill.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump Threatens Veto of $1.15 Trillion Defense Bill Over Restrictions on Iran Military Action",
-      "url": "https://www.naturalnews.com/2026-12-16-trump-threatens-veto-defense-bill-iran-military.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
       "source": "BBC News",
       "publishedAt": "2026-12-16T05:56:55Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-      "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
-      "source": "Fox News",
-      "publishedAt": "2026-12-16T01:58:26Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     }
   ]
 }

@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-19T03:55:15Z",
-  "count": 21,
+  "updated": "2026-12-19T11:29:54Z",
+  "count": 25,
   "articles": [
+    {
+      "title": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter",
+      "url": "https://abcnews.com/International/enemy-sit-idle-ukraine-troops-braced-hard-winter/story?id=138934919",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-18T10:07:08Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "North Korea’s Emerging Drone-Enabled Way of War",
+      "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
+      "source": "War on the Rocks",
+      "publishedAt": "2026-12-18T08:30:12Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-18T07:57:35Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-18T07:29:04Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
+      "url": "https://abcnews.com/Technology/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017454",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-18T07:28:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin says Russia will deploy more troops in response to NATO expansion",
+      "url": "https://www.hurriyetdailynews.com/putin-says-russia-will-deploy-more-troops-in-response-to-nato-expansion-230712",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-18T06:53:14Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Catherine Connolly should refer triple lock Bill to Supreme Court",
+      "url": "https://www.irishtimes.com/opinion/2026/12/18/catherine-connolly-should-refer-triple-lock-bill-to-supreme-court/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-18T06:00:01Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin Warns Iran Conflict Has Shattered Regional Security Architecture, Raising Global Conflict Risks",
+      "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-18T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "France unveils new plan to slow UNIFIL's departure",
       "url": "https://www.israelnationalnews.com/news/438966",
@@ -51,44 +115,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
-      "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
-      "source": "Fox News",
-      "publishedAt": "2026-12-17T20:58:16Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-      "url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-17T20:08:01Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Israel-Syria security deal in high demand, but details still unclear",
       "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
       "source": "DW (English)",
       "publishedAt": "2026-12-17T19:32:00Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "NATO preparing for ‘large-scale war’ with Russia – defense minister",
-      "url": "https://rt-english.com/russia/650289-nato-preparing-war-russia/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-17T18:43:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin Outlines Plans to Modernize Russia’s Military and Vows to Meet War Goals in Ukraine",
-      "url": "https://www.military.com/putin-outlines-plans-to-modernize-russias-military-and-vows-to-meet-war-goals-in-ukraine",
-      "source": "Military.com",
-      "publishedAt": "2026-12-17T18:32:52Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",

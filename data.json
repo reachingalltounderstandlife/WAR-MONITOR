@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-19T16:32:00Z",
-  "count": 28,
+  "updated": "2026-12-19T20:53:23Z",
+  "count": 29,
   "articles": [
+    {
+      "title": "Division at the G20, God vs. the devil in the Middle East, Russia’s sobering message: Stories that shaped the week",
+      "url": "https://rt-english.com/news/650325-rt-top-stories-g20-merz-nuclear/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-18T20:05:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Hezbollah rejects UNIFIL withdrawal and vows to keep fighting",
+      "url": "https://www.israelnationalnews.com/news/439002",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-18T19:29:06Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Operation “Legoland”: The secret network of European countries conducting operations in support of Ukraine and sabotaging Russian infrastructure",
+      "url": "https://en.protothema.gr/2026/12/18/operation-legoland-the-secret-network-of-european-countries-conducting-operations-in-support-of-ukraine-and-sabotaging-russian-infrastructure/",
+      "source": "Protothema.gr",
+      "publishedAt": "2026-12-18T17:16:49Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Jim Bridenstine on Artemis, commercial space and the politics of NASA",
       "url": "https://www.planetary.org/articles/jim-bridenstine-on-artemis-commercial-space-and-the-politics-of-nasa",
@@ -111,22 +135,6 @@
       "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
       "source": "Abcnews.com",
       "publishedAt": "2026-12-18T07:29:04Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-      "url": "https://abcnews.com/Technology/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017454",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-18T07:28:26Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin says Russia will deploy more troops in response to NATO expansion",
-      "url": "https://www.hurriyetdailynews.com/putin-says-russia-will-deploy-more-troops-in-response-to-nato-expansion-230712",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-18T06:53:14Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },

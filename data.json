@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-19T11:29:54Z",
-  "count": 25,
+  "updated": "2026-12-19T16:32:00Z",
+  "count": 28,
   "articles": [
+    {
+      "title": "Jim Bridenstine on Artemis, commercial space and the politics of NASA",
+      "url": "https://www.planetary.org/articles/jim-bridenstine-on-artemis-commercial-space-and-the-politics-of-nasa",
+      "source": "The Planetary Society",
+      "publishedAt": "2026-12-18T15:00:00Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "What does Unifil leave behind? Inside Israeli-occupied southern Lebanon",
+      "url": "https://www.irishtimes.com/world/2026/12/18/what-does-unifil-leave-behind-inside-israeli-occupied-southern-lebanon/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-18T14:58:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin ramps up army recruitment and prepares bases for more troops near Nato border as think tank warns Russia is already 'at war' with Europe",
+      "url": "https://www.dailymail.com/news/article-16379297/vladimir-putin-army-recruitment-fears-russia-war-europe.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-18T14:47:15Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Swedish policies threaten regional stability - Russia",
+      "url": "https://rt-english.com/russia/650317-sweden-russia-baltic-sea-cooperation/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-18T14:30:12Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Kremlin Pollster Quietly Asks Russians About Using Nukes To Win As Yars ICBM Goes Into Silo",
+      "url": "https://www.zerohedge.com/geopolitical/kremlin-pollster-quietly-asks-russians-about-using-nukes-win-yars-icbm-goes-silo",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-18T14:15:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+      "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-18T13:38:16Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What Putin Really Fears Is Europe",
+      "url": "https://www.theatlantic.com/international/2026/12/putin-russia-fears-europe/689831/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-18T12:58:51Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Dream realized: Lebanese Christians, former IDF Spokesman raise glass to peace in Tel Aviv",
+      "url": "https://www.israelnationalnews.com/news/438996",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-18T12:56:32Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "US Lawmakers Warn Against 'Bad Peace Deal' As Russia Seeks Leverage Through Winter Assault",
+      "url": "https://www.rferl.org/a/us-lawmakers-peace-deal-russia-ukraine/33923445.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-18T12:01:30Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Links 12/18/2026",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-18-2026.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-18T11:55:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter",
       "url": "https://abcnews.com/International/enemy-sit-idle-ukraine-troops-braced-hard-winter/story?id=138934919",
@@ -51,14 +131,6 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Catherine Connolly should refer triple lock Bill to Supreme Court",
-      "url": "https://www.irishtimes.com/opinion/2026/12/18/catherine-connolly-should-refer-triple-lock-bill-to-supreme-court/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-18T06:00:01Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Putin Warns Iran Conflict Has Shattered Regional Security Architecture, Raising Global Conflict Risks",
       "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
       "source": "Naturalnews.com",
@@ -73,46 +145,6 @@
       "publishedAt": "2026-12-18T03:09:20Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Who Shot Up Toronto's Synagogues? Canada's Spy Chief Points To Tehran",
-      "url": "https://www.zerohedge.com/geopolitical/who-shot-torontos-synagogues-canadas-spy-chief-points-tehran",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-18T01:25:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
-      "url": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
-      "source": "Fox News",
-      "publishedAt": "2026-12-18T00:57:37Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Bipartisan Opposition and Requirement Hurdles Could Stall Turkey's Quest to Buy American F-35s for Years",
-      "url": "https://www.breitbart.com/middle-east/2026/12/17/bipartisan-opposition-and-requirement-hurdles-could-stall-turkeys-quest-to-buy-american-f-35s-for-years/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-17T22:43:32Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia spent 54% more than planned on military in 2026",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/russia-spent-54-more-than-planned-on-military-in-2026",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-17T22:26:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Labor needs a new leader to accept reality about Trump",
-      "url": "https://www.crikey.com.au/2026/12/18/donald-trump-labor-anthony-albanese-aukus-g20-us-alliance/",
-      "source": "Crikey",
-      "publishedAt": "2026-12-17T21:51:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -171,14 +203,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Iran Vows Regional Energy Infrastructure Destruction as Strait of Hormuz Crisis Deepens",
-      "url": "https://www.naturalnews.com/2026-12-17-iran-regional-energy-infrastructure-destruction-hormuz-crisis.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea’s Kim calls for expanding weapons production capacity",
       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/north-korea-s-kim-calls-for-expanding-weapons-production-capacity",
       "source": "Free Malaysia Today",
@@ -199,8 +223,8 @@
       "url": "https://www.juancole.com/2026/12/genocide-cleansing-invasions.html",
       "source": "Juancole.com",
       "publishedAt": "2026-12-17T05:15:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     }
   ]
 }

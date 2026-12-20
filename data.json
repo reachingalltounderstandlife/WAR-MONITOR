@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-20T16:50:54Z",
-  "count": 30,
+  "updated": "2026-12-20T21:06:06Z",
+  "count": 31,
   "articles": [
+    {
+      "title": "‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest",
+      "url": "https://dailycaller.com/2026/12/19/this-isnt-godly-conservative-clash-iran-war-amfest/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-19T20:09:09Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Romania blames Russia for Black Sea drone strikes on ships",
+      "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-19T18:51:13Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three ships in Nato country's waters",
+      "url": "https://www.thejournal.ie/romania-accuses-russia-drone-attacks-ships-7264597-Dec2026/",
+      "source": "TheJournal.ie",
+      "publishedAt": "2026-12-19T18:03:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russia benefits from deadly explosions in Serbia as Europe loses half its TNT production capacity",
+      "url": "https://en.protothema.gr/2026/12/19/russia-benefits-from-deadly-explosions-in-serbia-as-europe-loses-half-its-tnt-production-capacity/",
+      "source": "Protothema.gr",
+      "publishedAt": "2026-12-19T17:55:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
       "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664",
@@ -107,14 +139,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "The Luhansk Minibus Massacre: Another “tragic mistake” or deliberate terror targeting of civilians?",
-      "url": "https://www.naturalnews.com/2026-12-19-luhansk-minibus-massacre-another-deliberate-terror-targeting-civilians.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-19T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump presses South Korea on trade gap, troop costs at summit",
       "url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
       "source": "CNA",
@@ -147,14 +171,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Hard Truths on Iran and Ukraine",
-      "url": "https://activistpost.com/hard-truths-on-iran-and-ukraine/",
-      "source": "Activistpost.com",
-      "publishedAt": "2026-12-19T02:30:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
       "url": "https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms",
       "source": "The Times of India",
@@ -169,14 +185,6 @@
       "publishedAt": "2026-12-19T01:30:18Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Poland prepares for possible battle with Russia on NATO's eastern flank",
-      "url": "https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank",
-      "source": "PBS",
-      "publishedAt": "2026-12-18T23:40:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Hezbollah rejects UNIFIL withdrawal and vows to keep fighting",

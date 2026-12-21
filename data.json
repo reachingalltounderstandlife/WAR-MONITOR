@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-21T04:00:52Z",
-  "count": 25,
+  "updated": "2026-12-21T14:16:45Z",
+  "count": 29,
   "articles": [
+    {
+      "title": "European Leaders Condemn Black Sea Drone Attacks As Romania Blames Russia For Hitting 3 Ships, Captain Missing",
+      "url": "https://www.ibtimes.com.au/romania-russia-drone-attacks-merchant-ships-black-sea-1881214",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-20T13:40:40Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Day 1,761 of WW3: Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war. The former grain trader is at the center of much of Ukraine's success this year. It's your Sunday Ukraine invasion conversation [News]",
+      "url": "https://www.fark.com/comments/14298570/Day-1761-of-WW3-Ukraines-drone-chief-Magyar-on-record-Russian-losses-isolating-Crimea-the-future-of-war-The-former-grain-trader-is-at-center-of-much-of-Ukraines-success-this-year-Its-your-Sunday-Ukraine-invasion-conversation",
+      "source": "Fark.com",
+      "publishedAt": "2026-12-20T13:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+      "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-20T12:52:08Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-20T12:46:41Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "How severe is Iran’s energy crisis as winter sets in?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-20T12:08:06Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "NATO weighs security needs on its eastern flank as new challenges loom",
+      "url": "https://www.hurriyetdailynews.com/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-230801",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-20T11:57:49Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
+      "url": "https://www.breitbart.com/europe/2026/12/20/nato-member-romania-accuses-russia-of-drone-strikes-on-black-sea-ships/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-20T11:36:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Turkish captain missing after drone attacks on Black Sea vessels",
+      "url": "https://www.hurriyetdailynews.com/turkish-captain-missing-after-drone-attacks-on-black-sea-vessels-230792",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-20T11:13:42Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+      "url": "https://abcnews.com/International/wireStory/war-peace-nato-weighs-security-eastern-flank-new-139069880",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-20T07:52:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Nato weighs security needs on its eastern flank as new challenges loom",
+      "url": "https://www.business-standard.com/world-news/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-126122000213_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-20T07:19:40Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+      "url": "https://m.economictimes.com/news/defence/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom/articleshow/136890668.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-20T06:07:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Britain’s Selective Sanctions: Cyber Allegations, Oil Evasion and Yemen Draw Scrutiny of U.K. Foreign Policy",
+      "url": "https://www.naturalnews.com/2026-12-20-britain-selective-sanctions-draw-scrutiny-foreign-policy.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Belarus Warns of “Provocations” in Baltic Region as Tensions Rise Around Kaliningrad",
+      "url": "https://www.naturalnews.com/2026-12-20-belarus-warns-provocations-baltic-region-tensions-kaliningrad.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-20T06:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump says meeting with North Korea's Kim Jong Un likely next year",
+      "url": "https://www.business-standard.com/world-news/trump-says-meeting-with-north-korea-s-kim-jong-un-likely-next-year-126122000186_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-20T05:59:03Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea",
+      "url": "https://www.zerohedge.com/geopolitical/trump-meet-kim-jong-un-sometime-next-year-says-us-troops-could-exit-korea",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-20T05:30:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
     {
       "title": "America's closest allies now hiding secrets from Trump for one chilling reason: WSJ",
       "url": "https://www.rawstory.com/trump-putin-2678790744/",
@@ -17,22 +137,6 @@
       "publishedAt": "2026-12-20T00:21:14Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant",
-      "url": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
-      "source": "Fortune",
-      "publishedAt": "2026-12-19T23:55:29Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
-      "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-19T23:03:31Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "US to sell nearly $US7 billion worth of weapons to Israel",
@@ -51,68 +155,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
-      "source": "CBC News",
-      "publishedAt": "2026-12-19T21:43:58Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romanian fighter jet shoots down Russian drone over Black Sea",
-      "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-19T21:07:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest",
       "url": "https://dailycaller.com/2026/12/19/this-isnt-godly-conservative-clash-iran-war-amfest/",
       "source": "The Daily Caller",
       "publishedAt": "2026-12-19T20:09:09Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Romania blames Russia for Black Sea drone strikes on ships",
-      "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-19T18:51:13Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three ships in Nato country's waters",
-      "url": "https://www.thejournal.ie/romania-accuses-russia-drone-attacks-ships-7264597-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-19T18:03:26Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia benefits from deadly explosions in Serbia as Europe loses half its TNT production capacity",
-      "url": "https://en.protothema.gr/2026/12/19/russia-benefits-from-deadly-explosions-in-serbia-as-europe-loses-half-its-tnt-production-capacity/",
-      "source": "Protothema.gr",
-      "publishedAt": "2026-12-19T17:55:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-      "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-19T16:48:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-19T16:20:05Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Senate will probe how President took USA to war in Iran...",
@@ -183,22 +231,6 @@
       "url": "https://www.breitbart.com/politics/2026/12/18/trump-kim-jong-un-summit-2027/",
       "source": "Breitbart News",
       "publishedAt": "2026-12-19T03:09:50Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://m.economictimes.com/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/articleshow/136867408.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-19T02:49:25Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
-      "url": "https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-19T01:48:41Z",
       "_cat": "korea",
       "_label": "N. Korea"
     }

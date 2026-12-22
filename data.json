@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-22T00:03:23Z",
-  "count": 23,
+  "updated": "2026-12-22T13:30:24Z",
+  "count": 30,
   "articles": [
+    {
+      "title": "Trump is 'encouraging Putin' with US negotiators using Russian talking points to convince Europe to agree to Kremlin demands, ex MI6 chief warns",
+      "url": "https://www.dailymail.com/news/article-16385471/donald-trump-encouraging-putin-war-ukraine-mi6-boss.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-21T13:27:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-21T13:24:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
+      "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-21T13:00:21Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-21T12:12:28Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Europe’s Unwinnable Energy Wars and the Relational Nature of Security",
+      "url": "https://www.nakedcapitalism.com/2026/12/europes-unwinnable-energy-wars-and-the-relational-nature-of-security.html",
+      "source": "Nakedcapitalism.com",
+      "publishedAt": "2026-12-21T11:00:27Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Doug Casey’s Predictions for 2027: The Biggest Risks and Opportunities Ahead",
+      "url": "https://activistpost.com/doug-caseys-predictions-for-2027-the-biggest-risks-and-opportunities-ahead/",
+      "source": "Activistpost.com",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Burner phones, secret locations: How European defence firms are shielding themselves from Russia",
+      "url": "https://timesofindia.indiatimes.com/defence/international/burner-phones-secret-locations-how-european-defence-firms-are-shielding-themselves-from-russia/articleshow/136918491.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-21T10:42:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-21T09:47:43Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iranian 'nuclear expert' is killed in car 'bomb assassination' near Tehran",
+      "url": "https://www.dailymail.com/news/article-16384937/Iranian-nuclear-expert-killed-car-bomb-assassination-near-Tehran.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-21T09:35:07Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Eisenkot to promise ‘not to BS’ Trump like Netanyahu – Axios",
+      "url": "https://rt-english.com/news/650386-eisenkot-promises-not-bs-trump/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-21T09:16:52Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-21T07:22:50Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump Says He Seeks Meeting With Kim Jong Un",
+      "url": "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+      "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+      "source": "Fox News",
+      "publishedAt": "2026-12-21T03:08:48Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
     {
       "title": "Who is Iran’s new oil minister, Hamid Bovard?",
       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
@@ -83,22 +187,6 @@
       "_label": "Ukraine"
     },
     {
-      "title": "European Leaders Condemn Black Sea Drone Attacks As Romania Blames Russia For Hitting 3 Ships, Captain Missing",
-      "url": "https://www.ibtimes.com.au/romania-russia-drone-attacks-merchant-ships-black-sea-1881214",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-20T13:40:40Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Day 1,761 of WW3: Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war. The former grain trader is at the center of much of Ukraine's success this year. It's your Sunday Ukraine invasion conversation [News]",
-      "url": "https://www.fark.com/comments/14298570/Day-1761-of-WW3-Ukraines-drone-chief-Magyar-on-record-Russian-losses-isolating-Crimea-the-future-of-war-The-former-grain-trader-is-at-center-of-much-of-Ukraines-success-this-year-Its-your-Sunday-Ukraine-invasion-conversation",
-      "source": "Fark.com",
-      "publishedAt": "2026-12-20T13:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
       "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
       "source": "ABC News (AU)",
@@ -121,38 +209,6 @@
       "publishedAt": "2026-12-20T12:08:06Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "NATO weighs security needs on its eastern flank as new challenges loom",
-      "url": "https://www.hurriyetdailynews.com/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-230801",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-20T11:57:49Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
-      "url": "https://www.breitbart.com/europe/2026/12/20/nato-member-romania-accuses-russia-of-drone-strikes-on-black-sea-ships/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-20T11:36:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Turkish captain missing after drone attacks on Black Sea vessels",
-      "url": "https://www.hurriyetdailynews.com/turkish-captain-missing-after-drone-attacks-on-black-sea-vessels-230792",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-20T11:13:42Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-      "url": "https://abcnews.com/International/wireStory/war-peace-nato-weighs-security-eastern-flank-new-139069880",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-20T07:52:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Britain’s Selective Sanctions: Cyber Allegations, Oil Evasion and Yemen Draw Scrutiny of U.K. Foreign Policy",

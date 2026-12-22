@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-21T14:16:45Z",
-  "count": 29,
+  "updated": "2026-12-22T00:03:23Z",
+  "count": 23,
   "articles": [
+    {
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-20T20:19:08Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "The terrifying potential for destruction of Putin's Satan 2 nuke: Russia's apocalypse superweapon with 15 warheads is put on combat duty",
+      "url": "https://www.dailymail.com/news/article-16370857/The-terrifying-potential-destruction-Putins-Satan-2-nuke-Russias-apocalypse-superweapon-15-warheads-combat-duty.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-20T19:41:30Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+      "url": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-20T19:02:13Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Explosions In Village West Of Tehran Kill Senior Technology Expert, Iranian Media Report",
+      "url": "https://www.rferl.org/a/explosions-tehran-kill-senior-technology-expert-iran/33924504.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-20T18:04:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Pair of YouTubers sneak tracking device onto British aircraft carrier before trying to sell its location to China",
+      "url": "https://www.dailymail.com/news/article-16383715/youtubers-sneak-tracker-hms-prince-wales-sell-china.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-20T17:00:32Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-20T16:46:28Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "U.S. Intelligence Blames Russia For Massive Explosion at Serbian Arms Factory: Report",
+      "url": "https://www.breitbart.com/europe/2026/12/20/u-s-intelligence-blames-russia-for-massive-explosion-at-serbian-arms-factory-report/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-20T16:24:41Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Two killed following Hezbollah-organised rally in Lebanon",
+      "url": "https://www.rte.ie/news/middle-east/2026/1220/1603566-beirut-protests/",
+      "source": "RTE",
+      "publishedAt": "2026-12-20T16:06:20Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-20T15:55:49Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "A Deadly Attack in Serbia Fits a Pattern",
+      "url": "https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-20T15:48:14Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "European Leaders Condemn Black Sea Drone Attacks As Romania Blames Russia For Hitting 3 Ships, Captain Missing",
       "url": "https://www.ibtimes.com.au/romania-russia-drone-attacks-merchant-ships-black-sea-1881214",
@@ -75,36 +155,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Nato weighs security needs on its eastern flank as new challenges loom",
-      "url": "https://www.business-standard.com/world-news/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-126122000213_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-20T07:19:40Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-      "url": "https://m.economictimes.com/news/defence/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom/articleshow/136890668.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-20T06:07:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Britain’s Selective Sanctions: Cyber Allegations, Oil Evasion and Yemen Draw Scrutiny of U.K. Foreign Policy",
       "url": "https://www.naturalnews.com/2026-12-20-britain-selective-sanctions-draw-scrutiny-foreign-policy.html",
       "source": "Naturalnews.com",
       "publishedAt": "2026-12-20T06:00:00Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Belarus Warns of “Provocations” in Baltic Region as Tensions Rise Around Kaliningrad",
-      "url": "https://www.naturalnews.com/2026-12-20-belarus-warns-provocations-baltic-region-tensions-kaliningrad.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-20T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Trump says meeting with North Korea's Kim Jong Un likely next year",
@@ -123,114 +179,10 @@
       "_label": "N. Korea"
     },
     {
-      "title": "America's closest allies now hiding secrets from Trump for one chilling reason: WSJ",
-      "url": "https://www.rawstory.com/trump-putin-2678790744/",
-      "source": "Raw Story",
-      "publishedAt": "2026-12-20T03:59:19Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump threatens to pull US troops from South Korea",
       "url": "https://rt-english.com/news/650358-trump-troops-south-korea/",
       "source": "Rt-english.com",
       "publishedAt": "2026-12-20T00:21:14Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "US to sell nearly $US7 billion worth of weapons to Israel",
-      "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-19T22:16:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
-      "url": "https://www.click2houston.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/",
-      "source": "KPRC Click2Houston",
-      "publishedAt": "2026-12-19T22:07:27Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest",
-      "url": "https://dailycaller.com/2026/12/19/this-isnt-godly-conservative-clash-iran-war-amfest/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-19T20:09:09Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Senate will probe how President took USA to war in Iran...",
-      "url": "https://www.yahoo.com/news/politics/articles/exclusive-us-senate-probe-trump-110330187.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-19T15:49:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says: Report",
-      "url": "https://m.economictimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-19T11:21:26Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-      "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
-      "source": "CBC News",
-      "publishedAt": "2026-12-19T09:00:00Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-19T08:55:02Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump threatens to pull troops from South Korea unless trade deal agreed",
-      "url": "https://www.thejournal.ie/trump-south-korea-troop-threat-7264331-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-19T07:16:24Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump says a meeting with North Korean leader will be arranged next year",
-      "url": "https://www.thehindubusinessline.com/news/world/trump-says-a-meeting-with-north-korean-leader-will-be-arranged-next-year/article71834125.ece",
-      "source": "BusinessLine",
-      "publishedAt": "2026-12-19T07:16:02Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
-      "source": "CNA",
-      "publishedAt": "2026-12-19T05:33:55Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea Accuses Japan Of Becoming 'War State' Over Ambitious New Defense Doctrine",
-      "url": "https://www.zerohedge.com/geopolitical/north-korea-accuses-japan-becoming-war-state-over-ambitious-new-defense-doctrine",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-19T04:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump Says Summit with North Korean Dictator Kim Jong-un Set for 2027",
-      "url": "https://www.breitbart.com/politics/2026/12/18/trump-kim-jong-un-summit-2027/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-19T03:09:50Z",
       "_cat": "korea",
       "_label": "N. Korea"
     }

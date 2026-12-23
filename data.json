@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-22T22:44:35Z",
-  "count": 30,
+  "updated": "2026-12-23T04:51:21Z",
+  "count": 27,
   "articles": [
+    {
+      "title": "Iran wakes up to third national shutdown in a month",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T04:24:02Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-22T03:35:45Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.thehindubusinessline.com/news/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843664.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-22T03:25:05Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
+      "url": "https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
+      "source": "CNA",
+      "publishedAt": "2026-12-22T02:51:01Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Eisenkot to meet Trump in first US visit as PM",
+      "url": "https://www.rte.ie/news/world/2026/1222/1603730-eisenkot-trump-visit/",
+      "source": "RTE",
+      "publishedAt": "2026-12-22T02:30:21Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+      "source": "CNA",
+      "publishedAt": "2026-12-22T02:22:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+      "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+      "source": "Fox News",
+      "publishedAt": "2026-12-22T00:18:08Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-21T23:43:42Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+      "url": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+      "source": "PBS",
+      "publishedAt": "2026-12-21T23:35:59Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Here’s the first order of business for Trump and Eisenkot at Mar-a-Lago",
+      "url": "https://nypost.com/2026/12/21/opinion/heres-the-first-order-of-business-for-trump-and-eisenkot-at-mar-a-lago/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-21T23:24:59Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Manufacturing Reach and Consent: USAID, Big Tech and the Information War",
+      "url": "https://activistpost.com/manufacturing-reach-and-consent-usaid-big-tech-and-the-information-war/",
+      "source": "Activistpost.com",
+      "publishedAt": "2026-12-21T23:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
       "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
@@ -35,14 +123,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Behind The Story: Blue waves, war and spiralling costs",
-      "url": "https://www.rte.ie/news/2026/1221/1603706-behind-the-story-blue-waves-war-and-spiralling-costs/",
-      "source": "RTE",
-      "publishedAt": "2026-12-21T20:00:39Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "The tiny part of Russia becoming a rising military threat for Europe",
       "url": "https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650",
       "source": "ABC News (AU)",
@@ -51,36 +131,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-21T18:26:21Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-      "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-      "source": "Fox News",
-      "publishedAt": "2026-12-21T17:27:21Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "‘Collective madness’ and ‘crazy bastards’: The hottest one-liners of 2026 (VIDEOS, PHOTOS)",
       "url": "https://rt-english.com/news/650251-most-memorable-quotes-2026/",
       "source": "Rt-english.com",
       "publishedAt": "2026-12-21T17:13:54Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Report: Top Iranian Nuclear Weapons Expert Killed in ‘Mysterious’ Explosion Near Tehran",
-      "url": "https://legalinsurrection.com/2026/12/report-top-iranian-nuclear-weapons-expert-killed-in-mysterious-explosion-near-tehran/",
-      "source": "Legalinsurrection.com",
-      "publishedAt": "2026-12-21T17:00:49Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "ukraine",
+      "_label": "Ukraine"
     },
     {
       "title": "Lawmakers in Libya appoint general's son to replace him as chief of self-styled army",
@@ -89,14 +145,6 @@
       "publishedAt": "2026-12-21T16:58:43Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
-    },
-    {
-      "title": "Iran Orders 3rd Govt Shutdown This Month To Save Energy Amid War-Hit Supplies",
-      "url": "https://www.zerohedge.com/geopolitical/iran-orders-3rd-govt-shutdown-month-save-energy-amid-war-hit-supplies",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-21T16:50:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "Ukraine’s Front Line Now Runs Through Slovakia",
@@ -123,28 +171,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians...",
-      "url": "https://washingtonpost.com/world/2026/12/21/bolder-ukraine-targets-russians-far-front-lines/",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-21T13:46:36Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",
       "url": "https://m.economictimes.com/news/defence/liaoning-aircraft-carrier-conducts-record-two-month-long-combat-training-deployment-chinese-navy/articleshow/136924151.cms",
       "source": "Economictimes.com",
       "publishedAt": "2026-12-21T13:32:05Z",
       "_cat": "taiwan",
       "_label": "Taiwan"
-    },
-    {
-      "title": "Trump is 'encouraging Putin' with US negotiators using Russian talking points to convince Europe to agree to Kremlin demands, ex MI6 chief warns",
-      "url": "https://www.dailymail.com/news/article-16385471/donald-trump-encouraging-putin-war-ukraine-mi6-boss.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-21T13:27:58Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
@@ -185,62 +217,6 @@
       "publishedAt": "2026-12-21T03:08:48Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Pair of YouTubers sneak tracking device onto British aircraft carrier before trying to sell its location to China",
-      "url": "https://www.dailymail.com/news/article-16383715/youtubers-sneak-tracker-hms-prince-wales-sell-china.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-20T17:00:32Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Two killed following Hezbollah-organised rally in Lebanon",
-      "url": "https://www.rte.ie/news/middle-east/2026/1220/1603566-beirut-protests/",
-      "source": "RTE",
-      "publishedAt": "2026-12-20T16:06:20Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-20T15:55:49Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
-      "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-20T12:52:08Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump says meeting with North Korea's Kim Jong Un likely next year",
-      "url": "https://www.business-standard.com/world-news/trump-says-meeting-with-north-korea-s-kim-jong-un-likely-next-year-126122000186_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-20T05:59:03Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea",
-      "url": "https://www.zerohedge.com/geopolitical/trump-meet-kim-jong-un-sometime-next-year-says-us-troops-could-exit-korea",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-20T05:30:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Trump threatens to pull US troops from South Korea",
-      "url": "https://rt-english.com/news/650358-trump-troops-south-korea/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-20T00:21:14Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
     }
   ]
 }

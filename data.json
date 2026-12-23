@@ -1,20 +1,180 @@
 {
-  "updated": "2026-12-23T04:51:21Z",
-  "count": 27,
+  "updated": "2026-12-23T13:07:26Z",
+  "count": 31,
   "articles": [
+    {
+      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+      "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-22T13:00:55Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Be Ready",
+      "url": "https://www.nybooks.com/articles/2027/01/14/be-ready-ukraine-tim-judah/",
+      "source": "The New York Review of Books",
+      "publishedAt": "2026-12-22T13:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T12:57:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T12:47:13Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran security chief vows revenge for ‘assassinations’",
+      "url": "https://www.hurriyetdailynews.com/iran-security-chief-vows-revenge-for-assassinations-230884",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-22T12:33:58Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Chinese satellite weapon test marks 'Sputnik moment' in new space race...",
+      "url": "https://www.yahoo.com/news/politics/articles/analysis-chinese-satellite-weapon-test-060323004.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-22T12:31:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Kremlin Denies Accusations It Was Involved In Serbian Explosives Plant Blast As Death Toll Rises",
+      "url": "https://www.rferl.org/a/kremlin-serbia-explosives-plant-blast-denial/33925757.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-22T12:06:44Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+      "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+      "source": "gcaptain.com",
+      "publishedAt": "2026-12-22T11:10:32Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran blames US for Iraq strike that kills three Iranians and an Iraqi",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-22T10:54:11Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "North Korea’s Kim vows to bolster nuclear forces",
+      "url": "https://www.hurriyetdailynews.com/north-koreas-kim-vows-to-bolster-nuclear-forces-230877",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-12-22T10:52:54Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Iran vows revenge over 'assassinations' in Iraq",
+      "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-22T10:48:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Bodyguards and Burner Phones: Europe’s Defense Firms Hike Security on Russia Threat",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/22/896644.htm",
+      "source": "Insurance Journal",
+      "publishedAt": "2026-12-22T10:33:18Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s Spell Is Breaking Across Europe",
+      "url": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-22T10:15:53Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Europe Has Plans for a Security Deal With Russia",
+      "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-22T09:51:07Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Cornered into Conflict: The nuclear spring (VIDEOS, PHOTOS)",
+      "url": "https://rt-english.com/news/650406-ukraine-conflict-macron-nuclear-escalation/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-22T09:46:28Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump aide sets condition for Ukraine security guarantees – media",
+      "url": "https://rt-english.com/news/650447-kushner-european-security-framework/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-22T09:03:16Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "How much longer can humans live on Earth?",
+      "url": "https://www.lifesciencesworld.com/how-much-longer-can-humans-live-on-earth/",
+      "source": "Lifesciencesworld.com",
+      "publishedAt": "2026-12-22T08:23:03Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
+    {
+      "title": "The German government risks losing the public on foreign policy",
+      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-22T08:18:29Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-22T06:49:41Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Collections: A Typology of Monarchy, Part I: Kingship",
+      "url": "https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/",
+      "source": "Acoup.blog",
+      "publishedAt": "2026-12-22T05:47:01Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "First face-to-face talks between Trump and Israel's Eisenkot focus on Iran and Gaza",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-22T05:02:38Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "Iran wakes up to third national shutdown in a month",
       "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo",
       "source": "BBC News",
       "publishedAt": "2026-12-22T04:24:02Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
-      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-22T03:35:45Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -27,22 +187,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
-      "url": "https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
-      "source": "CNA",
-      "publishedAt": "2026-12-22T02:51:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Eisenkot to meet Trump in first US visit as PM",
-      "url": "https://www.rte.ie/news/world/2026/1222/1603730-eisenkot-trump-visit/",
-      "source": "RTE",
-      "publishedAt": "2026-12-22T02:30:21Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
       "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
       "source": "CNA",
@@ -51,124 +195,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
-      "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
-      "source": "Fox News",
-      "publishedAt": "2026-12-22T00:18:08Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea adopts new measures to strengthen nuclear arsenal",
       "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
       "source": "Al Jazeera English",
       "publishedAt": "2026-12-21T23:43:42Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
-      "url": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
-      "source": "PBS",
-      "publishedAt": "2026-12-21T23:35:59Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Here’s the first order of business for Trump and Eisenkot at Mar-a-Lago",
-      "url": "https://nypost.com/2026/12/21/opinion/heres-the-first-order-of-business-for-trump-and-eisenkot-at-mar-a-lago/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-21T23:24:59Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Manufacturing Reach and Consent: USAID, Big Tech and the Information War",
-      "url": "https://activistpost.com/manufacturing-reach-and-consent-usaid-big-tech-and-the-information-war/",
-      "source": "Activistpost.com",
-      "publishedAt": "2026-12-21T23:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
-      "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
-      "source": "Fox News",
-      "publishedAt": "2026-12-21T22:03:14Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
-      "url": "https://rt-english.com/russia/650424-trenin-russia-foreign-policy-2026/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-21T21:38:54Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Ukraine Takes Down Putin’s Bridge",
-      "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-21T21:23:10Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Assassinations Are Back: Iranians Among Several Killed In US Strike On Iraq",
-      "url": "https://www.zerohedge.com/geopolitical/assassinations-are-back-iranians-among-several-killed-us-strike-iraq",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-21T20:20:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "The tiny part of Russia becoming a rising military threat for Europe",
-      "url": "https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-21T18:49:50Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "‘Collective madness’ and ‘crazy bastards’: The hottest one-liners of 2026 (VIDEOS, PHOTOS)",
-      "url": "https://rt-english.com/news/650251-most-memorable-quotes-2026/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-21T17:13:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Lawmakers in Libya appoint general's son to replace him as chief of self-styled army",
-      "url": "https://abcnews.com/International/wireStory/lawmakers-east-libya-appoint-powerful-generals-son-replace-139095071",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-21T16:58:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Ukraine’s Front Line Now Runs Through Slovakia",
-      "url": "https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-21T15:55:46Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Open war with Russia, police state at home: Germany is opening Pandora’s box",
-      "url": "https://rt-english.com/news/650405-germany-spies-war-russia/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-21T15:00:49Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify | CNN",
-      "url": "https://www.cnn.com/2026/12/21/europe/romania-russia-europe-nato-drone-attacks-intl",
-      "source": "CNN",
-      "publishedAt": "2026-12-21T14:20:02Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",

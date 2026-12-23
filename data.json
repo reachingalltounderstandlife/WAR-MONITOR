@@ -1,7 +1,159 @@
 {
-  "updated": "2026-12-23T13:07:26Z",
-  "count": 31,
+  "updated": "2026-12-23T22:34:59Z",
+  "count": 37,
   "articles": [
+    {
+      "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+      "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+      "source": "Fox News",
+      "publishedAt": "2026-12-22T22:27:51Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+      "source": "Fox News",
+      "publishedAt": "2026-12-22T21:35:53Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards",
+      "url": "https://www.zerohedge.com/markets/practically-everything-about-trumps-war-narratives-are-wrong-warns-rickards",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-22T21:20:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Eisenkot Heads to Mar-a-Lago",
+      "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-22T20:52:59Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "2026 Was an Annus Horribilis. Will 2027 Turn Out Better?",
+      "url": "https://foreignpolicy.com/2026/12/22/2026-annus-horribilis-2027-lookahead/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-22T20:14:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
+      "url": "https://mondoweiss.net/2026/12/israeli-strikes-on-south-lebanons-water-threaten-local-farmers-livelihoods/",
+      "source": "Mondoweiss",
+      "publishedAt": "2026-12-22T20:04:01Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Catholic Cardinal Returns To Gaza Church Struck By Israel",
+      "url": "https://dailycaller.com/2026/12/22/cardinal-pierbattista-pizzaballa-retunrs-holy-family-catholic-church-gaza/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-22T19:11:57Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump Accuses Democrats of Giving 'Desperate' Iran 'Hope' After Blocking Defense Authorization Bill",
+      "url": "https://radaronline.com/p/trump-says-democrats-gave-iran-hope-blocking-defense-authorization-bill/",
+      "source": "Radaronline.com",
+      "publishedAt": "2026-12-22T18:45:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-22T16:35:18Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Western paranoia, the right side of history, and learning to tango: Top Putin quotes of 2026 (VIDEOS, PHOTOS)",
+      "url": "https://rt-english.com/russia/650416-top-putin-quotes-2026/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-22T16:34:13Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Will America Lead the Free World Again?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/will-america-lead-the-free-world-again/689866/?utm_source=feed",
+      "source": "The Atlantic",
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Army Lieutenant Colonel Accused of Mailing Letter Offering to Spy for Russia, Report Says",
+      "url": "https://www.military.com/army-lieutenant-colonel-accused-of-mailing-letter-offering-to-spy-for-russia-report-says",
+      "source": "Military.com",
+      "publishedAt": "2026-12-22T15:06:05Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
+      "url": "https://oilprice.com/Geopolitics/Europe/US-Intelligence-Links-Russia-to-Deadly-Blasts-at-Major-European-TNT-Plant.html",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-22T15:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+      "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-22T14:37:56Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "US veterans help Ukrainian military transition to Western standards",
+      "url": "https://www.voanews.com/a/us-veterans-help-ukrainian-military-transition-to-western-standards/8238378.html",
+      "source": "VOA News",
+      "publishedAt": "2026-12-22T14:37:19Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+      "url": "https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-22T14:02:54Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Wider Europe Briefing: What You Need To Know About The EU's Next Budget",
+      "url": "https://www.rferl.org/a/wider-europe-briefing-jozwiak-eu-enlargement/33924405.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-22T13:38:53Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
+      "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-22T13:27:25Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "North Korean Leader Kim Calls for Further Expansion of Nuclear Forces in 2027",
+      "url": "https://www.military.com/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "source": "Military.com",
+      "publishedAt": "2026-12-22T13:21:33Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
     {
       "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
       "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
@@ -15,14 +167,6 @@
       "url": "https://www.nybooks.com/articles/2027/01/14/be-ready-ukraine-tim-judah/",
       "source": "The New York Review of Books",
       "publishedAt": "2026-12-22T13:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T12:57:35Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
@@ -41,22 +185,6 @@
       "publishedAt": "2026-12-22T12:33:58Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Chinese satellite weapon test marks 'Sputnik moment' in new space race...",
-      "url": "https://www.yahoo.com/news/politics/articles/analysis-chinese-satellite-weapon-test-060323004.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-22T12:31:36Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Kremlin Denies Accusations It Was Involved In Serbian Explosives Plant Blast As Death Toll Rises",
-      "url": "https://www.rferl.org/a/kremlin-serbia-explosives-plant-blast-denial/33925757.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-22T12:06:44Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
@@ -91,60 +219,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "Bodyguards and Burner Phones: Europe’s Defense Firms Hike Security on Russia Threat",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/22/896644.htm",
-      "source": "Insurance Journal",
-      "publishedAt": "2026-12-22T10:33:18Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump’s Spell Is Breaking Across Europe",
-      "url": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-22T10:15:53Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Europe Has Plans for a Security Deal With Russia",
-      "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-22T09:51:07Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Cornered into Conflict: The nuclear spring (VIDEOS, PHOTOS)",
-      "url": "https://rt-english.com/news/650406-ukraine-conflict-macron-nuclear-escalation/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-22T09:46:28Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump aide sets condition for Ukraine security guarantees – media",
-      "url": "https://rt-english.com/news/650447-kushner-european-security-framework/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-22T09:03:16Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "How much longer can humans live on Earth?",
       "url": "https://www.lifesciencesworld.com/how-much-longer-can-humans-live-on-earth/",
       "source": "Lifesciencesworld.com",
       "publishedAt": "2026-12-22T08:23:03Z",
       "_cat": "nuclear",
       "_label": "Nuclear"
-    },
-    {
-      "title": "The German government risks losing the public on foreign policy",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-22T08:18:29Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
@@ -155,28 +235,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Collections: A Typology of Monarchy, Part I: Kingship",
-      "url": "https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/",
-      "source": "Acoup.blog",
-      "publishedAt": "2026-12-22T05:47:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "First face-to-face talks between Trump and Israel's Eisenkot focus on Iran and Gaza",
       "url": "https://www.yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-22T05:02:38Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran wakes up to third national shutdown in a month",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T04:24:02Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
@@ -219,28 +283,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-21T12:12:28Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
       "title": "Europe’s Unwinnable Energy Wars and the Relational Nature of Security",
       "url": "https://www.nakedcapitalism.com/2026/12/europes-unwinnable-energy-wars-and-the-relational-nature-of-security.html",
       "source": "Nakedcapitalism.com",
       "publishedAt": "2026-12-21T11:00:27Z",
       "_cat": "nuclear",
       "_label": "Nuclear"
-    },
-    {
-      "title": "Trump Says He Seeks Meeting With Kim Jong Un",
-      "url": "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-21T06:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
     },
     {
       "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",

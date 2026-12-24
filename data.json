@@ -1,22 +1,134 @@
 {
-  "updated": "2026-12-24T13:15:35Z",
-  "count": 34,
+  "updated": "2026-12-24T22:29:47Z",
+  "count": 37,
   "articles": [
     {
-      "title": "Russian Missile Barrages Kill Civilians In Ukrainian Cities On Eve Of Christmas Ceasefire",
-      "url": "https://www.huffpost.com/entry/russia-ukraine-attacks-christmas-ceasefire-eve_n_6b2bc39ce4b0b00ab0500963",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-23T12:57:43Z",
+      "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+      "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+      "source": "Fox News",
+      "publishedAt": "2026-12-23T20:56:53Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Cornered into Conflict: 40 days to win the war? (VIDEOS, PHOTOS)",
+      "url": "https://rt-english.com/news/650501-ukraine-conflict-zelensky-russia-strikes/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-23T19:22:17Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine",
-      "url": "https://www.rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-23T12:54:10Z",
+      "title": "A familiar ‘blame Russia’ script is playing out in Serbia",
+      "url": "https://rt-english.com/news/650507-serbia-expllosion-eu-blame/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-23T18:34:31Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
+    },
+    {
+      "title": "A familiar ‘blame Russia’ script is playing out in Serbia",
+      "url": "https://rt-english.com/news/650507-serbia-explosion-eu-blame/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-23T18:34:31Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "NYT Claims Russian Drones Blew Up Serbian Arms Plant With Death Toll Now At 20",
+      "url": "https://www.zerohedge.com/geopolitical/nyt-claims-russian-drones-blew-serbian-arms-plant-death-toll-now-20",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-23T18:30:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland shoots down flying object in latest security scare",
+      "url": "https://www.channelnewsasia.com/world/finland-shoots-down-flying-object-in-latest-security-scare-6734421",
+      "source": "CNA",
+      "publishedAt": "2026-12-23T18:26:50Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "What to know about the meeting between Trump and Israel's Eisenkot",
+      "url": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-23T18:13:15Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "A leaked G20 note shows China's true position on Taiwan",
+      "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-23T18:00:00Z",
+      "_cat": "taiwan",
+      "_label": "Taiwan"
+    },
+    {
+      "title": "Finland shoots down flying object just two days before Christmas in latest security scare",
+      "url": "https://nypost.com/2026/12/23/us-news/finland-shoots-down-flying-object-just-two-days-before-christmas-in-latest-security-scare/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-23T17:42:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump's renewed Iran warning after Nvidia chips found in drones",
+      "url": "https://www.israelnationalnews.com/news/439404",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-23T17:39:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Five Stories That Shook the Maritime World in 2026",
+      "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+      "source": "gcaptain.com",
+      "publishedAt": "2026-12-23T17:02:34Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T16:54:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland Shoots Down Suspected Drone Or Missile In Latest Security Scare",
+      "url": "https://www.huffpost.com/entry/finland-shoots-suspected-drone-security-incident-nato_n_6b2bf7d0e4b08783e276827f",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-23T16:46:59Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+      "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-23T15:49:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Qatar Buys Hollywood: Neon, Skydance, North Road and a Slate at Watermelon Pictures",
+      "url": "https://www.thewrap.com/commentary-analysis/columns/qatar-buys-hollywood-neon-skydance-north-road/",
+      "source": "TheWrap",
+      "publishedAt": "2026-12-23T14:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+      "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-23T13:24:27Z",
+      "_cat": "iran",
+      "_label": "Iran War"
     },
     {
       "title": "Wednesday: Hili dialogue",
@@ -25,14 +137,6 @@
       "publishedAt": "2026-12-23T12:45:20Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Fighter jet opens fire and shoots down suspected drone over central Finland",
-      "url": "https://www.dailymail.com/news/article-16390787/Fighter-jet-opens-fire-shoots-suspected-drone-central-Finland.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-23T11:53:23Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran blames US for deadly drone strike in Iraq",
@@ -59,14 +163,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-      "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-23T07:17:30Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump says no immediate plans to strike Iran after talks with Israeli PM",
       "url": "https://punchng.com/trump-says-no-immediate-plans-to-strike-iran-after-talks-with-israeli-pm/",
       "source": "The Punch",
@@ -75,36 +171,12 @@
       "_label": "Iran War"
     },
     {
-      "title": "Trump, Eisenkot see ‘no immediate plan’ for new Iran strikes",
-      "url": "https://www.hurriyetdailynews.com/trump-eisenkot-see-no-immediate-plan-for-new-iran-strikes-230894",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-23T06:14:52Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump and Eisenkot Hold First Face-to-Face Meeting as Israel Navigates Tense Post-War Transition",
-      "url": "https://www.naturalnews.com/2026-12-23-trump-eisenkot-hold-first-in-person-meeting.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-23T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Is Zelensky Becoming a Liability to Ukraine?",
-      "url": "https://www.theamericanconservative.com/is-zelensky-becoming-a-liability-to-ukraine/",
-      "source": "The American Conservative",
-      "publishedAt": "2026-12-23T05:01:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
       "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
       "source": "BusinessLine",
       "publishedAt": "2026-12-23T03:12:09Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Trump says 'no immediate plan' for new military action against Iran",
@@ -127,8 +199,8 @@
       "url": "https://www.business-standard.com/world-news/trump-says-no-immediate-plan-on-iran-after-meeting-israeli-pm-eisenkot-126122300074_1.html",
       "source": "Business Standard",
       "publishedAt": "2026-12-23T02:26:43Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Trump: Netanyahu ‘Certainly Trying to Sabotage’ Israel’s New Government Ahead of 1st Meeting with Eisenkot",
@@ -139,14 +211,6 @@
       "_label": "Lebanon"
     },
     {
-      "title": "U.S. Officials Blamed Russia’s GRU for the Prva Iskra Blast Before Serbia Found a Cause",
-      "url": "https://original.antiwar.com/thomas_karat/2026/12/22/u-s-officials-blamed-russias-gru-for-the-prva-iskra-blast-before-serbia-found-a-cause/",
-      "source": "Antiwar.com",
-      "publishedAt": "2026-12-23T00:00:26Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Trump And Israel's Eisenkot Meet To Discuss Iran, Gaza And Syria In First Face-To-Face Talks",
       "url": "https://www.huffpost.com/entry/trump-eisenkot-meeting_n_6b2b09e7e4b001816a7e596a",
       "source": "HuffPost",
@@ -155,36 +219,12 @@
       "_label": "Lebanon"
     },
     {
-      "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-      "source": "Fox News",
-      "publishedAt": "2026-12-22T21:35:53Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "\"Practically Everything\" About Trump's War Narratives Are Wrong, Warns Rickards",
-      "url": "https://www.zerohedge.com/markets/practically-everything-about-trumps-war-narratives-are-wrong-warns-rickards",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-22T21:20:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Eisenkot Heads to Mar-a-Lago",
       "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
       "source": "Foreign Policy",
       "publishedAt": "2026-12-22T20:52:59Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "2026 Was an Annus Horribilis. Will 2027 Turn Out Better?",
-      "url": "https://foreignpolicy.com/2026/12/22/2026-annus-horribilis-2027-lookahead/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-22T20:14:36Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
@@ -199,24 +239,8 @@
       "url": "https://rt-english.com/russia/650416-top-putin-quotes-2026/",
       "source": "Rt-english.com",
       "publishedAt": "2026-12-22T16:34:13Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-22T14:37:56Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-      "url": "https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-22T14:02:54Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
+      "_cat": "nuclear",
+      "_label": "Nuclear"
     },
     {
       "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",

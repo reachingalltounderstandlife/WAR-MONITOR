@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-23T22:34:59Z",
-  "count": 37,
+  "updated": "2026-12-24T04:56:08Z",
+  "count": 34,
   "articles": [
+    {
+      "title": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-23T03:12:09Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-23T02:46:15Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+      "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-23T02:37:07Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Trump says 'no immediate plan' on Iran after meeting Israeli PM Eisenkot",
+      "url": "https://www.business-standard.com/world-news/trump-says-no-immediate-plan-on-iran-after-meeting-israeli-pm-eisenkot-126122300074_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-23T02:26:43Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "'No immediate plan' for Iran as Trump meets new Israel PM",
+      "url": "https://www.rte.ie/news/world/2026/1223/1603861-israel-us-world/",
+      "source": "RTE",
+      "publishedAt": "2026-12-23T01:50:18Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump says no Iran plans after meeting new Israel PM",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/trump-says-no-iran-plans-after-meeting-new-israel-pm",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-23T01:19:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+      "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+      "source": "CBC News",
+      "publishedAt": "2026-12-23T01:08:56Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "url": "https://m.economictimes.com/news/international/world-news/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/articleshow/136966162.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-23T00:53:33Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump: Netanyahu ‘Certainly Trying to Sabotage’ Israel’s New Government Ahead of 1st Meeting with Eisenkot",
+      "url": "https://www.breitbart.com/politics/2026/12/22/https-www-breitbart-com-education-2026-12-22-federal-complaint-filed-against-pennsylvania-school-district-over-gender-transition-policy/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-23T00:14:17Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Will Incoming Democrats Stand for Peace?",
+      "url": "https://original.antiwar.com/doug-bandow/2026/12/22/will-incoming-democrats-stand-for-peace/",
+      "source": "Antiwar.com",
+      "publishedAt": "2026-12-23T00:00:32Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "U.S. Officials Blamed Russia’s GRU for the Prva Iskra Blast Before Serbia Found a Cause",
+      "url": "https://original.antiwar.com/thomas_karat/2026/12/22/u-s-officials-blamed-russias-gru-for-the-prva-iskra-blast-before-serbia-found-a-cause/",
+      "source": "Antiwar.com",
+      "publishedAt": "2026-12-23T00:00:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump And Israel's Eisenkot Meet To Discuss Iran, Gaza And Syria In First Face-To-Face Talks",
+      "url": "https://www.huffpost.com/entry/trump-eisenkot-meeting_n_6b2b09e7e4b001816a7e596a",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-22T23:45:11Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Trump has 1st face-to-face meeting with new Israeli leader Gadi Eisenkot",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0faea7cc-f701-4afd-9679-97f493438275",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-22T22:55:51Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
       "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
@@ -49,30 +153,6 @@
       "publishedAt": "2026-12-22T20:04:01Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Catholic Cardinal Returns To Gaza Church Struck By Israel",
-      "url": "https://dailycaller.com/2026/12/22/cardinal-pierbattista-pizzaballa-retunrs-holy-family-catholic-church-gaza/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-22T19:11:57Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump Accuses Democrats of Giving 'Desperate' Iran 'Hope' After Blocking Defense Authorization Bill",
-      "url": "https://radaronline.com/p/trump-says-democrats-gave-iran-hope-blocking-defense-authorization-bill/",
-      "source": "Radaronline.com",
-      "publishedAt": "2026-12-22T18:45:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-22T16:35:18Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "Western paranoia, the right side of history, and learning to tango: Top Putin quotes of 2026 (VIDEOS, PHOTOS)",
@@ -155,68 +235,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-22T13:00:55Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Be Ready",
-      "url": "https://www.nybooks.com/articles/2027/01/14/be-ready-ukraine-tim-judah/",
-      "source": "The New York Review of Books",
-      "publishedAt": "2026-12-22T13:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T12:47:13Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran security chief vows revenge for ‘assassinations’",
-      "url": "https://www.hurriyetdailynews.com/iran-security-chief-vows-revenge-for-assassinations-230884",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-22T12:33:58Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
-      "url": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
-      "source": "gcaptain.com",
-      "publishedAt": "2026-12-22T11:10:32Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran blames US for Iraq strike that kills three Iranians and an Iraqi",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-22T10:54:11Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "North Korea’s Kim vows to bolster nuclear forces",
       "url": "https://www.hurriyetdailynews.com/north-koreas-kim-vows-to-bolster-nuclear-forces-230877",
       "source": "Hurriyet Daily News",
       "publishedAt": "2026-12-22T10:52:54Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "Iran vows revenge over 'assassinations' in Iraq",
-      "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-22T10:48:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "How much longer can humans live on Earth?",
@@ -235,14 +259,6 @@
       "_label": "N. Korea"
     },
     {
-      "title": "First face-to-face talks between Trump and Israel's Eisenkot focus on Iran and Gaza",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-22T05:02:38Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
       "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
       "url": "https://www.thehindubusinessline.com/news/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843664.ece",
       "source": "BusinessLine",
@@ -257,46 +273,6 @@
       "publishedAt": "2026-12-22T02:22:00Z",
       "_cat": "korea",
       "_label": "N. Korea"
-    },
-    {
-      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-21T23:43:42Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",
-      "url": "https://m.economictimes.com/news/defence/liaoning-aircraft-carrier-conducts-record-two-month-long-combat-training-deployment-chinese-navy/articleshow/136924151.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-21T13:32:05Z",
-      "_cat": "taiwan",
-      "_label": "Taiwan"
-    },
-    {
-      "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-      "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-21T13:00:21Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Europe’s Unwinnable Energy Wars and the Relational Nature of Security",
-      "url": "https://www.nakedcapitalism.com/2026/12/europes-unwinnable-energy-wars-and-the-relational-nature-of-security.html",
-      "source": "Nakedcapitalism.com",
-      "publishedAt": "2026-12-21T11:00:27Z",
-      "_cat": "nuclear",
-      "_label": "Nuclear"
-    },
-    {
-      "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-      "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-      "source": "Fox News",
-      "publishedAt": "2026-12-21T03:08:48Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
     }
   ]
 }

@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-25T13:04:07Z",
+  "updated": "2026-12-25T22:29:14Z",
   "count": 26,
   "articles": [
+    {
+      "title": "Jeffries-Eisenkot Call Comes as Israeli Strikes and Aid Restrictions Drive Up Death Toll in Gaza",
+      "url": "https://www.commondreams.org/news/eisenkot-gaza",
+      "source": "Common Dreams",
+      "publishedAt": "2026-12-24T20:27:39Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
+      "url": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump/",
+      "source": "The Daily Caller",
+      "publishedAt": "2026-12-24T17:41:03Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s Ambassador to Belgium Goes Scorched Earth on Flemish Nationalists Over Stalled F-35 Deal: “Do Not Test Me and President Trump”",
+      "url": "https://www.thegatewaypundit.com/2026/12/trumps-ambassador-belgium-goes-scorched-earth-flemish-nationalists/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-12-24T16:15:10Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland Shoots Down Unidentified Flying Object",
+      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
+      "source": "Futurism",
+      "publishedAt": "2026-12-24T14:58:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Russian Drone Suspected of Sparking Serbian Munitions Factory Blasts: Report",
       "url": "https://www.breitbart.com/europe/2026/12/24/russian-drone-suspected-of-sparking-serbian-munitions-factory-blasts/",
@@ -59,36 +91,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Finnish F/A-18 Hornets Shoot Down Unidentified Aerial Threat Over Finland",
-      "url": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat/",
-      "source": "Theaviationist.com",
-      "publishedAt": "2026-12-23T21:28:06Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
       "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
       "source": "Fox News",
       "publishedAt": "2026-12-23T20:56:53Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Cornered into Conflict: 40 days to win the war? (VIDEOS, PHOTOS)",
-      "url": "https://rt-english.com/news/650501-ukraine-conflict-zelensky-russia-strikes/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-23T19:22:17Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "A familiar ‘blame Russia’ script is playing out in Serbia",
-      "url": "https://rt-english.com/news/650507-serbia-expllosion-eu-blame/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-23T18:34:31Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "What to know about the meeting between Trump and Israel's Eisenkot",
@@ -159,14 +167,6 @@
       "url": "https://www.irishtimes.com/world/middle-east/2026/12/23/trump-and-eisenkot-get-off-to-positive-start-despite-some-policy-differences/",
       "source": "The Irish Times",
       "publishedAt": "2026-12-23T08:23:58Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump says no immediate plans to strike Iran after talks with Israeli PM",
-      "url": "https://punchng.com/trump-says-no-immediate-plans-to-strike-iran-after-talks-with-israeli-pm/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-23T06:39:08Z",
       "_cat": "iran",
       "_label": "Iran War"
     },

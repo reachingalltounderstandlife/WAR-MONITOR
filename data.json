@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-25T22:29:14Z",
-  "count": 26,
+  "updated": "2026-12-26T04:39:59Z",
+  "count": 12,
   "articles": [
+    {
+      "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
+      "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "publishedAt": "2026-12-25T02:47:05Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Occupied Washington: Israel’s War Aims Have Long Shaped American Foreign Policy",
+      "url": "https://activistpost.com/occupied-washington-israels-war-aims-have-long-shaped-american-foreign-policy/",
+      "source": "Activistpost.com",
+      "publishedAt": "2026-12-24T22:59:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "Jeffries-Eisenkot Call Comes as Israeli Strikes and Aid Restrictions Drive Up Death Toll in Gaza",
       "url": "https://www.commondreams.org/news/eisenkot-gaza",
@@ -81,134 +97,6 @@
       "publishedAt": "2026-12-24T04:01:00Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
-    },
-    {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-24T03:46:57Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-      "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-      "source": "Fox News",
-      "publishedAt": "2026-12-23T20:56:53Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "What to know about the meeting between Trump and Israel's Eisenkot",
-      "url": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-23T18:13:15Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "A leaked G20 note shows China's true position on Taiwan",
-      "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-23T18:00:00Z",
-      "_cat": "taiwan",
-      "_label": "Taiwan"
-    },
-    {
-      "title": "Trump's renewed Iran warning after Nvidia chips found in drones",
-      "url": "https://www.israelnationalnews.com/news/439404",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-23T17:39:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Qatar Buys Hollywood: Neon, Skydance, North Road and a Slate at Watermelon Pictures",
-      "url": "https://www.thewrap.com/commentary-analysis/columns/qatar-buys-hollywood-neon-skydance-north-road/",
-      "source": "TheWrap",
-      "publishedAt": "2026-12-23T14:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
-      "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-23T13:24:27Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Wednesday: Hili dialogue",
-      "url": "https://whyevolutionistrue.com/2026/12/23/wednesday-hili-dialogue-611/",
-      "source": "Whyevolutionistrue.com",
-      "publishedAt": "2026-12-23T12:45:20Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://thechronicle.com.gh/iran-blames-us-for-deadly-drone-strike-in-iraq/",
-      "source": "Thechronicle.com.gh",
-      "publishedAt": "2026-12-23T11:45:18Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-23T10:07:28Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump and Eisenkot get off to positive start, despite some policy differences",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/12/23/trump-and-eisenkot-get-off-to-positive-start-despite-some-policy-differences/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-23T08:23:58Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
-      "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
-      "source": "BusinessLine",
-      "publishedAt": "2026-12-23T03:12:09Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-23T02:46:15Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
-      "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-23T02:37:07Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump says 'no immediate plan' on Iran after meeting Israeli PM Eisenkot",
-      "url": "https://www.business-standard.com/world-news/trump-says-no-immediate-plan-on-iran-after-meeting-israeli-pm-eisenkot-126122300074_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-23T02:26:43Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Trump: Netanyahu ‘Certainly Trying to Sabotage’ Israel’s New Government Ahead of 1st Meeting with Eisenkot",
-      "url": "https://www.breitbart.com/politics/2026/12/22/https-www-breitbart-com-education-2026-12-22-federal-complaint-filed-against-pennsylvania-school-district-over-gender-transition-policy/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-23T00:14:17Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
     }
   ]
 }

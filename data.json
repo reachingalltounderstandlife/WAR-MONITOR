@@ -1,44 +1,124 @@
 {
-  "updated": "2026-12-26T12:27:23Z",
-  "count": 12,
+  "updated": "2026-12-26T21:23:53Z",
+  "count": 18,
   "articles": [
     {
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+      "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
       "source": "CBC News",
-      "publishedAt": "2026-12-25T12:11:28Z",
+      "publishedAt": "2026-12-25T20:41:35Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Finnish president says downed object was likely a Russian cruise missile",
-      "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-25T11:59:01Z",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-25T20:12:52Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "source": "Fox News",
+      "publishedAt": "2026-12-25T19:15:48Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump gets chilling Christmas Eve message as international incident takes explosive turn",
+      "url": "https://www.rawstory.com/russia-2678848362/",
+      "source": "Raw Story",
+      "publishedAt": "2026-12-25T19:08:04Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
-      "source": "YLE News",
-      "publishedAt": "2026-12-25T11:33:32Z",
+      "title": "Could the Trumps flee America? JAMES ROSEN on the extraordinary DC whispers about lame-duck Don and his family",
+      "url": "https://www.dailymail.com/opinion/us/article-16393023/trump-family-america-escape-whispers.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-25T18:36:14Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israeli bombs fall near Gaza’s Christian sites on Christmas Eve (VIDEO)",
+      "url": "https://rt-english.com/news/650573-israeli-bombs-fall-near-gaza-christian-sites-christmas-eve/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-25T17:11:27Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
+      "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+      "source": "Time",
+      "publishedAt": "2026-12-25T16:43:36Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
-      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-      "source": "NBC News",
-      "publishedAt": "2026-12-25T11:20:31Z",
+      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+      "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-25T16:38:12Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
     {
-      "title": "Is Trump The Only Person Who Can Realistically Bring Peace To Ukraine?",
-      "url": "https://www.zerohedge.com/geopolitical/trump-only-person-who-can-realistically-bring-peace-ukraine",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-25T09:00:00Z",
+      "title": "Finnish president says downed object was likely Russian cruise missile",
+      "url": "https://www.business-standard.com/world-news/finnish-president-says-downed-object-was-likely-russian-cruise-missile-126122500481_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-25T16:02:15Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "BREAKING: Finland Says Explosive Russian Cruise Missile Flew at Its Weapons Depot – Hornet Pilot Shot It Down",
+      "url": "https://www.thegatewaypundit.com/2026/12/breaking-finland-says-explosive-russian-cruise-missile-flew/",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-12-25T16:00:53Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-25T15:10:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland says ‘highly likely’ it shot down Russian cruise missile in Putin’s latest test of NATO",
+      "url": "https://nypost.com/2026/12/25/us-news/finland-says-highly-likely-it-shot-down-russian-cruise-missile-in-vladimir-putins-latest-test-of-nato/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-25T14:56:32Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland Claims Russian Cruise Missile Shot Down over Its Territory",
+      "url": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-25T14:30:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Israeli strikes shatter Christmas calm in southern Lebanon (VIDEO)",
+      "url": "https://rt-english.com/news/650570-lebanon-israel-christmas-truce/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-25T14:25:34Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Finnish president says downed object was likely a Russian missile",
+      "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-25T13:58:50Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
@@ -49,14 +129,6 @@
       "publishedAt": "2026-12-25T05:47:01Z",
       "_cat": "nuclear",
       "_label": "Nuclear"
-    },
-    {
-      "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
-      "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-25T02:47:05Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Occupied Washington: Israel’s War Aims Have Long Shaped American Foreign Policy",
@@ -73,30 +145,6 @@
       "publishedAt": "2026-12-24T20:27:39Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
-      "url": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump/",
-      "source": "The Daily Caller",
-      "publishedAt": "2026-12-24T17:41:03Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump’s Ambassador to Belgium Goes Scorched Earth on Flemish Nationalists Over Stalled F-35 Deal: “Do Not Test Me and President Trump”",
-      "url": "https://www.thegatewaypundit.com/2026/12/trumps-ambassador-belgium-goes-scorched-earth-flemish-nationalists/",
-      "source": "Thegatewaypundit.com",
-      "publishedAt": "2026-12-24T16:15:10Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland Shoots Down Unidentified Flying Object",
-      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
-      "source": "Futurism",
-      "publishedAt": "2026-12-24T14:58:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     }
   ]
 }

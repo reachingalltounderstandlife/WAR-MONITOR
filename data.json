@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-26T04:39:59Z",
+  "updated": "2026-12-26T12:27:23Z",
   "count": 12,
   "articles": [
+    {
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
+      "source": "CBC News",
+      "publishedAt": "2026-12-25T12:11:28Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finnish president says downed object was likely a Russian cruise missile",
+      "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-25T11:59:01Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "source": "YLE News",
+      "publishedAt": "2026-12-25T11:33:32Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+      "source": "NBC News",
+      "publishedAt": "2026-12-25T11:20:31Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Is Trump The Only Person Who Can Realistically Bring Peace To Ukraine?",
+      "url": "https://www.zerohedge.com/geopolitical/trump-only-person-who-can-realistically-bring-peace-ukraine",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-25T09:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Books of the Year 2026 - Engelsberg ideas",
+      "url": "https://engelsbergideas.com/reviews/books-of-the-year-2026/",
+      "source": "Engelsbergideas.com",
+      "publishedAt": "2026-12-25T05:47:01Z",
+      "_cat": "nuclear",
+      "_label": "Nuclear"
+    },
     {
       "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
       "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
@@ -47,54 +95,6 @@
       "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
       "source": "Futurism",
       "publishedAt": "2026-12-24T14:58:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russian Drone Suspected of Sparking Serbian Munitions Factory Blasts: Report",
-      "url": "https://www.breitbart.com/europe/2026/12/24/russian-drone-suspected-of-sparking-serbian-munitions-factory-blasts/",
-      "source": "Breitbart News",
-      "publishedAt": "2026-12-24T10:54:09Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russia putting me on trial for terrorism on Xmas Eve shows how desperate Putin is, says Tory ex-minister Ben Wallace - as he warns Kremlin will step up attacks on the West in 2027",
-      "url": "https://www.dailymail.com/news/article-16392677/Russia-putting-trial-terrorism-Xmas-Eve-shows-desperate-Putin-says-Tory-ex-minister-Ben-Wallace-warns-Kremlin-step-attacks-West-2027.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-24T09:43:51Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire",
-      "url": "https://www.thejournal.ie/ukraine-christmas-ceasefire-attacks-7268763-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-24T09:27:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Europe Faces a Crucial Year 2027",
-      "url": "https://peoplesreview.com.np/2026/12/24/europe-faces-a-crucial-year-2027/",
-      "source": "Peoplesreview.com.np",
-      "publishedAt": "2026-12-24T09:20:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finnish Air Force Shoots Down Mystery Object From Russia in First Air-to-Air Shootdown Since World War II",
-      "url": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-24T08:12:06Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Is Zelensky Becoming a Liability to Ukraine?",
-      "url": "https://www.lewrockwell.com/2026/12/no_author/is-zelensky-becoming-a-liability-to-ukraine/",
-      "source": "Lewrockwell.com",
-      "publishedAt": "2026-12-24T04:01:00Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     }

@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-27T04:25:14Z",
-  "count": 18,
+  "updated": "2026-12-27T12:41:15Z",
+  "count": 23,
   "articles": [
+    {
+      "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+      "url": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-26T12:21:53Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-26T12:17:42Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Far right in power: How Europe's parties compare to AfD",
+      "url": "https://www.dw.com/en/far-right-in-power-how-europes-parties-compare-to-afd/a-80272507",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-26T10:58:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland Says Russia Violated Its Airspace a Second Time",
+      "url": "https://politicalwire.com/2026/12/26/finland-says-russia-violated-its-airspace-a-second-time/",
+      "source": "Politicalwire.com",
+      "publishedAt": "2026-12-26T09:12:32Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Zelensky rival parrots British ‘deep state’ warmongering – Putin envoy",
+      "url": "https://rt-english.com/news/650599-zelensky-rival-british-warmongering/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-26T09:02:24Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.irishtimes.com/world/europe/2026/12/26/nato-to-bolster-defences-after-suspected-russian-missile-shot-down-over-finland/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-26T08:59:45Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russian missile incident puts Finland and NATO on alert",
+      "url": "https://timesofindia.indiatimes.com/defence/international/russian-missile-incident-puts-finland-and-nato-on-alert/articleshow/137056165.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-26T07:14:55Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "What the Middle East needs in 2027",
+      "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-26T07:06:49Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling Christmas warning",
+      "url": "https://www.dailymail.com/news/us-politics/article-16394527/Iran-threatens-destroy-US-artificial-intelligence-centers.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-26T06:54:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-26T06:09:11Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "The pressure-cooker year of ‘epic fury’, emergency plans and Euro-bashing",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/26/the-pressure-cooker-year-of-epic-fury-emergency-plans-and-euro-bashing/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-26T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Kushner Just Showed How To Handle European NATO: No Guarantees In A Vacuum",
+      "url": "https://www.zerohedge.com/geopolitical/kushner-just-showed-how-handle-european-nato-no-guarantees-vacuum",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-26T05:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Object shot down likely a Russian cruise missile, Finland says",
+      "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-26T04:35:16Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Unimaginable Degeneracy and Horror of Drone Warfare",
       "url": "https://www.lewrockwell.com/2026/12/no_author/unimaginable-degeneracy-and-horror-of-drone-warfare/",
@@ -27,76 +131,12 @@
       "_label": "Ukraine"
     },
     {
-      "title": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation",
-      "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-25T23:07:13Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland reports new suspected Russian plane violation",
-      "url": "https://punchng.com/finland-reports-new-suspected-russian-plane-violation/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-25T22:20:23Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
       "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
       "source": "Al Jazeera English",
       "publishedAt": "2026-12-25T22:13:39Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Finland reports a suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.yahoo.com/news/world/articles/finland-says-downed-object-highly-184031823.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-25T21:50:14Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland says object it shot down it its airspace was likely a Russian cruise missile",
-      "url": "https://uk.news.yahoo.com/finlands-president-says-object-shot-105840901.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-25T21:37:07Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "url": "https://www.channelnewsasia.com/world/finland-says-object-it-shot-down-was-likely-have-been-russian-cruise-missile-6736951",
-      "source": "CNA",
-      "publishedAt": "2026-12-25T21:36:20Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "url": "https://www.channelnewsasia.com/world/finland-shoots-down-likely-russian-cruise-missile-6736951",
-      "source": "CNA",
-      "publishedAt": "2026-12-25T21:36:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-      "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
-      "source": "CNA",
-      "publishedAt": "2026-12-25T21:36:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-      "source": "CBC News",
-      "publishedAt": "2026-12-25T20:41:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",

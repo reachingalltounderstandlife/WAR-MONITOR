@@ -1,22 +1,182 @@
 {
-  "updated": "2026-12-29T14:34:11Z",
-  "count": 30,
+  "updated": "2026-12-29T23:05:39Z",
+  "count": 31,
   "articles": [
     {
-      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-      "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-28T14:25:55Z",
+      "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "source": "FactCheck.org",
+      "publishedAt": "2026-12-28T22:48:42Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
     {
-      "title": "Why Did the US Attack Cuba? 5 Main Reasons Behind Trump's Havana Strike, From Drones to Regime Change",
-      "url": "https://www.ibtimes.com.au/us-strikes-havana-cuban-drone-threat-1882103",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-28T14:12:39Z",
+      "title": "Trump’s Cuba Attack Another Step Toward Destroying Rules-Based Order U.S. Created",
+      "url": "https://www.huffpost.com/entry/trump-cuba-rogue-nation_n_6b329c31e4b01dd576d78fc6",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-28T22:44:32Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Realism about Baltic war risk",
+      "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/29/realism-about-baltic-war-risk",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-28T22:30:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Fox News Host Rachel Campos-Duffy Warns of 'World War III' as Guest Pushes for Deeper Strikes Inside Russia After Trump's Cuba Attack",
+      "url": "https://radaronline.com/p/fox-news-rachel-campos-duffy-warns-world-war-iii-russia-cuba-strikes/",
+      "source": "Radaronline.com",
+      "publishedAt": "2026-12-28T22:24:54Z",
       "_cat": "iran",
       "_label": "Iran War"
+    },
+    {
+      "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+      "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-28T21:22:12Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Middle East in 2026: How Washington’s war with Iran reshaped the region",
+      "url": "https://rt-english.com/news/650619-middle-east-in-2026/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-28T20:06:36Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-28T20:02:11Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-28T19:26:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+      "source": "CBC News",
+      "publishedAt": "2026-12-28T19:13:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "'Iran sold them out': Lebanese Shiites voice disillusionment with Hezbollah",
+      "url": "https://www.israelnationalnews.com/news/439811",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-28T18:58:54Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Germany planning to use Poland and Romania as ‘human shields’ – Russian intel",
+      "url": "https://rt-english.com/russia/650723-germany-poland-romania-human-shields-svr/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-28T18:58:09Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Putin Confirms Russian Missile Crossed Into Finland Last Week in ‘Unintentional’ Incident",
+      "url": "https://www.military.com/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
+      "source": "Military.com",
+      "publishedAt": "2026-12-28T18:36:37Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Next Chapter Of World War 3 Has Begun, And Trump Warns That Cuba Could Soon Be Bombed Again",
+      "url": "http://theeconomiccollapseblog.com/the-next-chapter-of-world-war-3-has-begun-and-trump-warns-that-cuba-could-soon-be-bombed-again/",
+      "source": "Theeconomiccollapseblog.com",
+      "publishedAt": "2026-12-28T18:22:41Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+      "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-28T18:17:43Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-28T18:15:48Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "How the New Congress Can Bring the Iran War to a Responsible End",
+      "url": "https://www.commondreams.org/opinion/congress-end-iran-war-well",
+      "source": "Common Dreams",
+      "publishedAt": "2026-12-28T17:41:38Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "India must shift gears as a stronger China and an uncertain US reshape the world",
+      "url": "https://m.economictimes.com/opinion/et-commentary/india-must-shift-gears-as-a-stronger-china-and-an-uncertain-us-reshape-the-world/articleshow/137118078.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-28T17:19:51Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+      "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-28T17:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "US Strikes Cuba in a Major Escalation Leading to a Diplomatic Rupture",
+      "url": "https://www.kqed.org/news/12115687/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "source": "KQED",
+      "publishedAt": "2026-12-28T16:53:43Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War",
+      "url": "https://michelchossudovsky.substack.com/p/fidel-castro-ruz-truth-revolutionary-instrument-dangers-nuclear-war",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-28T16:20:29Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Heather Cox Richardson: Trump Should Try Diplomacy in Cuba, Not War",
+      "url": "https://dianeravitch.net/2026/12/28/heather-cox-richardson-trump-should-try-diplomacy-in-cuba-not-war/",
+      "source": "Dianeravitch.net",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
+      "url": "https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-28T14:45:00Z",
+      "_cat": "taiwan",
+      "_label": "Taiwan"
     },
     {
       "title": "Once More Unto the Breach",
@@ -31,118 +191,6 @@
       "url": "https://www.israelnationalnews.com/news/439788",
       "source": "Israelnationalnews.com",
       "publishedAt": "2026-12-28T13:06:38Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "'ILLEGAL'",
-      "url": "https://www.themirror.com/news/us-news/donald-trump-accused-illegal-attack-2144239",
-      "source": "Themirror.com",
-      "publishedAt": "2026-12-28T13:00:13Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Iran condemns US ‘military aggression’ against Cuba",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/iran-condemns-us-military-aggression-against-cuba",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-28T12:10:13Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US Launches Attack Against Cuba Amid Reports Of Military Assistance From Russia And Iran",
-      "url": "https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-28T11:50:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Startling pattern emerges in Trump's attacks on Cuba, Iran and Venezuela",
-      "url": "https://www.rawstory.com/trump-cuba-2678870052/",
-      "source": "Raw Story",
-      "publishedAt": "2026-12-28T11:38:04Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
-      "url": "https://www.dailymail.com/news/article-16397225/Trump-faces-MAGA-revolt-US-president-ordered-precision-strike-Cuba-threatens-powerful-severe-attack-Iran-war-continues.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-28T11:18:17Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "The Caribbean's communist outpost where Fidel Castro's family have ruled with an iron fist for six decades",
-      "url": "https://www.dailymail.com/news/article-16397151/The-Caribbeans-communist-outpost-Fidel-Castros-family-ruled-iron-fist-six-decades.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-28T11:06:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "5 Key Stats on Conflict in 2026",
-      "url": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-28T11:00:58Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "How the Russia-Ukraine War Has Shifted",
-      "url": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-28T11:00:36Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-      "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-28T10:18:29Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Oracles of Wall Street: The top market calls of 2026, and what to watch for in 2027",
-      "url": "https://www.businessinsider.com/oracles-of-wall-street-top-stock-market-predictions-sp500-2026-12",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-28T10:15:01Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
-      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
-      "source": "gcaptain.com",
-      "publishedAt": "2026-12-28T09:23:38Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War",
-      "url": "https://www.zerohedge.com/military/were-forced-respond-putin-calls-286000-men-fewer-russians-volunteer-war",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-28T08:30:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Nato plans AWACS air surveillance over Nordics following missile incursions",
-      "url": "https://yle.fi/a/74-20264138",
-      "source": "YLE News",
-      "publishedAt": "2026-12-28T06:24:54Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
-      "url": "https://www.irishtimes.com/world/europe/2026/12/28/ukraines-endgame-the-hard-choices-at-the-heart-of-a-peace-deal/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-28T06:00:00Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
     },
@@ -169,14 +217,6 @@
       "publishedAt": "2026-12-28T05:20:00Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Our Enemies Are Already Within The Gates",
-      "url": "https://www.americanthinker.com/articles/2026/12/our-enemies-are-already-within-the-gates/",
-      "source": "Americanthinker.com",
-      "publishedAt": "2026-12-28T05:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Israel denies strike on Beirut suburbs after fire triggers explosions",
@@ -207,38 +247,6 @@
       "url": "https://www.israelnationalnews.com/news/439726",
       "source": "Israelnationalnews.com",
       "publishedAt": "2026-12-28T01:45:09Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
-      "url": "https://www.israelnationalnews.com/news/439724",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-27T23:13:29Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/hezbollah-warns-commander-s-slaying-will-have-dangerous-consequences-2",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-27T22:00:03Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "How Türkiye became too powerful to ignore",
-      "url": "https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-27T19:11:38Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
-      "url": "https://www.channelnewsasia.com/world/hezbollah-warn-commander-killing-dangerous-consequences-6738466",
-      "source": "CNA",
-      "publishedAt": "2026-12-27T16:45:00Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
     }

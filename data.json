@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-28T15:37:43Z",
-  "count": 32,
+  "updated": "2026-12-29T01:29:34Z",
+  "count": 24,
   "articles": [
+    {
+      "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
+      "url": "https://www.israelnationalnews.com/news/439724",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-27T23:13:29Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/hezbollah-warns-commander-s-slaying-will-have-dangerous-consequences-2",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-27T22:00:03Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Shorter USAF: We Broken, We Busted",
+      "url": "https://www.lawyersgunsmoneyblog.com/2026/12/shorter-usaf-we-broken-we-busted",
+      "source": "Lawyersgunsmoneyblog.com",
+      "publishedAt": "2026-12-27T21:50:26Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
+      "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-27T21:47:56Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "How Türkiye became too powerful to ignore",
+      "url": "https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-27T19:11:38Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+      "url": "https://rt-english.com/news/650618-nato-2026-2027-war-russia/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-27T18:33:36Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The War Drums Are Beating Very Loudly Now",
+      "url": "http://theeconomiccollapseblog.com/the-war-drums-are-beating-very-loudly-now/",
+      "source": "Theeconomiccollapseblog.com",
+      "publishedAt": "2026-12-27T18:23:26Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
+      "url": "https://www.channelnewsasia.com/world/hezbollah-warn-commander-killing-dangerous-consequences-6738466",
+      "source": "CNA",
+      "publishedAt": "2026-12-27T16:45:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel Launches Wave Of Strikes On Eastern Lebanon After Killing Hezbollah Commander",
+      "url": "https://www.huffpost.com/entry/israel-strikes-eastern-lebanon-hezbollah-commander_n_6b3132a0e4b08783e27793de",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-27T15:58:37Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
     {
       "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/hezbollah-warns-commander-s-slaying-will-have-dangerous-consequences",
@@ -51,30 +123,6 @@
       "_label": "Lebanon"
     },
     {
-      "title": "Unusual wave of strikes hits Bekaa Valley after IDF evacuation warning",
-      "url": "https://www.israelnationalnews.com/news/439650",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-27T13:38:00Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-      "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205",
-      "source": "CBC News",
-      "publishedAt": "2026-12-27T13:15:32Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
-      "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-27T13:01:09Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
       "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
       "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
       "source": "Fox News",
@@ -89,14 +137,6 @@
       "publishedAt": "2026-12-27T13:00:00Z",
       "_cat": "ukraine",
       "_label": "Ukraine"
-    },
-    {
-      "title": "Hezbollah Military Chief of Staff Bilal Abu Issa Eliminated in Israeli Airstrike",
-      "url": "https://legalinsurrection.com/2026/12/hezbollah-military-chief-of-staff-bilal-abu-issa-eliminated-in-israeli-airstrike/",
-      "source": "Legalinsurrection.com",
-      "publishedAt": "2026-12-27T12:00:43Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
     },
     {
       "title": "Renewed Russian Strikes Kill At Least 5, Damage Energy Infrastructure In Ukraine",
@@ -153,110 +193,6 @@
       "publishedAt": "2026-12-27T05:11:54Z",
       "_cat": "iran",
       "_label": "Iran War"
-    },
-    {
-      "title": "Israeli military kills Hezbollah commander, group says",
-      "url": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-27T04:49:58Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-27T03:11:59Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israel strikes Hezbollah leader near Beirut amid rising tensions in Lebanon",
-      "url": "https://www.business-standard.com/world-news/israel-strikes-hezbollah-leader-near-beirut-amid-rising-tensions-in-lebanon-126122700039_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-27T03:01:11Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
-      "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-27T00:38:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Europe Is Paying to Keep the Ukraine War Going While Trump Wants It Settled",
-      "url": "https://www.thegatewaypundit.com/2026/12/europe-is-paying-keep-ukraine-war-going-while/",
-      "source": "Thegatewaypundit.com",
-      "publishedAt": "2026-12-26T23:20:55Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Suspected Russian Drone Crashes In Poland Just After First Holiday Ceasefire Round Ends",
-      "url": "https://www.zerohedge.com/geopolitical/suspected-russian-drone-crashes-poland-just-after-first-holiday-ceasefire-round-ends",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-26T22:25:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T21:38:10Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-26T21:25:48Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Poland is testing Russia’s red lines. Will NATO back it up?",
-      "url": "https://rt-english.com/russia/650585-poland-is-testing-russias-red-lines/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-26T17:50:49Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "The Russian missile that has Europe worried",
-      "url": "https://www.israelnationalnews.com/news/439573",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-26T15:56:42Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "North Korea's Kim opens ski resort in tourism drive",
-      "url": "https://www.dw.com/en/north-koreas-kim-opens-ski-resort-in-tourism-drive/a-80297900",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-26T13:47:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
-      "url": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-26T12:21:53Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Kim Jong Un's teenage daughter hits the slopes as North Korea courts tourists",
-      "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-opens-ski-033759397.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-26T03:37:59Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
     }
   ]
 }

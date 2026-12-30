@@ -1,68 +1,164 @@
 {
-  "updated": "2026-12-30T04:59:39Z",
-  "count": 29,
+  "updated": "2026-12-30T13:41:20Z",
+  "count": 30,
   "articles": [
+    {
+      "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
+      "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-29T13:25:24Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-29T13:11:16Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Top News Stories of 2026",
+      "url": "https://www.patheos.com/blogs/geneveith/2026/12/the-top-news-stories-of-2026/",
+      "source": "Patheos",
+      "publishedAt": "2026-12-29T11:00:03Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Germany's arms exports hit record €20.7 billion",
+      "url": "https://www.thelocal.de/20261229/germanys-arms-exports-hit-record-e20-7-billion",
+      "source": "The Local Germany",
+      "publishedAt": "2026-12-29T10:55:19Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Cuba attack: A desperate attempt to distract",
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-29T10:53:42Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "The art of war: How artists are confronting the military industrial complex",
+      "url": "https://www.dazeddigital.com/art-photography/article/71593/1/the-art-of-war-how-artists-are-confronting-the-military-industrial-complex",
+      "source": "Dazed",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Putin drops nuclear threat as he makes rare apology for 'unintentionally' firing cruise missile into NATO territory",
+      "url": "https://www.dailymail.com/news/article-16399049/Putin-nuclear-threat-rare-apology-cruise-missile-NATO-territory.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-29T09:29:05Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "US Air Force used Signal to coordinate Iran strikes – report",
+      "url": "https://rt-english.com/news/650772-epic-fury-rand-analysis/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-29T08:54:40Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
+      "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-29T08:54:02Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "Putin says Russian missile crossed into Finland unintentionally",
+      "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-29T08:19:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Cornered into Conflict: The escalation spiral",
+      "url": "https://rt-english.com/news/650689-ukraine-conflict-macron-burnham-escalation/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-29T06:53:15Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "John Bruton spoke to EU leaders in 1995 about Irish people's 'contradictory' views on neutrality",
+      "url": "https://www.thejournal.ie/ireland-neutrality-7254969-Dec2026/",
+      "source": "TheJournal.ie",
+      "publishedAt": "2026-12-29T06:30:15Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "From Trump’s midterm drubbing to AI going rogue: 12 history-making moments of 2026",
+      "url": "https://www.irishtimes.com/world/2026/12/29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Report: Study Commissioned by U.S. Air Force Reveals Failures of Iran War Campaign",
+      "url": "https://www.naturalnews.com/2026-12-29-study-reveals-failures-of-iran-war-campaign.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "EU Phase-Out of Russian Fuel Supplies to Trigger Energy Crisis in 2027, Slovakia’s Fico Warns",
+      "url": "https://www.naturalnews.com/2026-12-29-eu-russian-fuel-phase-out-to-trigger-crisis.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The Yalta 2.0 conspiracy: How Trump, Putin and Xi Are secretly dividing the world’s spheres of influence",
+      "url": "https://www.naturalnews.com/2026-12-29-how-trump-putin-xi-secretly-dividing-world.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Crude oil prices fall as prospects of US-Iran talks offset supply risks",
+      "url": "https://www.business-standard.com/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-29T05:45:07Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "\"We Will Not Be Able To End This War\" Without Talking To Putin, Finland's President Admits",
+      "url": "https://www.zerohedge.com/geopolitical/we-will-not-be-able-end-war-without-talking-putin-finlands-president-admits",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-29T05:35:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "How Did the Cuba Attack Affect the Stock Market Today? Dow Slips, Cruise Stocks Sink and Oil Prices Fall",
+      "url": "https://www.ibtimes.com.au/us-strike-cuba-wall-street-travel-stocks-1882213",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-29T05:27:20Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
     {
       "title": "The US War on Iran Going Into 2027",
       "url": "https://www.lewrockwell.com/2026/12/no_author/the-us-war-on-iran-going-into-2027/",
       "source": "Lewrockwell.com",
       "publishedAt": "2026-12-29T04:01:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Neo-Nazi junta Escalates Kidnapping Men All Across NATO-Occupied Ukraine",
-      "url": "https://www.lewrockwell.com/2026/12/no_author/neo-nazi-junta-escalates-kidnapping-men-all-across-nato-occupied-ukraine/",
-      "source": "Lewrockwell.com",
-      "publishedAt": "2026-12-29T04:01:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Mamdani blasts Trump's military strikes against Cuba",
-      "url": "https://www.israelnationalnews.com/news/439827",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-29T03:15:23Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "What Are Cuba's Actual Military Capabilities Should The US Invade?",
-      "url": "https://www.zerohedge.com/geopolitical/what-are-cubas-actual-military-capabilities-should-us-invade",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-29T02:20:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Trump says Iran war in final period, US has total control of Hormuz",
-      "url": "https://www.business-standard.com/world-news/trump-says-iran-war-in-final-period-us-has-total-control-of-hormuz-126122900034_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-29T02:16:45Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump's Cuba strikes give autocrats a playbook to act against neighbours",
-      "url": "https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446",
-      "source": "ABC News (AU)",
-      "publishedAt": "2026-12-29T01:55:04Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump gives rubbish reasons for attacking Cuba",
-      "url": "https://freethoughtblogs.com/singham/2026/12/28/trump-gives-rubbish-reasons-for-attacking-cuba/",
-      "source": "Freethoughtblogs.com",
-      "publishedAt": "2026-12-29T01:41:19Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz",
-      "url": "https://m.economictimes.com/news/international/world-news/donald-trump-says-iran-war-in-final-period-claims-us-has-total-control-of-hormuz/articleshow/137125118.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-29T01:32:36Z",
       "_cat": "iran",
       "_label": "Iran War"
     },
@@ -73,38 +169,6 @@
       "publishedAt": "2026-12-28T23:45:59Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "source": "FactCheck.org",
-      "publishedAt": "2026-12-28T22:48:42Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump’s Cuba Attack Another Step Toward Destroying Rules-Based Order U.S. Created",
-      "url": "https://www.huffpost.com/entry/trump-cuba-rogue-nation_n_6b329c31e4b01dd576d78fc6",
-      "source": "HuffPost",
-      "publishedAt": "2026-12-28T22:44:32Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Realism about Baltic war risk",
-      "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/29/realism-about-baltic-war-risk",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-28T22:30:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Fox News Host Rachel Campos-Duffy Warns of 'World War III' as Guest Pushes for Deeper Strikes Inside Russia After Trump's Cuba Attack",
-      "url": "https://radaronline.com/p/fox-news-rachel-campos-duffy-warns-world-war-iii-russia-cuba-strikes/",
-      "source": "Radaronline.com",
-      "publishedAt": "2026-12-28T22:24:54Z",
-      "_cat": "iran",
-      "_label": "Iran War"
     },
     {
       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
@@ -119,32 +183,8 @@
       "url": "https://rt-english.com/news/650619-middle-east-in-2026/",
       "source": "Rt-english.com",
       "publishedAt": "2026-12-28T20:06:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Experts say US strike on Cuba violates domestic and international law",
-      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-28T20:02:11Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-28T19:26:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
-      "source": "CBC News",
-      "publishedAt": "2026-12-28T19:13:58Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "'Iran sold them out': Lebanese Shiites voice disillusionment with Hezbollah",
@@ -153,30 +193,6 @@
       "publishedAt": "2026-12-28T18:58:54Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Germany planning to use Poland and Romania as ‘human shields’ – Russian intel",
-      "url": "https://rt-english.com/russia/650723-germany-poland-romania-human-shields-svr/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-28T18:58:09Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin Confirms Russian Missile Crossed Into Finland Last Week in ‘Unintentional’ Incident",
-      "url": "https://www.military.com/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
-      "source": "Military.com",
-      "publishedAt": "2026-12-28T18:36:37Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
-      "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-28T18:17:43Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Heather Cox Richardson: Trump Should Try Diplomacy in Cuba, Not War",
@@ -223,14 +239,6 @@
       "url": "https://www.business-standard.com/world-news/israel-denies-strike-on-beirut-suburbs-after-fire-triggers-explosions-126122800165_1.html",
       "source": "Business Standard",
       "publishedAt": "2026-12-28T04:21:31Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Israel kills Hezbollah's military chief as West Asia tensions flare",
-      "url": "https://www.business-standard.com/world-news/israel-kills-hezbollah-s-military-chief-as-west-asia-tensions-flare-126122800164_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-28T04:21:21Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
     }

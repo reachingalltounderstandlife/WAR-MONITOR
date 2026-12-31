@@ -1,7 +1,191 @@
 {
-  "updated": "2026-12-31T13:54:39Z",
-  "count": 30,
+  "updated": "2026-12-31T23:09:50Z",
+  "count": 35,
   "articles": [
+    {
+      "title": "Dr. Jonathan Schanzer Says We Need More Transparency on Cuba and Havana Syndrome",
+      "url": "https://radio.foxnews.com/2026/12/30/dr-jonathan-schanzer-says-we-need-more-transparency-on-cuba-and-havana-syndrome/",
+      "source": "Fox News",
+      "publishedAt": "2026-12-30T23:00:42Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-30T22:14:02Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "What we’re watching for in 2027: From the Politics Desk",
+      "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
+      "source": "NBC News",
+      "publishedAt": "2026-12-30T22:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Tucker Carlson Pins Blame for New Rumored Iran Attacks on ‘Distorted’ Hegseth: ‘Threat to National Security’",
+      "url": "https://www.mediaite.com/media/news/tucker-carlson-pins-blame-for-new-rumored-iran-attacks-on-distorted-hegseth-threat-to-national-security/",
+      "source": "Mediaite",
+      "publishedAt": "2026-12-30T21:16:48Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "What to Follow in Africa in 2027",
+      "url": "https://foreignpolicy.com/2026/12/30/africa-top-stories-2027-trump-south-africa-sudan-war-kenya-election-sahel-insecurity/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-30T20:46:24Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-30T20:22:00Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "10 Things We’re Watching in Maritime Heading Into 2027",
+      "url": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+      "source": "gcaptain.com",
+      "publishedAt": "2026-12-30T20:16:30Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Netanyahu denies warning Trump about Cuba’s drone program, claims Israel didn’t know of threat",
+      "url": "https://nypost.com/2026/12/30/world-news/netanyahu-denies-warning-trump-about-cubas-drone-program-claims-israel-didnt-know-of-threat/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-30T20:00:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-30T19:59:29Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+      "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392",
+      "source": "CBC News",
+      "publishedAt": "2026-12-30T19:30:49Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "US Strikes on Cuba Threaten Another Iranian Foothold in Latin America",
+      "url": "https://www.voanews.com/a/us-strikes-on-cuba-threaten-another-iranian-foothold-in-latin-america/8241919.html",
+      "source": "VOA News",
+      "publishedAt": "2026-12-30T19:28:42Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Kim Jong-un Calls Small U.S. Action in Cuba 'Barbaric' – but Still Has 'Good Feelings' for Trump",
+      "url": "https://www.breitbart.com/asia/2026/12/30/kim-jong-un-calls-small-u-s-action-cuba-barbaric-still-has-good-feelings-trump/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-30T19:27:49Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "In Rare Move, Israel Strikes Hezbollah Weapons Shipment Deep Inside Lebanon",
+      "url": "https://legalinsurrection.com/2026/12/in-rare-move-israel-strikes-hezbollah-weapons-shipment-deep-inside-lebanon/",
+      "source": "Legalinsurrection.com",
+      "publishedAt": "2026-12-30T19:00:32Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Netanyahu says he 'never spoke to President Trump about Cuba' and 'had no knowledge of any threat' following claims Donald received Israeli intel",
+      "url": "https://www.dailymail.com/news/article-16402407/Netanyahu-never-spoke-Trump-Cuba-Israeli-intel.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-30T17:04:40Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Russia outlines conditions for new nuclear talks with US",
+      "url": "https://rt-english.com/russia/650852-russia-conditions-new-nuclear-talks-us/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-30T16:50:20Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+      "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+      "source": "Fox News",
+      "publishedAt": "2026-12-30T16:04:25Z",
+      "_cat": "korea",
+      "_label": "N. Korea"
+    },
+    {
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-30T15:56:32Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Russia threatens Israeli radar systems slated for deployment in Poland and Romania",
+      "url": "https://www.israelnationalnews.com/news/440003",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-30T15:51:59Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "The 5 Most Explosive Bits From WaPo’s Deep Dive Into Trump’s ‘Deceptive War on Iran’",
+      "url": "https://www.mediaite.com/media/news/the-5-most-explosive-bits-from-wapos-deep-dive-into-trumps-deceptive-war-on-iran/",
+      "source": "Mediaite",
+      "publishedAt": "2026-12-30T15:18:22Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Germany’s Radar Deployment Plans in Poland and Romania Raise the Risk of World War III",
+      "url": "https://korybko.substack.com/p/germanys-radar-deployment-plans-in",
+      "source": "Substack.com",
+      "publishedAt": "2026-12-30T15:06:09Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report",
+      "url": "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-30T14:58:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Exclusive -- National Security Group Touts Trump’s 2026 Foreign Policy Achievements",
+      "url": "https://www.breitbart.com/politics/2026/12/30/exclusive-national-security-group-touts-trumps-2026-foreign-policy-achievements/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-30T14:38:58Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "French Air Force chief wants to intercept Russian missiles over Ukraine",
+      "url": "https://rt-english.com/news/650845-france-shoot-missiles-ukraine/",
+      "source": "Rt-english.com",
+      "publishedAt": "2026-12-30T14:33:30Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
       "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
@@ -19,46 +203,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Elon Musk Holds a Key to the Ukraine War: Why Putin, Trump and Zelenskyy All Need Him as Starlink Row Grows",
-      "url": "https://www.ibtimes.com.au/elon-musk-starlink-power-ukraine-war-1882369",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-30T11:38:38Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Cuba attack: Trump faces international criticism, but finds support from regional allies",
-      "url": "https://www.irishtimes.com/world/americas/2026/12/30/cuba-attack-trump-faces-international-criticism-but-finds-support-from-regional-allies/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-30T10:56:15Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "New Leaked Report: Despite Denying Munition Shortage, US Wasn't Ready for Iran War",
-      "url": "https://www.military.com/leaked-report-air-force-wasnt-ready-for-iran-war-after-hegseth-denied-munitions-shortage",
-      "source": "Military.com",
-      "publishedAt": "2026-12-30T10:00:20Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "What Will A Democratic Congress Mean For Ukraine And US Allies?",
-      "url": "https://www.rferl.org/a/new-congress-democrats-ukraine-russia-nato-policy/33930509.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "publishedAt": "2026-12-30T09:42:47Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Putin vows to ramp up support for Cuba after condemning Trump's strikes",
-      "url": "https://www.dailymail.com/news/article-16401417/Putin-vows-ramp-support-Cuba-condemning-Trumps-strikes.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-30T09:30:17Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump - Reuters",
       "url": "https://slashdot.org/firehose.pl?op=view&id=187192122",
       "source": "Slashdot.org",
@@ -67,68 +211,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "OSCE could see a renewal of interest in its capabilities if Moscow and Kyiv move towards a peace agreement",
-      "url": "https://www.irishtimes.com/world/2026/12/30/osce-could-see-a-renewal-of-interest-in-its-capabilities-if-moscow-and-kyiv-move-towards-a-peace-agreement/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-30T06:34:27Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Flyby of the Moon and the march of AI - key 2026 events",
-      "url": "https://www.rte.ie/news/2026/1230/1603261-events-from-2026/",
-      "source": "RTE",
-      "publishedAt": "2026-12-30T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "U.S. Strike on Havana Draws Record Low Public Approval, YouGov Poll Shows",
-      "url": "https://www.naturalnews.com/2026-12-30-us-strike-havana-draws-record-low-public-approval.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-30T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Sources: Trump Was Briefed on Israeli Intelligence Claiming Cuba Drone Threat",
-      "url": "https://www.naturalnews.com/2026-12-30-trump-briefed-israeli-intelligence-cuba-drone-threat.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-30T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump says Iran ‘desperate’ for deal as US, Israel weigh next steps",
-      "url": "https://www.hurriyetdailynews.com/trump-says-iran-desperate-for-deal-as-us-israel-weigh-next-steps-231173",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-30T05:52:36Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Korybko: What Trump's Strike On Havana Reveals About Putin's War In Ukraine",
-      "url": "https://www.zerohedge.com/geopolitical/korybko-what-trumps-strike-havana-reveals-about-putins-war-ukraine",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-30T05:30:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "The luxury of being wrong",
       "url": "https://www.israelnationalnews.com/news/439940",
       "source": "Israelnationalnews.com",
       "publishedAt": "2026-12-30T04:43:06Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Cuba – Part of the War Cycle or a Political Master Plan?",
-      "url": "https://www.lewrockwell.com/2026/12/martin-armstrong/cuba-part-of-the-war-cycle-or-a-political-master-plan/",
-      "source": "Lewrockwell.com",
-      "publishedAt": "2026-12-30T04:01:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
+      "_cat": "lebanon",
+      "_label": "Lebanon"
     },
     {
       "title": "Kim Jong Un sets conditions for improved relations with US",
@@ -163,52 +251,12 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
-      "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
-      "source": "Fox News",
-      "publishedAt": "2026-12-30T01:22:47Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-      "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-30T01:10:37Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "There Is Nothing Cuba Can Do To Stop Trump’s Next Attack",
-      "url": "https://original.antiwar.com/thomas_karat/2026/12/29/there-is-nothing-cuba-can-do-to-stop-trumps-next-attack/",
-      "source": "Antiwar.com",
-      "publishedAt": "2026-12-30T00:00:31Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "Report: Hezbollah Plundered Syrian Weapons Stockpiles After Assad’s Fall",
       "url": "https://legalinsurrection.com/2026/12/report-hezbollah-plundered-syrian-weapons-stockpiles-after-assads-fall/",
       "source": "Legalinsurrection.com",
       "publishedAt": "2026-12-29T19:00:49Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "Trump’s efforts to appear strong make the world a more dangerous place",
-      "url": "https://www.irishtimes.com/world/us/2026/12/29/trumps-efforts-to-appear-strong-make-the-world-a-more-dangerous-place/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-29T18:31:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Finland to spend €80 million on drone-detection radar",
-      "url": "https://www.israelnationalnews.com/news/439914",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-29T17:46:56Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
     },
     {
       "title": "Iran and Hezbollah Accuse Trump of Violating International Law with Cuba Strike",
@@ -225,14 +273,6 @@
       "publishedAt": "2026-12-29T13:25:24Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
-    },
-    {
-      "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
-      "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-29T08:54:02Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
     },
     {
       "title": "The US War on Iran Going Into 2027",

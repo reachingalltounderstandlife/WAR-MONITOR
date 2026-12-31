@@ -1,7 +1,135 @@
 {
-  "updated": "2026-12-30T13:41:20Z",
-  "count": 30,
+  "updated": "2026-12-31T00:08:04Z",
+  "count": 23,
   "articles": [
+    {
+      "title": "There Is Nothing Cuba Can Do To Stop Trump’s Next Attack",
+      "url": "https://original.antiwar.com/thomas_karat/2026/12/29/there-is-nothing-cuba-can-do-to-stop-trumps-next-attack/",
+      "source": "Antiwar.com",
+      "publishedAt": "2026-12-30T00:00:31Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump Eyes Renewed Iran Strikes During Israel Talks, As Big Question Mark Hangs Over Cuba",
+      "url": "https://www.zerohedge.com/geopolitical/trump-mulls-resumption-iran-strikes-meetings-israelis-question-mark-hangs-over-cuba",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-29T19:55:00Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Report: Hezbollah Plundered Syrian Weapons Stockpiles After Assad’s Fall",
+      "url": "https://legalinsurrection.com/2026/12/report-hezbollah-plundered-syrian-weapons-stockpiles-after-assads-fall/",
+      "source": "Legalinsurrection.com",
+      "publishedAt": "2026-12-29T19:00:49Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "Trump’s efforts to appear strong make the world a more dangerous place",
+      "url": "https://www.irishtimes.com/world/us/2026/12/29/trumps-efforts-to-appear-strong-make-the-world-a-more-dangerous-place/",
+      "source": "The Irish Times",
+      "publishedAt": "2026-12-29T18:31:35Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Finland to spend €80 million on drone-detection radar",
+      "url": "https://www.israelnationalnews.com/news/439914",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-29T17:46:56Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump’s Cuba gamble shows the limits of US power",
+      "url": "https://m.economictimes.com/opinion/et-commentary/trumps-cuba-gamble-shows-the-limits-of-us-power/articleshow/137148416.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-29T17:32:39Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+      "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-29T17:06:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "How Long Could Cuba Hold Out Against a US Invasion?",
+      "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+      "source": "OilPrice.com",
+      "publishedAt": "2026-12-29T17:00:00Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-29T16:47:17Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Iran and Hezbollah Accuse Trump of Violating International Law with Cuba Strike",
+      "url": "https://www.breitbart.com/middle-east/2026/12/29/iran-and-hezbollah-accuse-trump-of-violating-international-law-with-cuba-strike/",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-29T16:17:23Z",
+      "_cat": "lebanon",
+      "_label": "Lebanon"
+    },
+    {
+      "title": "ASRA NOMANI: Protest Inc. changes flags as influence network for Cuba mobilizes nationwide",
+      "url": "https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide",
+      "source": "Fox News",
+      "publishedAt": "2026-12-29T15:45:54Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "A year of living dangerously?",
+      "url": "https://www.thehindubusinessline.com/opinion/a-year-of-living-dangerously/article71869746.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-29T15:37:12Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Dem Rep. Haley Stevens backs Trump’s Cuba strikes, calls on Havana to ‘disarm and stand down’",
+      "url": "https://nypost.com/2026/12/29/us-news/haley-stevens-backs-trumps-cuba-strikes-calls-on-havana-to-disarm-and-stand-down/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-29T14:20:53Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "From Drina to Dnieper: The Geopolitical Role of Rivers in Southeastern and Eastern Europe",
+      "url": "https://www.fairobserver.com/region/europe/from-drina-to-dnieper-the-geopolitical-role-of-rivers-in-southeastern-and-eastern-europe/",
+      "source": "Fair Observer",
+      "publishedAt": "2026-12-29T13:53:19Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
+    {
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-29T13:49:17Z",
+      "_cat": "iran",
+      "_label": "Iran War"
+    },
+    {
+      "title": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO",
+      "url": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-29T13:44:18Z",
+      "_cat": "ukraine",
+      "_label": "Ukraine"
+    },
     {
       "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
       "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
@@ -27,14 +155,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Germany's arms exports hit record €20.7 billion",
-      "url": "https://www.thelocal.de/20261229/germanys-arms-exports-hit-record-e20-7-billion",
-      "source": "The Local Germany",
-      "publishedAt": "2026-12-29T10:55:19Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
       "title": "The Cuba attack: A desperate attempt to distract",
       "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract",
       "source": "Al Jazeera English",
@@ -51,22 +171,6 @@
       "_label": "Iran War"
     },
     {
-      "title": "Putin drops nuclear threat as he makes rare apology for 'unintentionally' firing cruise missile into NATO territory",
-      "url": "https://www.dailymail.com/news/article-16399049/Putin-nuclear-threat-rare-apology-cruise-missile-NATO-territory.html",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-29T09:29:05Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "US Air Force used Signal to coordinate Iran strikes – report",
-      "url": "https://rt-english.com/news/650772-epic-fury-rand-analysis/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-29T08:54:40Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
       "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
       "source": "The Times of India",
@@ -75,170 +179,10 @@
       "_label": "N. Korea"
     },
     {
-      "title": "Putin says Russian missile crossed into Finland unintentionally",
-      "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-29T08:19:35Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Cornered into Conflict: The escalation spiral",
-      "url": "https://rt-english.com/news/650689-ukraine-conflict-macron-burnham-escalation/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-29T06:53:15Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "John Bruton spoke to EU leaders in 1995 about Irish people's 'contradictory' views on neutrality",
-      "url": "https://www.thejournal.ie/ireland-neutrality-7254969-Dec2026/",
-      "source": "TheJournal.ie",
-      "publishedAt": "2026-12-29T06:30:15Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "From Trump’s midterm drubbing to AI going rogue: 12 history-making moments of 2026",
-      "url": "https://www.irishtimes.com/world/2026/12/29/from-trumps-midterm-drubbing-to-ai-going-rogue-12-history-making-moments-of-2026/",
-      "source": "The Irish Times",
-      "publishedAt": "2026-12-29T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Report: Study Commissioned by U.S. Air Force Reveals Failures of Iran War Campaign",
-      "url": "https://www.naturalnews.com/2026-12-29-study-reveals-failures-of-iran-war-campaign.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-29T06:00:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "EU Phase-Out of Russian Fuel Supplies to Trigger Energy Crisis in 2027, Slovakia’s Fico Warns",
-      "url": "https://www.naturalnews.com/2026-12-29-eu-russian-fuel-phase-out-to-trigger-crisis.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-29T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "The Yalta 2.0 conspiracy: How Trump, Putin and Xi Are secretly dividing the world’s spheres of influence",
-      "url": "https://www.naturalnews.com/2026-12-29-how-trump-putin-xi-secretly-dividing-world.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-29T06:00:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "Crude oil prices fall as prospects of US-Iran talks offset supply risks",
-      "url": "https://www.business-standard.com/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-29T05:45:07Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "\"We Will Not Be Able To End This War\" Without Talking To Putin, Finland's President Admits",
-      "url": "https://www.zerohedge.com/geopolitical/we-will-not-be-able-end-war-without-talking-putin-finlands-president-admits",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-29T05:35:00Z",
-      "_cat": "ukraine",
-      "_label": "Ukraine"
-    },
-    {
-      "title": "How Did the Cuba Attack Affect the Stock Market Today? Dow Slips, Cruise Stocks Sink and Oil Prices Fall",
-      "url": "https://www.ibtimes.com.au/us-strike-cuba-wall-street-travel-stocks-1882213",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-29T05:27:20Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
       "title": "The US War on Iran Going Into 2027",
       "url": "https://www.lewrockwell.com/2026/12/no_author/the-us-war-on-iran-going-into-2027/",
       "source": "Lewrockwell.com",
       "publishedAt": "2026-12-29T04:01:00Z",
-      "_cat": "iran",
-      "_label": "Iran War"
-    },
-    {
-      "title": "Trump Says He “Liked” Israeli Strike That Killed Hezbollah’s Military Chief, Warns Iran “They Better Be Careful”",
-      "url": "https://www.thegatewaypundit.com/2026/12/trump-says-he-liked-israeli-strike-that-killed/",
-      "source": "Thegatewaypundit.com",
-      "publishedAt": "2026-12-28T23:45:59Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-      "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/",
-      "source": "Foreign Policy",
-      "publishedAt": "2026-12-28T21:22:12Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Middle East in 2026: How Washington’s war with Iran reshaped the region",
-      "url": "https://rt-english.com/news/650619-middle-east-in-2026/",
-      "source": "Rt-english.com",
-      "publishedAt": "2026-12-28T20:06:36Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "'Iran sold them out': Lebanese Shiites voice disillusionment with Hezbollah",
-      "url": "https://www.israelnationalnews.com/news/439811",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-28T18:58:54Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Heather Cox Richardson: Trump Should Try Diplomacy in Cuba, Not War",
-      "url": "https://dianeravitch.net/2026/12/28/heather-cox-richardson-trump-should-try-diplomacy-in-cuba-not-war/",
-      "source": "Dianeravitch.net",
-      "publishedAt": "2026-12-28T15:00:00Z",
-      "_cat": "korea",
-      "_label": "N. Korea"
-    },
-    {
-      "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
-      "url": "https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-28T14:45:00Z",
-      "_cat": "taiwan",
-      "_label": "Taiwan"
-    },
-    {
-      "title": "Israel steps up strikes in Lebanon after killing Hezbollah commander",
-      "url": "https://www.hurriyetdailynews.com/israel-steps-up-strikes-in-lebanon-after-killing-hezbollah-commander-231081",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-12-28T05:58:39Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187167860",
-      "source": "Slashdot.org",
-      "publishedAt": "2026-12-28T05:32:46Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Israel killed Hezbollah's Chief of Staff, now Lebanon must decide who controls the guns",
-      "url": "https://www.israelnationalnews.com/news/439734",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-28T05:20:00Z",
-      "_cat": "lebanon",
-      "_label": "Lebanon"
-    },
-    {
-      "title": "Israel denies strike on Beirut suburbs after fire triggers explosions",
-      "url": "https://www.business-standard.com/world-news/israel-denies-strike-on-beirut-suburbs-after-fire-triggers-explosions-126122800165_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-28T04:21:31Z",
       "_cat": "lebanon",
       "_label": "Lebanon"
     }
